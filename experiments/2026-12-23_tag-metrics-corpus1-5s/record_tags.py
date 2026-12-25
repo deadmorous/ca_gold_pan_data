@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Stepan Orlov
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Record the positive verdicts of this experiment as marks (tags.csv), merged with your marks.
 
     python3 record_tags.py              # dry run: prints what it would add

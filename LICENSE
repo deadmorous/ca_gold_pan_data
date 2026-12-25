@@ -1,0 +1,21 @@
+Licensing of this repository
+
+Copyright (C) 2026 Stepan Orlov
+
+This repository holds data and code of the ca_gold_pan research (the code of
+ca_gold_pan itself is in the graph_computation repository, under the GNU GPL v3).
+
+- Code: every script (*.py, *.sh) is licensed under the GNU General Public
+  License, version 3 or (at your option) any later version.
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Full text: LICENSES/GPL-3.0-or-later.txt
+
+- Everything else (labels, glossary, comments, scan descriptions and specs,
+  recipes, experiment data, reviews and documentation) is licensed under the
+  Creative Commons Attribution 4.0 International license.
+  SPDX-License-Identifier: CC-BY-4.0
+  Full text: LICENSES/CC-BY-4.0.txt
+  (also at https://creativecommons.org/licenses/by/4.0/)
+
+Scripts carry an SPDX-License-Identifier header; a file without one falls
+under the rule above for its kind.

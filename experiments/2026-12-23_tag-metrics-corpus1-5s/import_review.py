@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Stepan Orlov
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Turn review.txt (the user's review of report.html) into CSV files of verdicts.
 
     python3 import_review.py          # writes review_lines.csv and verdicts.csv here
@@ -151,7 +153,7 @@ def main():
         sys.exit(f"unknown tags: {unknown}")
 
     with open(HERE / "review_lines.csv", "w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["run", "list", "list_tag", "verdict", "tags", "periods", "comment",
                     "source", "start", "score"])
         for r in rows:
@@ -176,7 +178,7 @@ def main():
 
     conflicts = []
     with open(HERE / "verdicts.csv", "w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["run", "verdicts", "periods", "lists", "comments", "start"])
         for idx in sorted(by_run):
             d = by_run[idx]

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Stepan Orlov
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Prototype: tag-metrics learned on example-rules, scored on a corpus scan.
 
 A tag-metric is the mean of 3 signed within-scan ranks (the distinct best features of the tag on
