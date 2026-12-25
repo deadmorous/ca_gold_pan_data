@@ -1,0 +1,27 @@
+{"time": "2026-12-13T13:04:53+00:00", "event": "start", "code_version": "d05392da9277", "host": "gold-fish-rtx", "spec_hash": "3f9a8587df6a4a011129a99203c336d92831b9c32c61723f68e6997099f0e3dd", "units_missing": 25}
+{"time": "2026-12-13T13:06:04+00:00", "event": "unit", "unit": 0, "runs": 32677, "seconds": 71.501}
+{"time": "2026-12-13T13:07:18+00:00", "event": "unit", "unit": 1, "runs": 31435, "seconds": 73.16}
+{"time": "2026-12-13T13:08:32+00:00", "event": "unit", "unit": 2, "runs": 32461, "seconds": 74.574}
+{"time": "2026-12-13T13:09:28+00:00", "event": "unit", "unit": 3, "runs": 24576, "seconds": 55.511}
+{"time": "2026-12-13T13:10:29+00:00", "event": "unit", "unit": 4, "runs": 25515, "seconds": 61.383}
+{"time": "2026-12-13T13:11:53+00:00", "event": "unit", "unit": 5, "runs": 35196, "seconds": 84.433}
+{"time": "2026-12-13T13:13:28+00:00", "event": "unit", "unit": 6, "runs": 38568, "seconds": 94.945}
+{"time": "2026-12-13T13:15:04+00:00", "event": "unit", "unit": 7, "runs": 41661, "seconds": 95.828}
+{"time": "2026-12-13T13:15:36+00:00", "event": "unit", "unit": 8, "runs": 14580, "seconds": 31.509}
+{"time": "2026-12-13T13:15:56+00:00", "event": "unit", "unit": 9, "runs": 9099, "seconds": 20.369}
+{"time": "2026-12-13T13:16:23+00:00", "event": "unit", "unit": 10, "runs": 11637, "seconds": 27.287}
+{"time": "2026-12-13T13:16:30+00:00", "event": "unit", "unit": 11, "runs": 3105, "seconds": 6.326}
+{"time": "2026-12-13T13:16:36+00:00", "event": "unit", "unit": 12, "runs": 3159, "seconds": 6.065}
+{"time": "2026-12-13T13:17:01+00:00", "event": "unit", "unit": 13, "runs": 11988, "seconds": 25.437}
+{"time": "2026-12-13T13:17:38+00:00", "event": "unit", "unit": 14, "runs": 16872, "seconds": 36.676}
+{"time": "2026-12-13T13:18:17+00:00", "event": "unit", "unit": 15, "runs": 19281, "seconds": 39.196}
+{"time": "2026-12-13T13:20:10+00:00", "event": "unit", "unit": 16, "runs": 47396, "seconds": 112.743}
+{"time": "2026-12-13T13:22:20+00:00", "event": "unit", "unit": 17, "runs": 52684, "seconds": 130.535}
+{"time": "2026-12-13T13:24:38+00:00", "event": "unit", "unit": 18, "runs": 56356, "seconds": 137.256}
+{"time": "2026-12-13T13:26:27+00:00", "event": "unit", "unit": 19, "runs": 47009, "seconds": 108.9}
+{"time": "2026-12-13T13:28:02+00:00", "event": "unit", "unit": 20, "runs": 46386, "seconds": 95.87}
+{"time": "2026-12-13T13:29:56+00:00", "event": "unit", "unit": 21, "runs": 54397, "seconds": 113.827}
+{"time": "2026-12-13T13:32:18+00:00", "event": "unit", "unit": 22, "runs": 60758, "seconds": 141.667}
+{"time": "2026-12-13T13:34:27+00:00", "event": "unit", "unit": 23, "runs": 62322, "seconds": 128.877}
+{"time": "2026-12-13T13:35:08+00:00", "event": "unit", "unit": 24, "runs": 21324, "seconds": 41.559}
+{"time": "2026-12-13T13:35:08+00:00", "event": "finished"}

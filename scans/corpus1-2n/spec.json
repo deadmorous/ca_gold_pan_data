@@ -1,0 +1,111 @@
+{
+ "format": "ca_gold_pan scan spec",
+ "index_version": 1,
+ "name": "corpus1-2n",
+ "description": "All 2n rules, canonical, 5 recipes + flips, 64x64, 3 seeds.",
+ "rule_blocks": [
+  {
+   "kind": "family",
+   "family": "sum9-enum/v1",
+   "space": "2n",
+   "first": 0,
+   "last": 19682
+  }
+ ],
+ "flip_sym": "cover",
+ "recipes": [
+  {
+   "id": "bacb2970d2673f3e53a13ca255d5f8f81804beaa34c5d861655693bd726f5260",
+   "name": "fill-uniform",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "90d193fb4844bd77f12e964edcc6cb917b467303719932216c2641d09fcb7ec5",
+   "name": "fill-sparse",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "71cf60fedd4ae9a24d704e7580dab6f0f4c1f662cf33e3c5b1e4236226434020",
+   "name": "fill-sparse~flip",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "35a65bfd5dd2b61444f2038390032279986574d605bcabce53a8267232cdc337",
+   "name": "pixel-1",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "58924b69f96ee385d280c7e9e7b516b72f7469c2b720a6e1f900c8fd44ef4060",
+   "name": "pixel-1~flip",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "8dda5aee5850eab50987a6e025a815a4cc2e35177af7145631b02bc185a69820",
+   "name": "patch-5",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "aca3de53a4607b352f5fbbfb972199f874ee6028595b86330885da132912cacc",
+   "name": "patch-5~flip",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "bf39dcc0d2c8e9bddb59b7124517a65983094180f968e613d87d4712a91a28d9",
+   "name": "disk-16",
+   "state_counts": [
+    2
+   ]
+  },
+  {
+   "id": "500bdcf52ec0ad7a65201f76e07b822217995778d95ba8edab209bb0853374bf",
+   "name": "disk-16~flip",
+   "state_counts": [
+    2
+   ]
+  }
+ ],
+ "sizes": [
+  [
+   64,
+   64
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "protocol": {
+  "steps": 1000,
+  "time_bins": 16,
+  "metrics": [
+   "activity",
+   "state_entropy",
+   "global_cycle",
+   "periods",
+   "context_entropy",
+   "spatial_corr",
+   "euler",
+   "temporal_mi",
+   "shift_matching",
+   "damage",
+   "growth"
+  ]
+ },
+ "unit_slots": 65536,
+ "source": "# M6, the first corpus (vibes/000003_scanner-plan.md, \"M6 in detail\"): every 2n rule\n# (sum9-enum/v1, canonical tables; the flip-closed recipes cover the twins), 9 recipes, 3 seeds.\n# pixel-1 ignores the seed, so its seeds 2 and 3 repeat seed 1 (vibes/backlog/000005).\nname: corpus1-2n\ndescription: All 2n rules, canonical, 5 recipes + flips, 64x64, 3 seeds.\nrules:\n  - enum: 2n\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, patch-5, disk-16]\nsizes: [64]\nseeds: 1..3\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n"
+}

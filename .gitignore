@@ -1,0 +1,19 @@
+# Scan results (Parquet units, ~3 GB): kept out of git. A scan's description.yaml,
+# spec.json and log.jsonl are kept; the units are its output.
+scans/*/units/
+
+# Lock files of labels and scans: empty, recreated on use.
+lock
+
+# Generated: replay files of `ca_gold_pan show`, the history of `ca_gold_pan sql`.
+show/
+.sql_history
+
+# Scratch files.
+tmp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE settings.
+.idea/

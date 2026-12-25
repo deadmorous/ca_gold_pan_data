@@ -1,0 +1,402 @@
+run,verdicts,periods,lists,comments,start
+corpus1-5s:68,-fireworks,,fireworks,,
+corpus1-5s:563,+proliferator,,proliferator,,patch-5
+corpus1-5s:1559,-glider,,glider,,
+corpus1-5s:2297,+phase-diversity,,phase-diversity,,fill-sparse~flip
+corpus1-5s:2300,-size-diversity,,size-diversity,,patch-5
+corpus1-5s:3551,+maze +scatter -sponge,,sponge,something between scatter and maze,patch-5
+corpus1-5s:6090,-fractal-fill,,fractal-fill,,
+corpus1-5s:7219,-partition,,partition,no partitions are seen clearly,fill-sparse
+corpus1-5s:7220,-interesting,,interesting,,
+corpus1-5s:7222,+zebra,,zebra,,pixel-1~flip
+corpus1-5s:8524,-glider,,glider,,
+corpus1-5s:9092,+chaos +noise -phase-diversity +population-dance -zebra,,zebra; phase-diversity,interesting for very noisy phases | phases look similar,fill-sparse~flip
+corpus1-5s:9203,+fast-drain -fractal-fill +still,,fractal-fill,,patch-5
+corpus1-5s:10026,-surface-tension,,surface-tension,,
+corpus1-5s:10452,+scatter -sponge,,sponge,,pixel-1
+corpus1-5s:10453,-crystallization +drain,,crystallization,,pixel-1~flip
+corpus1-5s:10455,+oscillator,,oscillator,,
+corpus1-5s:10561,+metastable-islands -sponge,,sponge,"novelty behavior, islands of a fixed shape appear randomly and exist quite long, and then disappear, in an ocean of chaos, we don't have a tag for this",pixel-1~flip
+corpus1-5s:10971,-surface-tension,,surface-tension,,
+corpus1-5s:11045,-glider,,glider,,
+corpus1-5s:11655,+drain -proliferator,,proliferator,,fill-uniform
+corpus1-5s:12286,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-sparse
+corpus1-5s:12405,+crystallization -phase-diversity,,phase-diversity,,pixel-1
+corpus1-5s:12857,-fractal,,fractal,,
+corpus1-5s:13100,+proliferator,,proliferator,,patch-5
+corpus1-5s:13455,+drain -proliferator,,proliferator,,fill-uniform
+corpus1-5s:14472,-porous-media -surface-tension,,porous-media; surface-tension,too underpopulated to count as porous media,fill-uniform
+corpus1-5s:14473,+bubble +coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:14477,+blank +fast-drain -fireworks,,fireworks,dies in 5 steps,patch-5
+corpus1-5s:15727,-partition +worm,,best of wanted; partition,"novelty (?), 4 worms in all directions",pixel-1~flip
+corpus1-5s:16781,+proliferator,,proliferator,,patch-5
+corpus1-5s:17681,-fractal,,fractal,,
+corpus1-5s:18173,+blank -glider,,glider,dies in 1 step,fill-sparse~flip
+corpus1-5s:18477,-surface-tension,,surface-tension,,
+corpus1-5s:21728,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-sparse~flip
+corpus1-5s:21953,+crystallization,,crystallization,novelty texture partly similar to that of 24165,fill-sparse~flip
+corpus1-5s:21957,+sponge,,sponge,,patch-5~flip
+corpus1-5s:22187,+broken-maze +drain -interesting +oscillator +zebra,1 2,interesting,freezes after ~110 steps,fill-sparse~flip
+corpus1-5s:23638,+sponge,,sponge,,pixel-1~flip
+corpus1-5s:23640,+crystallization,,crystallization,,patch-5~flip
+corpus1-5s:23816,+crystallization,,crystallization,,fill-sparse~flip
+corpus1-5s:23820,+broken-maze -sponge,,sponge,,patch-5~flip
+corpus1-5s:24165,+coarse +crystallization +islands +oscillator -phase-diversity +scatter -zebra,,best of wanted; crystallization; zebra; phase-diversity,novelty texture after crystallization | no zebra here at all | could have been phase diversity if there were a population-dance rather than crystallization,fill-uniform
+corpus1-5s:24171,+oscillator,,oscillator,interesting still state (two phases),patch-5~flip
+corpus1-5s:24323,-fireworks,,fireworks,,
+corpus1-5s:24329,+oscillator,,oscillator,,
+corpus1-5s:24354,+drain -proliferator,,proliferator,,fill-uniform
+corpus1-5s:24599,-phase-diversity -zebra,,zebra; phase-diversity,phases look similar,fill-sparse~flip
+corpus1-5s:26244,+broken-maze +drain -interesting +still,,interesting,freezes after ~100 steps,fill-uniform
+corpus1-5s:26579,+chaos +drain +noise -phase-diversity +population-dance +size-diversity -zebra,,zebra; phase-diversity,"two phases, one is blank state.",fill-sparse~flip
+corpus1-5s:26583,-fractal-fill,,fractal-fill,,
+corpus1-5s:27060,+oscillator,,oscillator,,
+corpus1-5s:27339,+sponge,,sponge,,patch-5~flip
+corpus1-5s:27414,-interesting,,interesting,,
+corpus1-5s:27951,-fireworks -fractal-fill,,fractal-fill; fireworks,,
+corpus1-5s:28209,-sponge,,sponge,"too many cell states survive, sponge usually has two dominant states",pixel-1
+corpus1-5s:28314,-surface-tension,,surface-tension,,
+corpus1-5s:29745,+crystallization,,best of wanted; crystallization,novelty texture partly similar to that of 24165,fill-uniform
+corpus1-5s:29750,+sponge,,sponge,,patch-5
+corpus1-5s:30909,+balloon +partition,,best of wanted; partition,"novelty behavior, a baloon inflates and freezes",pixel-1
+corpus1-5s:30912,-fireworks -fractal-fill,,fractal-fill; fireworks,,
+corpus1-5s:32450,-fractal,,fractal,,
+corpus1-5s:34084,+partition +zebra,,partition; zebra,,fill-sparse
+corpus1-5s:34087,+crystallization -phase-diversity,,phase-diversity,,pixel-1~flip
+corpus1-5s:34088,+crystallization -size-diversity,,best of wanted; crystallization; size-diversity,,patch-5
+corpus1-5s:35501,+fast-drain -fractal-fill +still,,fractal-fill,,patch-5
+corpus1-5s:38215,-glider,,glider,,
+corpus1-5s:38687,+chaos -fractal +lateral-branching +noise +proliferator +worm,,fractal,a case of lateral branching here,patch-5
+corpus1-5s:39768,+balloon -fractal-fill,,fractal-fill,an interesting case of baloon,patch-5~flip
+corpus1-5s:40118,-fractal,,fractal,,
+corpus1-5s:41862,-size-diversity,,size-diversity,,pixel-1
+corpus1-5s:42593,-fractal,,fractal,,
+corpus1-5s:42989,-fireworks,,fireworks,,
+corpus1-5s:43029,-coarse -fast-crystallization +worm,,fast-crystallization; coarse,but it's interesting due to moving objects,fill-uniform
+corpus1-5s:43031,+drain -proliferator,,proliferator,,fill-sparse~flip
+corpus1-5s:43141,+dumb-fill -partition,,partition,,pixel-1~flip
+corpus1-5s:43245,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-uniform
+corpus1-5s:44389,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-sparse
+corpus1-5s:44408,+oscillator,,oscillator,,
+corpus1-5s:45096,-fractal-fill,,fractal-fill,,
+corpus1-5s:45774,-surface-tension,,surface-tension,,
+corpus1-5s:46508,+chaos +hv-lines +noise +phase-diversity +population-dance +slow-drain -zebra,,zebra; phase-diversity,lines are too short for zebra,patch-5
+corpus1-5s:46782,+drain +oscillator +partition +zebra,1 2,best of wanted,freezes in ~1400 steps,fill-uniform
+corpus1-5s:46784,+crystallization -partition -phase-diversity +zebra,,crystallization; partition; zebra; phase-diversity,no partitions are seen clearly | could have been phase diversity if there were a population-dance rather than crystallization,fill-sparse~flip
+corpus1-5s:46788,-size-diversity,,size-diversity,,patch-5~flip
+corpus1-5s:47102,+chaos -fractal +noise +proliferator,,fractal,,patch-5
+corpus1-5s:48516,-fractal-fill,,fractal-fill,,
+corpus1-5s:48573,+oscillator,,oscillator,,
+corpus1-5s:48870,-porous-media -surface-tension,,porous-media; surface-tension,,
+corpus1-5s:48871,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:49744,-glider,,glider,,
+corpus1-5s:49898,+broken-maze +drain +oscillator -partition +still +zebra,,best of wanted; partition; oscillator,,fill-sparse~flip
+corpus1-5s:50649,+size-diversity,,size-diversity,,patch-5~flip
+corpus1-5s:52706,-glider,,glider,,
+corpus1-5s:53832,+partition +proliferator +still +zebra,,best of wanted; partition,freezes in 91 steps,pixel-1
+corpus1-5s:54042,-size-diversity,,size-diversity,,patch-5~flip
+corpus1-5s:55509,+sponge,,sponge,,patch-5~flip
+corpus1-5s:55740,+crystallization,,crystallization,,pixel-1
+corpus1-5s:56682,-surface-tension,,surface-tension,,
+corpus1-5s:57618,+blank +bubble +fast-drain -glider +still -surface-tension,,best of wanted; surface-tension; glider,"dies in 14 steps, no glider | dies in 14 steps",fill-uniform
+corpus1-5s:57620,+bubble -coarse -fast-crystallization +fast-drain +oscillator +underpopulated,,fast-crystallization; coarse,,fill-sparse~flip
+corpus1-5s:57676,+maze -partition +proliferator +still +zebra,,partition,,pixel-1~flip
+corpus1-5s:57970,-interesting -partition,,interesting; partition,no partitions are seen clearly,fill-sparse
+corpus1-5s:59536,+coarse -porous-media,,porous-media; coarse,,fill-sparse
+corpus1-5s:60246,+drain -proliferator,,proliferator,,fill-uniform
+corpus1-5s:60841,+drain -interesting +islands +sponge +still,,interesting,freezes after ~100 steps,fill-sparse
+corpus1-5s:63501,+size-diversity,,size-diversity,,patch-5~flip
+corpus1-5s:64220,-fractal,,fractal,,
+corpus1-5s:64419,-fractal-fill,,fractal-fill,,
+corpus1-5s:64688,-fractal,,fractal,,
+corpus1-5s:66204,-interesting,,interesting,,
+corpus1-5s:67762,+chaos +noise +phase-diversity +population-dance +scatter +self-sustained -zebra,,zebra,interesting for population balance and self-sustained behavior,fill-sparse
+corpus1-5s:68262,-fireworks -fractal-fill,,fractal-fill; fireworks,,
+corpus1-5s:68555,-glider,,glider,,
+corpus1-5s:68733,-porous-media -surface-tension,,porous-media; surface-tension,,
+corpus1-5s:69147,-surface-tension,,surface-tension,,
+corpus1-5s:69288,-sponge,,sponge,,patch-5~flip
+corpus1-5s:70957,+oscillator,,oscillator,,
+corpus1-5s:71010,-porous-media,,porous-media,,
+corpus1-5s:73770,-size-diversity,,size-diversity,what might seem large and small features are actually parts of the background,patch-5~flip
+corpus1-5s:74619,+balloon -proliferator,,proliferator,but a few nice little baloons here,fill-uniform
+corpus1-5s:74620,-interesting,,interesting,,
+corpus1-5s:74624,+blank +fast-drain -fireworks -fractal-fill,,fractal-fill; fireworks,,patch-5
+corpus1-5s:74659,+fractal +fractal-fill +maze -partition +still,,partition,,pixel-1~flip
+corpus1-5s:74737,-glider,,glider,,
+corpus1-5s:74750,-sponge,,sponge,too much chaotic dynamics,patch-5
+corpus1-5s:75051,-surface-tension,,surface-tension,,
+corpus1-5s:75660,-fireworks,,fireworks,,
+corpus1-5s:75951,-surface-tension,,surface-tension,,
+corpus1-5s:77379,+size-diversity,,size-diversity,,patch-5~flip
+corpus1-5s:77670,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:77680,-interesting,,interesting,,
+corpus1-5s:78417,-porous-media,,porous-media,,
+corpus1-5s:80380,+phase-diversity,,phase-diversity,,fill-sparse
+corpus1-5s:80381,+crystallization +oscillator +partition +zebra,1 3 4 5 12 24 60 120,best of wanted; crystallization; partition,freezes in ~600 steps,fill-sparse~flip
+corpus1-5s:80384,-size-diversity +zebra,,zebra; size-diversity,,patch-5
+corpus1-5s:82021,-crystallization -size-diversity,,crystallization; size-diversity,,pixel-1~flip
+corpus1-5s:84567,-fractal-fill +still,,fractal-fill,,pixel-1
+corpus1-5s:84709,-glider,,glider,,
+corpus1-5s:84879,+zebra,,zebra,,fill-uniform
+corpus1-5s:84882,-crystallization +drain -size-diversity,,crystallization; size-diversity,,pixel-1
+corpus1-5s:85284,+coarse -fast-crystallization,,fast-crystallization; coarse,,fill-uniform
+corpus1-5s:86964,-size-diversity,,size-diversity,"no objects are seen clearly, nothing to measure size of",patch-5~flip
+corpus1-5s:88853,-sponge,,sponge,,patch-5
+corpus1-5s:89182,-glider,,glider,,
+corpus1-5s:91197,-porous-media,,porous-media,,
+corpus1-5s:91203,-fireworks,,fireworks,,
+corpus1-5s:91395,-surface-tension,,surface-tension,,
+corpus1-5s:92630,-coarse +fast-crystallization +interesting +islands +oscillator +phase-diversity -porous-media +rich-dynamics +size-diversity +still,1 2,best of wanted; fast-crystallization; porous-media; coarse,"interesting rule, complex dynamics inside green phase, I tried 500x500",fill-sparse~flip
+corpus1-5s:92637,+chaos -crystallization +partition +phase-diversity +population-dance +slow-drain +still +underpopulated -zebra,,best of wanted; crystallization; zebra; phase-diversity,"no zebra at all, dies in ~1200 steps | no zebra here at all",fill-uniform
+corpus1-5s:92639,+partition,,partition,,fill-sparse~flip
+corpus1-5s:93249,+drain +hv-lines +oscillator +phase-diversity +population-dance +porous-media +sponge -zebra,,zebra,"lines are too short for zebra, interesting for porous media and rare phase diversity",fill-uniform
+corpus1-5s:93251,+phase-diversity,,phase-diversity,,fill-sparse~flip
+corpus1-5s:97843,+dumb-fill -partition,,partition,,pixel-1~flip
+corpus1-5s:98109,-surface-tension,,surface-tension,Nothing even close to surface-tension,fill-uniform
+corpus1-5s:98151,-fireworks -fractal-fill,,fractal-fill; fireworks,,
+corpus1-5s:98231,+blank +fast-drain -fireworks -fractal-fill,,fractal-fill; fireworks,dies in 7 steps,patch-5
+corpus1-5s:99965,+bubble -fast-crystallization +fast-drain -interesting +oscillator +underpopulated,,interesting; fast-crystallization,,fill-sparse~flip
+corpus1-5s:101846,-glider,,glider,,
+corpus1-5s:103392,+bubble -coarse +drain -fast-crystallization +fast-drain +still +underpopulated,,best of wanted; fast-crystallization; coarse,dies in ~130 steps,fill-uniform
+corpus1-5s:103393,+bubble +drain -interesting +oscillator +still +underpopulated,1 4,interesting,dies in 82 steps,fill-sparse
+corpus1-5s:103394,-porous-media,,porous-media,,
+corpus1-5s:104486,+blank +fast-drain -fireworks -fractal-fill,,fractal-fill; fireworks,,patch-5
+corpus1-5s:104706,+phase-diversity +sponge -zebra,,zebra; phase-diversity,,fill-uniform
+corpus1-5s:105390,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:105391,-coarse -fast-crystallization,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:105395,+proliferator,,proliferator,,patch-5
+corpus1-5s:105755,-fractal,,fractal,,
+corpus1-5s:105773,-fractal,,fractal,,
+corpus1-5s:106781,-fractal,,fractal,,
+corpus1-5s:106839,-porous-media,,porous-media,,
+corpus1-5s:106845,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:107966,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-sparse~flip
+corpus1-5s:108726,+oscillator,,oscillator,,
+corpus1-5s:110034,+zebra,,zebra,,fill-uniform
+corpus1-5s:110038,-partition,,best of wanted; partition,"no clear domains seen, but nice still texture at end",pixel-1~flip
+corpus1-5s:110040,+crystallization +oscillator -phase-diversity -sponge +zebra,,phase-diversity; sponge; oscillator,,patch-5~flip
+corpus1-5s:110295,-surface-tension,,surface-tension,Nothing even close to surface-tension,fill-uniform
+corpus1-5s:110301,-fractal-fill,,fractal-fill,,
+corpus1-5s:110796,-fireworks,,fireworks,,
+corpus1-5s:110980,-glider,,glider,,
+corpus1-5s:111831,-fractal-fill,,fractal-fill,,
+corpus1-5s:112221,-surface-tension,,surface-tension,,
+corpus1-5s:113563,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:113824,-glider,,glider,,
+corpus1-5s:113949,-interesting,,interesting,,
+corpus1-5s:113955,+oscillator +partition,,partition; oscillator,,patch-5~flip
+corpus1-5s:114571,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:114788,-glider,,glider,,
+corpus1-5s:115215,-sponge,,sponge,,patch-5~flip
+corpus1-5s:116394,-fractal-fill,,fractal-fill,,
+corpus1-5s:117461,+broken-maze +drain -interesting +still +zebra,,interesting,freezes after ~110 steps,fill-sparse~flip
+corpus1-5s:117462,+zebra,,zebra,,pixel-1
+corpus1-5s:119369,+phase-diversity +sponge -zebra,,zebra; phase-diversity,,fill-sparse~flip
+corpus1-5s:119830,+crystallization -partition -phase-diversity -size-diversity +zebra,,best of wanted; crystallization; partition; zebra; size-diversity; phase-diversity,"no clear domains seen | no partitions are seen clearly | when crystallization counts, phase-diversity usually doesn't",pixel-1~flip
+corpus1-5s:120065,+blank +fast-drain -fireworks,,fireworks,,patch-5
+corpus1-5s:120717,-porous-media,,porous-media,,
+corpus1-5s:120723,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:121410,-surface-tension,,surface-tension,,
+corpus1-5s:121549,+size-diversity,,size-diversity,"an interesting (novelty) thing here is that proliferation is slow, yet area boundary is clean",pixel-1~flip
+corpus1-5s:121581,+drain -proliferator,,proliferator,,fill-uniform
+corpus1-5s:124290,+noise -phase-diversity +population-dance -zebra,,zebra; phase-diversity,one phase is blank background,fill-uniform
+corpus1-5s:124293,-sponge +underpopulated,,sponge,,pixel-1
+corpus1-5s:126523,-glider,,glider,,
+corpus1-5s:126803,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-sparse~flip
+corpus1-5s:128103,-fireworks,,fireworks,,
+corpus1-5s:128486,-glider,,glider,,
+corpus1-5s:128813,-sponge,,sponge,,patch-5
+corpus1-5s:129348,-porous-media,,porous-media,,
+corpus1-5s:129353,-fireworks,,fireworks,,
+corpus1-5s:129354,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:129969,-porous-media,,porous-media,,
+corpus1-5s:129992,+oscillator,,oscillator,,
+corpus1-5s:130032,+coarse -fast-crystallization +fast-drain +islands -porous-media +still -surface-tension +underpopulated,,fast-crystallization; porous-media; coarse; surface-tension,,fill-uniform
+corpus1-5s:131379,+oscillator,,oscillator,,
+corpus1-5s:132404,-fireworks,,fireworks,,
+corpus1-5s:133070,-fireworks,,fireworks,,
+corpus1-5s:134678,+oscillator,,oscillator,,
+corpus1-5s:135140,-fractal,,fractal,,
+corpus1-5s:135515,+oscillator,,oscillator,,
+corpus1-5s:136044,-surface-tension,,surface-tension,,
+corpus1-5s:136050,+fast-drain -fractal-fill +still,,fractal-fill,,patch-5~flip
+corpus1-5s:136126,-crystallization +drain +oscillator +population-dance +scatter +still,,crystallization,,fill-sparse
+corpus1-5s:136431,+fast-drain +oscillator -proliferator +sponge,,proliferator,a perfect sponge once settled,fill-uniform
+corpus1-5s:136738,-phase-diversity -zebra,,zebra; phase-diversity,,fill-sparse
+corpus1-5s:136886,+chaos -fractal +noise +proliferator +worm,,fractal,a case of worm here,patch-5
+corpus1-5s:137556,+drain -proliferator,,proliferator,,fill-uniform
+corpus1-5s:137557,-interesting,,interesting,,
+corpus1-5s:138296,-glider,,glider,,
+corpus1-5s:138324,-crystallization +drain +islands -size-diversity +sponge -zebra,,best of wanted; crystallization; zebra; size-diversity,,pixel-1
+corpus1-5s:138425,+chaos +lateral-branching +proliferator -size-diversity +worm,,size-diversity,"interesting here is appearance of short-lived worms whose tail produces laterally-moving worms, best viewed at a larger size",patch-5
+corpus1-5s:138582,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:138583,+bubble +coarse -fast-crystallization +fast-drain +glider +islands +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:138898,-glider,,glider,,
+corpus1-5s:138953,-proliferator,,proliferator,,fill-sparse~flip
+corpus1-5s:139271,+oscillator,,oscillator,,patch-5
+corpus1-5s:140959,+broken-maze +drain -interesting +still +zebra,,interesting,,fill-sparse
+corpus1-5s:140960,-partition,,best of wanted; partition,no clear domains seen,fill-sparse~flip
+corpus1-5s:141054,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:142799,+fast-drain -fractal-fill +still,,fractal-fill,,patch-5
+corpus1-5s:143497,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:144244,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,too underpopulated to count as crystallization,fill-sparse
+corpus1-5s:144438,+fast-drain -fractal-fill +still,,fractal-fill,,patch-5~flip
+corpus1-5s:144549,-interesting,,interesting,,
+corpus1-5s:144550,-partition,,partition,no partitions are seen clearly,fill-sparse
+corpus1-5s:144551,+oscillator,,oscillator,,
+corpus1-5s:146062,-glider,,glider,,
+corpus1-5s:146732,-fractal,,fractal,,
+corpus1-5s:146963,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-sparse~flip
+corpus1-5s:149283,-porous-media,,porous-media,,
+corpus1-5s:149288,+proliferator,,proliferator,,patch-5
+corpus1-5s:149634,-crystallization +drain +oscillator +partition -phase-diversity +population-dance +still +zebra,1 2 4 6 7 84,best of wanted; crystallization; zebra; phase-diversity,freezes in ~750 steps | I'd rather classify it as drain,fill-uniform
+corpus1-5s:149636,-interesting,,interesting,,
+corpus1-5s:149640,+oscillator +partition +proliferator +still +zebra,1 2 4,partition,"novelty behavior, proliferator starts from a random patch (unlike baloon) and freezes midway",patch-5~flip
+corpus1-5s:150936,-fractal-fill,,fractal-fill,,
+corpus1-5s:153059,+chaos -crystallization +drain +islands +oscillator +population-dance +proliferator -size-diversity -sponge,1 2 3 6 12 36,best of wanted; crystallization; size-diversity; sponge,freezes in ~900 steps | see above | not enough to call it size diversity,patch-5
+corpus1-5s:153554,-fractal,,fractal,,
+corpus1-5s:153819,-surface-tension,,surface-tension,,
+corpus1-5s:155408,+fast-drain -fractal-fill +oscillator +still,,fractal-fill,,patch-5
+corpus1-5s:155409,+chaos +noise -partition -phase-diversity +proliferator +scatter +size-diversity +slow,,best of wanted; partition; size-diversity; phase-diversity,but more interesting here is slow proliferation,patch-5~flip
+corpus1-5s:156344,+chaos -fractal +noise +proliferator,,fractal,,patch-5
+corpus1-5s:156663,+surface-tension,,surface-tension,just a little bit of surface-tension,fill-uniform
+corpus1-5s:156813,+size-diversity,,size-diversity,,patch-5~flip
+corpus1-5s:157173,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:157807,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:160304,+proliferator,,proliferator,,patch-5
+corpus1-5s:160682,-fractal,,fractal,,
+corpus1-5s:161271,-phase-diversity -zebra,,zebra; phase-diversity,phases look similar,fill-uniform
+corpus1-5s:162384,+oscillator,,oscillator,,
+corpus1-5s:162428,-crystallization +drain -size-diversity,,best of wanted; crystallization; size-diversity,,patch-5
+corpus1-5s:162865,+crystallization,,best of wanted; crystallization,but may also be classified as drain because of more melting than crystallization would typically have,fill-sparse
+corpus1-5s:162869,-size-diversity,,size-diversity,,patch-5
+corpus1-5s:164480,-fractal,,fractal,,
+corpus1-5s:164872,+crystallization -interesting +oscillator +partition +still +zebra,,interesting,freezes after ~140 steps,fill-sparse
+corpus1-5s:164873,+crystallization +oscillator +partition +still +zebra,,best of wanted; partition,,fill-sparse~flip
+corpus1-5s:164877,+crystallization -phase-diversity,,phase-diversity,,patch-5~flip
+corpus1-5s:165033,+drain -interesting +oscillator +sponge +still,1 2,interesting,freezes after ~100 steps,fill-uniform
+corpus1-5s:165312,-proliferator -surface-tension,,surface-tension; proliferator,,fill-uniform
+corpus1-5s:167450,-fractal,,fractal,,
+corpus1-5s:168099,-fireworks,,fireworks,,
+corpus1-5s:168683,-fractal,,fractal,,
+corpus1-5s:169993,+drain -proliferator,,proliferator,,fill-sparse
+corpus1-5s:171093,+coarse +islands +oscillator +phase-diversity +population-dance +sponge,,sponge,,pixel-1
+corpus1-5s:174218,+fast-drain -fractal-fill +still,,fractal-fill,,patch-5
+corpus1-5s:177968,+oscillator,,oscillator,,
+corpus1-5s:181622,-glider,,glider,,
+corpus1-5s:181719,-surface-tension,,surface-tension,,
+corpus1-5s:181922,-fractal,,fractal,,
+corpus1-5s:182004,-fireworks,,fireworks,,
+corpus1-5s:182157,+oscillator,,oscillator,,patch-5~flip
+corpus1-5s:182332,+broken-maze +drain -interesting +still +zebra,,interesting,,fill-sparse
+corpus1-5s:182886,+oscillator,,oscillator,,
+corpus1-5s:188051,-partition,,partition,no partitions are seen clearly,patch-5
+corpus1-5s:188254,-glider,,glider,,
+corpus1-5s:188735,+oscillator,,oscillator,,
+corpus1-5s:190607,-fireworks,,fireworks,,
+corpus1-5s:191223,-interesting,,interesting,,
+corpus1-5s:193942,-crystallization +drain +oscillator +population-dance +scatter +still,,crystallization,,fill-sparse
+corpus1-5s:194303,+phase-diversity,,phase-diversity,,fill-sparse~flip
+corpus1-5s:194306,-size-diversity,,size-diversity,,patch-5
+corpus1-5s:194307,+crystallization +drain +oscillator +partition +zebra,1 2,best of wanted; crystallization; partition; zebra,but could also be qualified as drain,patch-5~flip
+corpus1-5s:195445,-interesting,,interesting,,
+corpus1-5s:195798,+crystallization +fractal +fractal-fill +oscillator +partition +zebra,,partition,,pixel-1
+corpus1-5s:195976,-glider,,glider,,
+corpus1-5s:196077,-sponge,,sponge,,pixel-1
+corpus1-5s:199928,+oscillator,,oscillator,,
+corpus1-5s:200250,+drain -proliferator,,proliferator,,fill-uniform
+corpus1-5s:200723,+oscillator,,oscillator,,
+corpus1-5s:201029,+maze -sponge,,sponge,,patch-5
+corpus1-5s:201420,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:201759,-fireworks -fractal-fill,,fractal-fill; fireworks,,
+corpus1-5s:203214,-fractal-fill +still,,fractal-fill,,pixel-1
+corpus1-5s:203294,+oscillator,,oscillator,,
+corpus1-5s:204471,-interesting,,interesting,,
+corpus1-5s:204472,+phase-diversity,,phase-diversity,,fill-sparse
+corpus1-5s:204796,+zebra,,zebra,,fill-sparse
+corpus1-5s:204797,+broken-maze +oscillator -partition -phase-diversity +still +zebra,1 2,best of wanted; partition; phase-diversity,no clear domains seen,fill-sparse~flip
+corpus1-5s:205336,-interesting,,interesting,,
+corpus1-5s:211235,-fireworks,,fireworks,,
+corpus1-5s:212952,+chaos +islands +noise +phase-diversity +population-dance +proliferator +self-sustained -sponge,,sponge,too much dynamics,pixel-1
+corpus1-5s:214719,-size-diversity,,size-diversity,,patch-5~flip
+corpus1-5s:214786,-glider,,glider,,
+corpus1-5s:216199,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:216393,+oscillator,,oscillator,,
+corpus1-5s:218013,+chaos -crystallization +phase-diversity +population-dance +proliferator +self-sustained +size-diversity,,crystallization; size-diversity,,patch-5~flip
+corpus1-5s:218336,+proliferator,,proliferator,,patch-5
+corpus1-5s:218930,+oscillator,,oscillator,,
+corpus1-5s:219132,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,too underpopulated to count as crystallization,fill-uniform
+corpus1-5s:219205,-glider,,glider,,
+corpus1-5s:219219,+sponge,,sponge,,patch-5~flip
+corpus1-5s:219447,-porous-media,,porous-media,,
+corpus1-5s:219453,+blank +fast-drain -fireworks -fractal-fill,,fractal-fill; fireworks,,patch-5~flip
+corpus1-5s:220248,-porous-media,,porous-media,,
+corpus1-5s:220253,-fireworks,,fireworks,,
+corpus1-5s:220254,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:221923,+drain -proliferator,,proliferator,,fill-sparse
+corpus1-5s:221924,-interesting,,interesting,,
+corpus1-5s:221928,-fireworks,,fireworks,,
+corpus1-5s:222504,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:222723,+coarse -fast-crystallization +fast-drain,,fast-crystallization; coarse,"2026-12-24: fast-drain, not fast-crystallization",fill-uniform
+corpus1-5s:222724,+drain -interesting,,interesting,dies in 96 steps,fill-sparse
+corpus1-5s:223493,-fractal,,fractal,,
+corpus1-5s:224591,+oscillator,,oscillator,,
+corpus1-5s:224592,+broken-maze -sponge,,sponge,,patch-5~flip
+corpus1-5s:225680,+oscillator,,oscillator,,
+corpus1-5s:226173,-crystallization +drain,,best of wanted; crystallization,,pixel-1
+corpus1-5s:226175,-size-diversity,,size-diversity,,patch-5
+corpus1-5s:227630,+crystallization,,crystallization,"but could also be drain+population-dance+still, due to a bit of extra melting",fill-sparse~flip
+corpus1-5s:227647,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:227882,-glider,,glider,,
+corpus1-5s:229181,-fractal,,fractal,,
+corpus1-5s:230657,-size-diversity,,size-diversity,,patch-5
+corpus1-5s:231197,-sponge +underpopulated,,sponge,,patch-5
+corpus1-5s:231773,-fractal,,fractal,,
+corpus1-5s:233244,-surface-tension,,surface-tension,,
+corpus1-5s:233250,-fireworks,,fireworks,,
+corpus1-5s:234563,-fractal,,fractal,,
+corpus1-5s:235929,+crystallization +islands +phase-diversity +sponge -zebra,,best of wanted; crystallization; zebra; phase-diversity,but may also be classified as drain because of more melting than crystallization would typically have,pixel-1
+corpus1-5s:235932,+sponge,,sponge,,patch-5~flip
+corpus1-5s:236475,+partition +zebra,,partition; zebra,,fill-uniform
+corpus1-5s:236476,+phase-diversity,,phase-diversity,,fill-sparse
+corpus1-5s:236479,-crystallization +drain -size-diversity +zebra,,best of wanted; crystallization; size-diversity,too much melting,pixel-1~flip
+corpus1-5s:236791,+broken-maze -crystallization +drain +phase-diversity +population-dance +still -zebra,,best of wanted; crystallization; zebra; phase-diversity,"too short lines to call them a zebra, but probably could be",fill-sparse
+corpus1-5s:237519,-surface-tension,,surface-tension,,
+corpus1-5s:237524,-fireworks,,fireworks,,
+corpus1-5s:241380,-phase-diversity -zebra,,zebra; phase-diversity,one of two phases counts as blank background,fill-uniform
+corpus1-5s:241497,-porous-media,,porous-media,,
+corpus1-5s:241502,-fireworks,,fireworks,,
+corpus1-5s:241584,+sponge,,sponge,"too much chaotic dynamics, though motionless phase is a sponge, just every piece of it lives short",patch-5~flip
+corpus1-5s:242138,-interesting,,interesting,,
+corpus1-5s:242499,+balloon +partition,,best of wanted; partition,novelty like in 30909 (baloon),pixel-1
+corpus1-5s:242501,+scatter -sponge,,sponge,,patch-5
+corpus1-5s:242798,-fractal,,fractal,,
+corpus1-5s:250582,-sponge,,sponge,"too much dynamics, no phase looks like a sponge",pixel-1~flip
+corpus1-5s:251220,+fractal +fractal-fill +hv-lines +islands -partition +still,,partition,,pixel-1
+corpus1-5s:251483,+proliferator,,proliferator,,patch-5
+corpus1-5s:251547,-fractal-fill,,fractal-fill,,
+corpus1-5s:251921,+coarse -fast-crystallization +fast-drain +islands -porous-media +still +underpopulated,,fast-crystallization; porous-media; coarse,,fill-sparse~flip
+corpus1-5s:252714,+crystallization,,crystallization,,pixel-1
+corpus1-5s:252716,+sponge,,sponge,motionless phase shows one of the best examples of sponge,patch-5
+corpus1-5s:253756,+broken-maze +drain -interesting +still +zebra,,interesting,freezes after ~93 steps,fill-sparse
+corpus1-5s:254786,-fractal,,fractal,,
+corpus1-5s:255812,-fractal,,fractal,,
+corpus1-5s:256284,-surface-tension,,surface-tension,,
+corpus1-5s:256289,+oscillator,,oscillator,,
+corpus1-5s:256637,+coarse +fast-crystallization,,fast-crystallization; coarse,,fill-sparse~flip
+corpus1-5s:257655,-crystallization -size-diversity,,crystallization; size-diversity,,pixel-1
+corpus1-5s:258373,-glider,,glider,,
+corpus1-5s:258905,+coarse +phase-diversity +population-dance +porous-media +size-diversity +slow-drain -zebra,,zebra; phase-diversity,,fill-sparse~flip
+corpus1-5s:258907,+size-diversity,,size-diversity,,pixel-1~flip
+corpus1-5s:260798,+chaos -fractal +noise +proliferator,,fractal,,patch-5
+corpus1-5s:260991,-interesting,,interesting,,
+corpus1-5s:261036,-porous-media,,porous-media,,
+corpus1-5s:262823,+proliferator,,proliferator,,patch-5
+corpus1-5s:262824,-fractal-fill,,fractal-fill,,
+corpus1-5s:263205,-surface-tension,,surface-tension,,
+corpus1-5s:263441,-glider,,glider,,
+corpus1-5s:264404,-interesting,,interesting,,
+corpus1-5s:267958,-glider,,glider,,
+corpus1-5s:268626,+dumb-fill -partition,,partition,,pixel-1
+corpus1-5s:268840,+coarse -fast-crystallization +fast-drain +islands +still +underpopulated,,fast-crystallization; coarse,,fill-sparse

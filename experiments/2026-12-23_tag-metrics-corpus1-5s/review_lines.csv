@@ -1,0 +1,541 @@
+run,list,list_tag,verdict,tags,periods,comment,source,start,score
+corpus1-5s:222724,interesting,interesting,-,drain,,dies in 96 steps,listed,fill-sparse,0.999
+corpus1-5s:117461,interesting,interesting,-,broken-maze zebra still drain,,freezes after ~110 steps,listed,fill-sparse~flip,0.999
+corpus1-5s:140959,interesting,interesting,-,broken-maze zebra still drain,,freezes after ~110 steps,same as above,fill-sparse,0.999
+corpus1-5s:182332,interesting,interesting,-,broken-maze zebra still drain,,freezes after ~110 steps,same as above,fill-sparse,0.999
+corpus1-5s:103393,interesting,interesting,-,drain bubble still underpopulated oscillator,1 4,dies in 82 steps,listed,fill-sparse,0.999
+corpus1-5s:253756,interesting,interesting,-,broken-maze zebra still drain,,freezes after ~93 steps,listed,fill-sparse,0.999
+corpus1-5s:164872,interesting,interesting,-,partition zebra still oscillator crystallization,,freezes after ~140 steps,listed,fill-sparse,0.999
+corpus1-5s:26244,interesting,interesting,-,broken-maze still drain,,freezes after ~100 steps,listed,fill-uniform,0.999
+corpus1-5s:165033,interesting,interesting,-,sponge still drain oscillator,1 2,freezes after ~100 steps,listed,fill-uniform,0.999
+corpus1-5s:60841,interesting,interesting,-,sponge islands still drain,,freezes after ~100 steps,listed,fill-sparse,0.999
+corpus1-5s:22187,interesting,interesting,-,broken-maze zebra drain oscillator,1 2,freezes after ~110 steps,listed,fill-sparse~flip,0.998
+corpus1-5s:27414,interesting,interesting,-,,,,gap,,
+corpus1-5s:113949,interesting,interesting,-,,,,gap,,
+corpus1-5s:221924,interesting,interesting,-,,,,gap,,
+corpus1-5s:260991,interesting,interesting,-,,,,gap,,
+corpus1-5s:264404,interesting,interesting,-,,,,gap,,
+corpus1-5s:242138,interesting,interesting,-,,,,gap,,
+corpus1-5s:57970,interesting,interesting,-,,,,gap,,
+corpus1-5s:99965,interesting,interesting,-,,,,gap,,
+corpus1-5s:77680,interesting,interesting,-,,,,gap,,
+corpus1-5s:204471,interesting,interesting,-,,,,gap,,
+corpus1-5s:205336,interesting,interesting,-,,,,gap,,
+corpus1-5s:7220,interesting,interesting,-,,,,gap,,
+corpus1-5s:144549,interesting,interesting,-,,,,gap,,
+corpus1-5s:149636,interesting,interesting,-,,,,gap,,
+corpus1-5s:191223,interesting,interesting,-,,,,gap,,
+corpus1-5s:195445,interesting,interesting,-,,,,gap,,
+corpus1-5s:66204,interesting,interesting,-,,,,gap,,
+corpus1-5s:137557,interesting,interesting,-,,,,gap,,
+corpus1-5s:74620,interesting,interesting,-,,,,gap,,
+corpus1-5s:46782,best of wanted,partition,+,drain zebra partition oscillator,1 2,freezes in ~1400 steps,listed,fill-uniform,1.000
+corpus1-5s:194307,best of wanted,partition,+,drain zebra partition oscillator,1 2,freezes in ~1400 steps,same as above,patch-5~flip,1.000
+corpus1-5s:53832,best of wanted,partition,+,proliferator zebra partition still,,freezes in 91 steps,listed,pixel-1,1.000
+corpus1-5s:153059,best of wanted,crystallization,-,proliferator chaos drain population-dance islands oscillator,1 2 3 6 12 36,freezes in ~900 steps,listed,patch-5,1.000
+corpus1-5s:57618,best of wanted,glider,-,bubble fast-drain still blank,,"dies in 14 steps, no glider",listed,fill-uniform,1.000
+corpus1-5s:80381,best of wanted,partition,+,partition crystallization zebra oscillator,1 3 4 5 12 24 60 120,freezes in ~600 steps,listed,fill-sparse~flip,1.000
+corpus1-5s:103392,best of wanted,fast-crystallization,-,bubble drain underpopulated still fast-drain,,dies in ~130 steps,listed,fill-uniform,1.000
+corpus1-5s:149634,best of wanted,zebra,+,zebra partition drain population-dance still oscillator,1 2 4 6 7 84,freezes in ~750 steps,listed,fill-uniform,1.000
+corpus1-5s:164873,best of wanted,partition,+,partition crystallization zebra still oscillator,,,listed,fill-sparse~flip,1.000
+corpus1-5s:24165,best of wanted,crystallization,+,coarse islands scatter crystallization oscillator,,novelty texture after crystallization,listed,fill-uniform,1.000
+corpus1-5s:34088,best of wanted,crystallization,+,,,,listed,patch-5,1.000
+corpus1-5s:110038,best of wanted,partition,-,,,"no clear domains seen, but nice still texture at end",listed,pixel-1~flip,1.000
+corpus1-5s:236479,best of wanted,crystallization,-,drain zebra,,too much melting,listed,pixel-1~flip,1.000
+corpus1-5s:30909,best of wanted,partition,+,,,"novelty behavior, a baloon inflates and freezes",listed,pixel-1,1.000
+corpus1-5s:119830,best of wanted,partition,-,,,no clear domains seen,listed,pixel-1~flip,1.000
+corpus1-5s:140960,best of wanted,partition,-,,,no clear domains seen,listed,fill-sparse~flip,1.000
+corpus1-5s:92637,best of wanted,zebra,-,chaos partition population-dance phase-diversity slow-drain underpopulated still,,"no zebra at all, dies in ~1200 steps",listed,fill-uniform,1.000
+corpus1-5s:162428,best of wanted,crystallization,-,drain,,,listed,patch-5,1.000
+corpus1-5s:226173,best of wanted,crystallization,-,drain,,,listed,pixel-1,1.000
+corpus1-5s:204797,best of wanted,partition,-,zebra broken-maze still oscillator,1 2,no clear domains seen,listed,fill-sparse~flip,1.000
+corpus1-5s:242499,best of wanted,partition,+,,,novelty like in 30909 (baloon),listed,pixel-1,1.000
+corpus1-5s:236791,best of wanted,phase-diversity,+,,,,listed,fill-sparse,1.000
+corpus1-5s:15727,best of wanted,partition,-,,,"novelty (?), 4 worms in all directions",listed,pixel-1~flip,1.000
+corpus1-5s:49898,best of wanted,partition,-,drain zebra broken-maze still oscillator,,,listed,fill-sparse~flip,1.000
+corpus1-5s:155409,best of wanted,size-diversity,+,proliferator slow chaos scatter size-diversity noise,,but more interesting here is slow proliferation,listed,patch-5~flip,1.000
+corpus1-5s:138324,best of wanted,crystallization,-,drain,,,listed,pixel-1,1.000
+corpus1-5s:92630,best of wanted,fast-crystallization,+,interesting islands size-diversity phase-diversity fast-crystallization rich-dynamics still oscillator,1 2,"interesting rule, complex dynamics inside green phase, I tried 500x500",listed,fill-sparse~flip,1.000
+corpus1-5s:29745,best of wanted,crystallization,+,,,novelty texture partly similar to that of 24165,listed,fill-uniform,1.000
+corpus1-5s:162865,best of wanted,crystallization,+,,,but may also be classified as drain because of more melting than crystallization would typically have,listed,fill-sparse,1.000
+corpus1-5s:235929,best of wanted,crystallization,+,,,but may also be classified as drain because of more melting than crystallization would typically have,same as above,pixel-1,1.000
+corpus1-5s:153059,crystallization,crystallization,-,,,see above,listed,patch-5,1.000
+corpus1-5s:194307,crystallization,crystallization,+,,,but could also be qualified as drain,listed,patch-5~flip,1.000
+corpus1-5s:24165,crystallization,crystallization,+,,,,listed,fill-uniform,1.000
+corpus1-5s:46784,crystallization,crystallization,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:149634,crystallization,crystallization,-,,,I'd rather classify it as drain,listed,fill-uniform,1.000
+corpus1-5s:34088,crystallization,crystallization,+,,,,listed,patch-5,1.000
+corpus1-5s:236479,crystallization,crystallization,-,drain zebra,,too much melting,listed,pixel-1~flip,1.000
+corpus1-5s:80381,crystallization,crystallization,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:162428,crystallization,crystallization,-,drain,,,listed,patch-5,1.000
+corpus1-5s:226173,crystallization,crystallization,-,drain,,,listed,pixel-1,1.000
+corpus1-5s:138324,crystallization,crystallization,-,drain,,,listed,pixel-1,1.000
+corpus1-5s:29745,crystallization,crystallization,+,,,,listed,fill-uniform,1.000
+corpus1-5s:162865,crystallization,crystallization,+,,,,listed,fill-sparse,1.000
+corpus1-5s:235929,crystallization,crystallization,+,,,but may also be classified as drain because of more melting than crystallization would typically have,listed,pixel-1,1.000
+corpus1-5s:23816,crystallization,crystallization,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:257655,crystallization,crystallization,-,,,,listed,pixel-1,1.000
+corpus1-5s:82021,crystallization,crystallization,-,,,,listed,pixel-1~flip,1.000
+corpus1-5s:92637,crystallization,crystallization,-,population-dance slow-drain,,,listed,fill-uniform,1.000
+corpus1-5s:218013,crystallization,crystallization,-,proliferator population-dance size-diversity phase-diversity self-sustained chaos,,,listed,patch-5~flip,1.000
+corpus1-5s:236791,crystallization,crystallization,-,drain population-dance phase-diversity still broken-maze,,,listed,fill-sparse,1.000
+corpus1-5s:21953,crystallization,crystallization,+,,,novelty texture partly similar to that of 24165,listed,fill-sparse~flip,1.000
+corpus1-5s:84882,crystallization,crystallization,-,drain,,,listed,pixel-1,1.000
+corpus1-5s:119830,crystallization,crystallization,+,,,,listed,pixel-1~flip,1.000
+corpus1-5s:10453,crystallization,crystallization,-,drain,,,listed,pixel-1~flip,1.000
+corpus1-5s:227630,crystallization,crystallization,+,,,"but could also be drain+population-dance+still, due to a bit of extra melting",listed,fill-sparse~flip,1.000
+corpus1-5s:55740,crystallization,crystallization,+,,,"but could also be drain+population-dance+still, due to a bit of extra melting",same as above,pixel-1,0.999
+corpus1-5s:252714,crystallization,crystallization,+,,,"but could also be drain+population-dance+still, due to a bit of extra melting",same as above,pixel-1,0.999
+corpus1-5s:23640,crystallization,crystallization,+,,,,listed,patch-5~flip,0.999
+corpus1-5s:136126,crystallization,crystallization,-,drain population-dance still scatter oscillator,,,listed,fill-sparse,0.999
+corpus1-5s:193942,crystallization,crystallization,-,drain population-dance still scatter oscillator,,,same as above,fill-sparse,0.999
+corpus1-5s:103392,fast-crystallization,fast-crystallization,-,,,,listed,fill-uniform,1.000
+corpus1-5s:92630,fast-crystallization,fast-crystallization,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:105391,fast-crystallization,fast-crystallization,-,,,,listed,fill-sparse,1.000
+corpus1-5s:14473,fast-crystallization,fast-crystallization,-,fast-drain bubble underpopulated still islands coarse,,,listed,fill-sparse,1.000
+corpus1-5s:130032,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,,listed,fill-uniform,0.999
+corpus1-5s:48871,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,,same as above,fill-sparse,0.999
+corpus1-5s:138583,fast-crystallization,fast-crystallization,-,fast-drain bubble underpopulated islands coarse glider,,,listed,fill-sparse,0.999
+corpus1-5s:256637,fast-crystallization,fast-crystallization,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:43245,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,,listed,fill-uniform,0.999
+corpus1-5s:99965,fast-crystallization,fast-crystallization,-,fast-drain bubble oscillator underpopulated,,,listed,fill-sparse~flip,0.999
+corpus1-5s:43029,fast-crystallization,fast-crystallization,-,worm,,but it's interesting due to moving objects,listed,fill-uniform,0.999
+corpus1-5s:85284,fast-crystallization,fast-crystallization,-,,,,listed,fill-uniform,0.999
+corpus1-5s:219132,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,listed,fill-uniform,0.999
+corpus1-5s:126803,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse~flip,0.999
+corpus1-5s:251921,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse~flip,0.999
+corpus1-5s:107966,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse~flip,0.999
+corpus1-5s:21728,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse~flip,0.999
+corpus1-5s:146963,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse~flip,0.999
+corpus1-5s:222723,fast-crystallization,fast-crystallization,-,fast-drain,,"2026-12-24: fast-drain, not fast-crystallization",corrected,fill-uniform,0.999
+corpus1-5s:57620,fast-crystallization,fast-crystallization,-,fast-drain bubble underpopulated oscillator,,,listed,fill-sparse~flip,0.999
+corpus1-5s:144244,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,listed,fill-sparse,0.999
+corpus1-5s:143497,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:12286,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:227647,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:268840,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:157807,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:44389,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:113563,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:114571,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:216199,fast-crystallization,fast-crystallization,-,fast-drain underpopulated still islands coarse,,too underpopulated to count as crystallization,same as above,fill-sparse,0.999
+corpus1-5s:194307,partition,partition,+,,,,listed,patch-5~flip,1.000
+corpus1-5s:46784,partition,partition,-,,,no partitions are seen clearly,listed,fill-sparse~flip,1.000
+corpus1-5s:53832,partition,partition,+,,,,listed,pixel-1,1.000
+corpus1-5s:80381,partition,partition,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:164873,partition,partition,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:110038,partition,partition,-,,,,listed,pixel-1~flip,1.000
+corpus1-5s:30909,partition,partition,+,,,,listed,pixel-1,1.000
+corpus1-5s:236475,partition,partition,+,,,,listed,fill-uniform,1.000
+corpus1-5s:119830,partition,partition,-,,,no partitions are seen clearly,listed,pixel-1~flip,1.000
+corpus1-5s:149640,partition,partition,+,proliferator partition still oscillator zebra,1 2 4,"novelty behavior, proliferator starts from a random patch (unlike baloon) and freezes midway",listed,patch-5~flip,1.000
+corpus1-5s:140960,partition,partition,-,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:204797,partition,partition,-,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:242499,partition,partition,+,,,,listed,pixel-1,1.000
+corpus1-5s:15727,partition,partition,-,,,,listed,pixel-1~flip,1.000
+corpus1-5s:49898,partition,partition,-,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:195798,partition,partition,+,fractal-fill crystallization fractal partition zebra oscillator,,,listed,pixel-1,1.000
+corpus1-5s:74659,partition,partition,-,fractal-fill fractal still maze,,,listed,pixel-1~flip,1.000
+corpus1-5s:57970,partition,partition,-,,,no partitions are seen clearly,listed,fill-sparse,1.000
+corpus1-5s:34084,partition,partition,+,,,,listed,fill-sparse,1.000
+corpus1-5s:113955,partition,partition,+,,,,listed,patch-5~flip,1.000
+corpus1-5s:92639,partition,partition,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:7219,partition,partition,-,,,no partitions are seen clearly,listed,fill-sparse,1.000
+corpus1-5s:155409,partition,partition,-,,,,listed,patch-5~flip,1.000
+corpus1-5s:188051,partition,partition,-,,,no partitions are seen clearly,listed,patch-5,1.000
+corpus1-5s:268626,partition,partition,-,dumb-fill,,,listed,pixel-1,1.000
+corpus1-5s:251220,partition,partition,-,fractal-fill fractal still islands hv-lines,,,listed,pixel-1,1.000
+corpus1-5s:43141,partition,partition,-,dumb-fill,,,listed,pixel-1~flip,0.999
+corpus1-5s:97843,partition,partition,-,dumb-fill,,,same as above,pixel-1~flip,0.999
+corpus1-5s:144550,partition,partition,-,,,no partitions are seen clearly,listed,fill-sparse,0.999
+corpus1-5s:57676,partition,partition,-,proliferator zebra maze still,,,listed,pixel-1~flip,0.999
+corpus1-5s:14472,porous-media,porous-media,-,,,too underpopulated to count as porous media,listed,fill-uniform,0.999
+corpus1-5s:105390,porous-media,porous-media,-,,,too underpopulated to count as porous media,same as above,fill-uniform,0.999
+corpus1-5s:130032,porous-media,porous-media,-,,,too underpopulated to count as porous media,same as above,fill-uniform,0.999
+corpus1-5s:43245,porous-media,porous-media,-,,,too underpopulated to count as porous media,same as above,fill-uniform,0.999
+corpus1-5s:138582,porous-media,porous-media,-,,,too underpopulated to count as porous media,same as above,fill-uniform,0.999
+corpus1-5s:219132,porous-media,porous-media,-,,,too underpopulated to count as porous media,same as above,fill-uniform,0.999
+corpus1-5s:48870,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:261036,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:106839,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:78417,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:220248,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:120717,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:219447,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:68733,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:91197,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:129969,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:241497,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:71010,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:92630,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:103394,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:149283,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:129348,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:21728,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:146963,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:126803,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:251921,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:107966,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:12286,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:59536,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:44389,porous-media,porous-media,-,,,,gap,,
+corpus1-5s:103392,coarse,coarse,-,,,,listed,fill-uniform,1.000
+corpus1-5s:92630,coarse,coarse,-,size-diversity,,,listed,fill-sparse~flip,1.000
+corpus1-5s:105391,coarse,coarse,-,,,,listed,fill-sparse,1.000
+corpus1-5s:14473,coarse,coarse,+,,,,listed,fill-sparse,1.000
+corpus1-5s:130032,coarse,coarse,+,,,,listed,fill-uniform,1.000
+corpus1-5s:48871,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:256637,coarse,coarse,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:43245,coarse,coarse,+,,,,listed,fill-uniform,0.999
+corpus1-5s:138583,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:219132,coarse,coarse,+,,,,listed,fill-uniform,0.999
+corpus1-5s:57620,coarse,coarse,-,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:43029,coarse,coarse,-,,,,listed,fill-uniform,0.999
+corpus1-5s:107966,coarse,coarse,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:126803,coarse,coarse,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:251921,coarse,coarse,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:21728,coarse,coarse,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:146963,coarse,coarse,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:85284,coarse,coarse,+,,,,listed,fill-uniform,0.999
+corpus1-5s:157807,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:59536,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:144244,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:227647,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:12286,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:216199,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:114571,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:143497,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:113563,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:44389,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:268840,coarse,coarse,+,,,,listed,fill-sparse,0.999
+corpus1-5s:222723,coarse,coarse,+,,,,listed,fill-uniform,0.999
+corpus1-5s:46784,zebra,zebra,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:194307,zebra,zebra,+,,,,listed,patch-5~flip,1.000
+corpus1-5s:149634,zebra,zebra,+,,,,listed,fill-uniform,1.000
+corpus1-5s:34084,zebra,zebra,+,,,,listed,fill-sparse,1.000
+corpus1-5s:92637,zebra,zebra,-,,,no zebra here at all,listed,fill-uniform,1.000
+corpus1-5s:236475,zebra,zebra,+,,,,listed,fill-uniform,1.000
+corpus1-5s:138324,zebra,zebra,-,sponge islands,,,listed,pixel-1,1.000
+corpus1-5s:204796,zebra,zebra,+,,,,listed,fill-sparse,1.000
+corpus1-5s:24165,zebra,zebra,-,,,no zebra here at all,listed,fill-uniform,1.000
+corpus1-5s:236791,zebra,zebra,-,,,"too short lines to call them a zebra, but probably could be",listed,fill-sparse,1.000
+corpus1-5s:119830,zebra,zebra,+,,,,listed,pixel-1~flip,1.000
+corpus1-5s:235929,zebra,zebra,-,sponge islands,,,listed,pixel-1,1.000
+corpus1-5s:80384,zebra,zebra,+,,,,listed,patch-5,0.999
+corpus1-5s:26579,zebra,zebra,-,population-dance chaos noise size-diversity drain,,,listed,fill-sparse~flip,0.999
+corpus1-5s:7222,zebra,zebra,+,,,,listed,pixel-1~flip,0.999
+corpus1-5s:104706,zebra,zebra,-,sponge,,,listed,fill-uniform,0.999
+corpus1-5s:67762,zebra,zebra,-,scatter phase-diversity self-sustained population-dance chaos noise,,interesting for population balance and self-sustained behavior,listed,fill-sparse,0.999
+corpus1-5s:119369,zebra,zebra,-,sponge,,,listed,fill-sparse~flip,0.999
+corpus1-5s:241380,zebra,zebra,-,,,,listed,fill-uniform,0.999
+corpus1-5s:161271,zebra,zebra,-,,,,listed,fill-uniform,0.999
+corpus1-5s:46508,zebra,zebra,-,population-dance slow-drain phase-diversity hv-lines noise chaos,,lines are too short for zebra,listed,patch-5,0.999
+corpus1-5s:9092,zebra,zebra,-,population-dance chaos noise,,interesting for very noisy phases,listed,fill-sparse~flip,0.999
+corpus1-5s:93249,zebra,zebra,-,sponge hv-lines population-dance drain oscillator porous-media phase-diversity,,"lines are too short for zebra, interesting for porous media and rare phase diversity",listed,fill-uniform,0.999
+corpus1-5s:124290,zebra,zebra,-,population-dance noise,,,listed,fill-uniform,0.999
+corpus1-5s:258905,zebra,zebra,-,coarse size-diversity phase-diversity population-dance slow-drain porous-media,,,listed,fill-sparse~flip,0.999
+corpus1-5s:84879,zebra,zebra,+,,,,listed,fill-uniform,0.999
+corpus1-5s:110034,zebra,zebra,+,,,,listed,fill-uniform,0.999
+corpus1-5s:136738,zebra,zebra,-,,,,listed,fill-sparse,0.999
+corpus1-5s:24599,zebra,zebra,-,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:117462,zebra,zebra,+,,,,listed,pixel-1,0.999
+corpus1-5s:153059,size-diversity,size-diversity,-,,,not enough to call it size diversity,listed,patch-5,1.000
+corpus1-5s:155409,size-diversity,size-diversity,+,,,,listed,patch-5~flip,1.000
+corpus1-5s:77379,size-diversity,size-diversity,+,,,,listed,patch-5~flip,1.000
+corpus1-5s:86964,size-diversity,size-diversity,-,,,"no objects are seen clearly, nothing to measure size of",listed,patch-5~flip,1.000
+corpus1-5s:230657,size-diversity,size-diversity,-,,,"no objects are seen clearly, nothing to measure size of",same as above,patch-5,1.000
+corpus1-5s:46788,size-diversity,size-diversity,-,,,,listed,patch-5~flip,1.000
+corpus1-5s:236479,size-diversity,size-diversity,-,,,,listed,pixel-1~flip,0.999
+corpus1-5s:194306,size-diversity,size-diversity,-,,,,listed,patch-5,0.999
+corpus1-5s:156813,size-diversity,size-diversity,+,,,,listed,patch-5~flip,0.999
+corpus1-5s:50649,size-diversity,size-diversity,+,,,,listed,patch-5~flip,0.999
+corpus1-5s:84882,size-diversity,size-diversity,-,,,,listed,pixel-1,0.999
+corpus1-5s:218013,size-diversity,size-diversity,+,,,,listed,patch-5~flip,0.999
+corpus1-5s:226175,size-diversity,size-diversity,-,,,,listed,patch-5,0.999
+corpus1-5s:34088,size-diversity,size-diversity,-,,,,listed,patch-5,0.999
+corpus1-5s:162869,size-diversity,size-diversity,-,,,,listed,patch-5,0.999
+corpus1-5s:138324,size-diversity,size-diversity,-,,,,listed,pixel-1,0.999
+corpus1-5s:258907,size-diversity,size-diversity,+,,,,listed,pixel-1~flip,0.999
+corpus1-5s:82021,size-diversity,size-diversity,-,,,,listed,pixel-1~flip,0.999
+corpus1-5s:214719,size-diversity,size-diversity,-,,,,listed,patch-5~flip,0.999
+corpus1-5s:121549,size-diversity,size-diversity,+,,,"an interesting (novelty) thing here is that proliferation is slow, yet area boundary is clean",listed,pixel-1~flip,0.999
+corpus1-5s:2300,size-diversity,size-diversity,-,,,,listed,patch-5,0.999
+corpus1-5s:80384,size-diversity,size-diversity,-,,,,listed,patch-5,0.999
+corpus1-5s:73770,size-diversity,size-diversity,-,,,what might seem large and small features are actually parts of the background,listed,patch-5~flip,0.999
+corpus1-5s:54042,size-diversity,size-diversity,-,,,,listed,patch-5~flip,0.999
+corpus1-5s:63501,size-diversity,size-diversity,+,,,,listed,patch-5~flip,0.999
+corpus1-5s:138425,size-diversity,size-diversity,-,proliferator chaos worm lateral-branching,,"interesting here is appearance of short-lived worms whose tail produces laterally-moving worms, best viewed at a larger size",listed,patch-5,0.999
+corpus1-5s:41862,size-diversity,size-diversity,-,,,,listed,pixel-1,0.999
+corpus1-5s:162428,size-diversity,size-diversity,-,,,,listed,patch-5,0.999
+corpus1-5s:119830,size-diversity,size-diversity,-,,,,listed,pixel-1~flip,0.999
+corpus1-5s:257655,size-diversity,size-diversity,-,,,,listed,pixel-1,0.999
+corpus1-5s:98109,surface-tension,surface-tension,-,,,Nothing even close to surface-tension,listed,fill-uniform,0.998
+corpus1-5s:201420,surface-tension,surface-tension,-,,,Nothing even close to surface-tension,same as above,fill-uniform,0.998
+corpus1-5s:136044,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:237519,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:165312,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:121410,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:256284,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:57618,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:10971,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:28314,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:112221,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:48870,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:14472,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:18477,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:233244,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:75951,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:91395,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:10026,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:69147,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:56682,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:156663,surface-tension,surface-tension,+,,,just a little bit of surface-tension,listed,fill-uniform,0.998
+corpus1-5s:110295,surface-tension,surface-tension,-,,,Nothing even close to surface-tension,listed,fill-uniform,0.998
+corpus1-5s:77670,surface-tension,surface-tension,-,,,Nothing even close to surface-tension,same as above,fill-uniform,0.998
+corpus1-5s:263205,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:68733,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:153819,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:75051,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:181719,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:45774,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:130032,surface-tension,surface-tension,-,,,,gap,,
+corpus1-5s:46784,phase-diversity,phase-diversity,-,,,could have been phase diversity if there were a population-dance rather than crystallization,listed,fill-sparse~flip,1.000
+corpus1-5s:149634,phase-diversity,phase-diversity,-,,,could have been phase diversity if there were a population-dance rather than crystallization,same as above,fill-uniform,1.000
+corpus1-5s:34087,phase-diversity,phase-diversity,-,crystallization,,,listed,pixel-1~flip,1.000
+corpus1-5s:194303,phase-diversity,phase-diversity,+,,,,listed,fill-sparse~flip,1.000
+corpus1-5s:80380,phase-diversity,phase-diversity,+,,,,listed,fill-sparse,1.000
+corpus1-5s:236791,phase-diversity,phase-diversity,+,,,,listed,fill-sparse,1.000
+corpus1-5s:236476,phase-diversity,phase-diversity,+,,,,listed,fill-sparse,1.000
+corpus1-5s:155409,phase-diversity,phase-diversity,-,,,,listed,patch-5~flip,1.000
+corpus1-5s:24165,phase-diversity,phase-diversity,-,,,could have been phase diversity if there were a population-dance rather than crystallization,listed,fill-uniform,1.000
+corpus1-5s:92637,phase-diversity,phase-diversity,+,,,,listed,fill-uniform,1.000
+corpus1-5s:235929,phase-diversity,phase-diversity,+,,,,same as above,pixel-1,1.000
+corpus1-5s:9092,phase-diversity,phase-diversity,-,,,phases look similar,listed,fill-sparse~flip,1.000
+corpus1-5s:110040,phase-diversity,phase-diversity,-,crystallization,,,listed,patch-5~flip,1.000
+corpus1-5s:93251,phase-diversity,phase-diversity,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:204797,phase-diversity,phase-diversity,-,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:26579,phase-diversity,phase-diversity,-,,,"two phases, one is blank state.",listed,fill-sparse~flip,0.999
+corpus1-5s:24599,phase-diversity,phase-diversity,-,,,phases look similar,listed,fill-sparse~flip,0.999
+corpus1-5s:119830,phase-diversity,phase-diversity,-,,,"when crystallization counts, phase-diversity usually doesn't",listed,pixel-1~flip,0.999
+corpus1-5s:46508,phase-diversity,phase-diversity,+,,,,listed,patch-5,0.999
+corpus1-5s:241380,phase-diversity,phase-diversity,-,,,one of two phases counts as blank background,listed,fill-uniform,0.999
+corpus1-5s:119369,phase-diversity,phase-diversity,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:164877,phase-diversity,phase-diversity,-,crystallization,,,listed,patch-5~flip,0.999
+corpus1-5s:2297,phase-diversity,phase-diversity,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:12405,phase-diversity,phase-diversity,-,crystallization,,,listed,pixel-1,0.999
+corpus1-5s:124290,phase-diversity,phase-diversity,-,,,one phase is blank background,listed,fill-uniform,0.999
+corpus1-5s:104706,phase-diversity,phase-diversity,+,,,,listed,fill-uniform,0.999
+corpus1-5s:258905,phase-diversity,phase-diversity,+,,,,listed,fill-sparse~flip,0.999
+corpus1-5s:204472,phase-diversity,phase-diversity,+,,,,listed,fill-sparse,0.999
+corpus1-5s:161271,phase-diversity,phase-diversity,-,,,phases look similar,listed,fill-uniform,0.999
+corpus1-5s:136738,phase-diversity,phase-diversity,-,,,phases look similar,same as above,fill-sparse,0.999
+corpus1-5s:171093,sponge,sponge,+,sponge coarse islands oscillator population-dance phase-diversity,,,listed,pixel-1,0.999
+corpus1-5s:153059,sponge,sponge,-,islands,,,listed,patch-5,0.999
+corpus1-5s:29750,sponge,sponge,+,,,,listed,patch-5,0.999
+corpus1-5s:219219,sponge,sponge,+,,,,listed,patch-5~flip,0.999
+corpus1-5s:23638,sponge,sponge,+,,,,listed,pixel-1~flip,0.998
+corpus1-5s:212952,sponge,sponge,-,proliferator phase-diversity islands noise chaos population-dance self-sustained,,too much dynamics,listed,pixel-1,0.998
+corpus1-5s:250582,sponge,sponge,-,,,"too much dynamics, no phase looks like a sponge",listed,pixel-1~flip,0.998
+corpus1-5s:235932,sponge,sponge,+,,,,listed,patch-5~flip,0.997
+corpus1-5s:27339,sponge,sponge,+,,,,listed,patch-5~flip,0.997
+corpus1-5s:10561,sponge,sponge,-,,,"novelty behavior, islands of a fixed shape appear randomly and exist quite long, and then disappear, in an ocean of chaos, we don't have a tag for this",listed,pixel-1~flip,0.997
+corpus1-5s:23820,sponge,sponge,-,broken-maze,,,listed,patch-5~flip,0.997
+corpus1-5s:21957,sponge,sponge,+,,,,listed,patch-5~flip,0.997
+corpus1-5s:55509,sponge,sponge,+,,,,listed,patch-5~flip,0.996
+corpus1-5s:201029,sponge,sponge,-,maze,,,listed,patch-5,0.996
+corpus1-5s:252716,sponge,sponge,+,,,motionless phase shows one of the best examples of sponge,listed,patch-5,0.996
+corpus1-5s:231197,sponge,sponge,-,underpopulated,,,listed,patch-5,0.996
+corpus1-5s:28209,sponge,sponge,-,,,"too many cell states survive, sponge usually has two dominant states",listed,pixel-1,0.996
+corpus1-5s:110040,sponge,sponge,-,zebra,,,listed,patch-5~flip,0.996
+corpus1-5s:242501,sponge,sponge,-,scatter,,,listed,patch-5,0.995
+corpus1-5s:3551,sponge,sponge,-,scatter maze,,something between scatter and maze,listed,patch-5,0.995
+corpus1-5s:74750,sponge,sponge,-,,,too much chaotic dynamics,listed,patch-5,0.994
+corpus1-5s:196077,sponge,sponge,-,,,too much chaotic dynamics,same as above,pixel-1,0.994
+corpus1-5s:224592,sponge,sponge,-,broken-maze,,,listed,patch-5~flip,0.994
+corpus1-5s:124293,sponge,sponge,-,underpopulated,,,listed,pixel-1,0.994
+corpus1-5s:10452,sponge,sponge,-,scatter,,,listed,pixel-1,0.993
+corpus1-5s:115215,sponge,sponge,-,,,,listed,patch-5~flip,0.993
+corpus1-5s:128813,sponge,sponge,-,,,,listed,patch-5,0.993
+corpus1-5s:241584,sponge,sponge,+,,,"too much chaotic dynamics, though motionless phase is a sponge, just every piece of it lives short",listed,patch-5~flip,0.993
+corpus1-5s:88853,sponge,sponge,-,,,,listed,patch-5,0.992
+corpus1-5s:69288,sponge,sponge,-,,,,listed,patch-5~flip,0.992
+corpus1-5s:105395,proliferator,proliferator,+,,,,listed,patch-5,0.997
+corpus1-5s:220254,proliferator,proliferator,+,,,,listed,patch-5~flip,0.997
+corpus1-5s:60246,proliferator,proliferator,-,drain,,,listed,fill-uniform,0.997
+corpus1-5s:218336,proliferator,proliferator,+,,,,listed,patch-5,0.997
+corpus1-5s:149288,proliferator,proliferator,+,,,,listed,patch-5,0.996
+corpus1-5s:137556,proliferator,proliferator,-,drain,,,listed,fill-uniform,0.996
+corpus1-5s:120723,proliferator,proliferator,+,,,,listed,patch-5~flip,0.996
+corpus1-5s:141054,proliferator,proliferator,+,,,,listed,patch-5~flip,0.996
+corpus1-5s:222504,proliferator,proliferator,+,,,,listed,patch-5~flip,0.996
+corpus1-5s:43031,proliferator,proliferator,-,drain,,,listed,fill-sparse~flip,0.996
+corpus1-5s:16781,proliferator,proliferator,+,,,,listed,patch-5,0.996
+corpus1-5s:129354,proliferator,proliferator,+,,,,listed,patch-5~flip,0.996
+corpus1-5s:106845,proliferator,proliferator,+,,,,listed,patch-5~flip,0.996
+corpus1-5s:136431,proliferator,proliferator,-,sponge fast-drain oscillator,,a perfect sponge once settled,listed,fill-uniform,0.996
+corpus1-5s:121581,proliferator,proliferator,-,drain,,,listed,fill-uniform,0.995
+corpus1-5s:165312,proliferator,proliferator,-,,,,listed,fill-uniform,0.995
+corpus1-5s:13455,proliferator,proliferator,-,drain,,,listed,fill-uniform,0.995
+corpus1-5s:251483,proliferator,proliferator,+,,,,listed,patch-5,0.995
+corpus1-5s:11655,proliferator,proliferator,-,drain,,,listed,fill-uniform,0.995
+corpus1-5s:262823,proliferator,proliferator,+,,,,listed,patch-5,0.995
+corpus1-5s:200250,proliferator,proliferator,-,drain,,,listed,fill-uniform,0.995
+corpus1-5s:169993,proliferator,proliferator,-,drain,,,listed,fill-sparse,0.995
+corpus1-5s:13100,proliferator,proliferator,+,,,,listed,patch-5,0.995
+corpus1-5s:24354,proliferator,proliferator,-,drain,,,listed,fill-uniform,0.995
+corpus1-5s:221923,proliferator,proliferator,-,drain,,,listed,fill-sparse,0.995
+corpus1-5s:563,proliferator,proliferator,+,,,,listed,patch-5,0.995
+corpus1-5s:74619,proliferator,proliferator,-,,,but a few nice little baloons here,listed,fill-uniform,0.995
+corpus1-5s:160304,proliferator,proliferator,+,,,,listed,patch-5,0.995
+corpus1-5s:157173,proliferator,proliferator,+,,,,listed,patch-5~flip,0.995
+corpus1-5s:138953,proliferator,proliferator,-,,,,listed,fill-sparse~flip,0.995
+corpus1-5s:57618,glider,glider,-,blank,,dies in 14 steps,listed,fill-uniform,1.000
+corpus1-5s:18173,glider,glider,-,blank,,dies in 1 step,listed,fill-sparse~flip,1.000
+corpus1-5s:11045,glider,glider,-,,,,gap,,
+corpus1-5s:101846,glider,glider,-,,,,gap,,
+corpus1-5s:114788,glider,glider,-,,,,gap,,
+corpus1-5s:227882,glider,glider,-,,,,gap,,
+corpus1-5s:128486,glider,glider,-,,,,gap,,
+corpus1-5s:68555,glider,glider,-,,,,gap,,
+corpus1-5s:52706,glider,glider,-,,,,gap,,
+corpus1-5s:181622,glider,glider,-,,,,gap,,
+corpus1-5s:1559,glider,glider,-,,,,gap,,
+corpus1-5s:138296,glider,glider,-,,,,gap,,
+corpus1-5s:263441,glider,glider,-,,,,gap,,
+corpus1-5s:219205,glider,glider,-,,,,gap,,
+corpus1-5s:138898,glider,glider,-,,,,gap,,
+corpus1-5s:110980,glider,glider,-,,,,gap,,
+corpus1-5s:113824,glider,glider,-,,,,gap,,
+corpus1-5s:74737,glider,glider,-,,,,gap,,
+corpus1-5s:146062,glider,glider,-,,,,gap,,
+corpus1-5s:8524,glider,glider,-,,,,gap,,
+corpus1-5s:49744,glider,glider,-,,,,gap,,
+corpus1-5s:267958,glider,glider,-,,,,gap,,
+corpus1-5s:188254,glider,glider,-,,,,gap,,
+corpus1-5s:38215,glider,glider,-,,,,gap,,
+corpus1-5s:214786,glider,glider,-,,,,gap,,
+corpus1-5s:84709,glider,glider,-,,,,gap,,
+corpus1-5s:126523,glider,glider,-,,,,gap,,
+corpus1-5s:195976,glider,glider,-,,,,gap,,
+corpus1-5s:258373,glider,glider,-,,,,gap,,
+corpus1-5s:89182,glider,glider,-,,,,gap,,
+corpus1-5s:182157,oscillator,oscillator,+,,,,listed,patch-5~flip,1.000
+corpus1-5s:162384,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:70957,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:144551,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:129992,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:177968,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:113955,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:199928,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:182886,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:24329,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:218930,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:48573,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:225680,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:110040,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:216393,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:27060,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:10455,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:108726,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:44408,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:188735,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:135515,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:256289,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:24171,oscillator,oscillator,+,,,interesting still state (two phases),listed,patch-5~flip,0.998
+corpus1-5s:139271,oscillator,oscillator,+,,,,listed,patch-5,0.998
+corpus1-5s:134678,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:49898,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:200723,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:203294,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:224591,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:131379,oscillator,oscillator,+,,,,gap,,
+corpus1-5s:156344,fractal,fractal,-,proliferator chaos noise,,,listed,patch-5,0.953
+corpus1-5s:146732,fractal,fractal,-,,,,gap,,
+corpus1-5s:164480,fractal,fractal,-,,,,gap,,
+corpus1-5s:17681,fractal,fractal,-,,,,gap,,
+corpus1-5s:223493,fractal,fractal,-,,,,gap,,
+corpus1-5s:64220,fractal,fractal,-,,,,gap,,
+corpus1-5s:42593,fractal,fractal,-,,,,gap,,
+corpus1-5s:40118,fractal,fractal,-,,,,gap,,
+corpus1-5s:181922,fractal,fractal,-,,,,gap,,
+corpus1-5s:153554,fractal,fractal,-,,,,gap,,
+corpus1-5s:242798,fractal,fractal,-,,,,gap,,
+corpus1-5s:168683,fractal,fractal,-,,,,gap,,
+corpus1-5s:105773,fractal,fractal,-,,,,gap,,
+corpus1-5s:231773,fractal,fractal,-,,,,gap,,
+corpus1-5s:135140,fractal,fractal,-,,,,gap,,
+corpus1-5s:105755,fractal,fractal,-,,,,gap,,
+corpus1-5s:255812,fractal,fractal,-,,,,gap,,
+corpus1-5s:136886,fractal,fractal,-,proliferator chaos noise worm,,a case of worm here,listed,patch-5,0.953
+corpus1-5s:47102,fractal,fractal,-,proliferator chaos noise,,,listed,patch-5,0.953
+corpus1-5s:106781,fractal,fractal,-,,,,gap,,
+corpus1-5s:254786,fractal,fractal,-,,,,gap,,
+corpus1-5s:38687,fractal,fractal,-,proliferator chaos noise worm lateral-branching,,a case of lateral branching here,listed,patch-5,0.953
+corpus1-5s:260798,fractal,fractal,-,proliferator chaos noise,,,listed,patch-5,0.953
+corpus1-5s:229181,fractal,fractal,-,,,,gap,,
+corpus1-5s:160682,fractal,fractal,-,,,,gap,,
+corpus1-5s:234563,fractal,fractal,-,,,,gap,,
+corpus1-5s:32450,fractal,fractal,-,,,,gap,,
+corpus1-5s:64688,fractal,fractal,-,,,,gap,,
+corpus1-5s:167450,fractal,fractal,-,,,,gap,,
+corpus1-5s:12857,fractal,fractal,-,,,,gap,,
+corpus1-5s:98231,fractal-fill,fractal-fill,-,fast-drain blank,,,listed,patch-5,0.834
+corpus1-5s:174218,fractal-fill,fractal-fill,-,fast-drain still,,,listed,patch-5,0.834
+corpus1-5s:104486,fractal-fill,fractal-fill,-,fast-drain blank,,,listed,patch-5,0.834
+corpus1-5s:74624,fractal-fill,fractal-fill,-,fast-drain blank,,,same as above,patch-5,0.834
+corpus1-5s:155408,fractal-fill,fractal-fill,-,fast-drain still oscillator,,,listed,patch-5,0.834
+corpus1-5s:9203,fractal-fill,fractal-fill,-,fast-drain still,,,listed,patch-5,0.834
+corpus1-5s:35501,fractal-fill,fractal-fill,-,fast-drain still,,,same as above,patch-5,0.834
+corpus1-5s:142799,fractal-fill,fractal-fill,-,fast-drain still,,,same as above,patch-5,0.834
+corpus1-5s:219453,fractal-fill,fractal-fill,-,fast-drain blank,,,listed,patch-5~flip,0.834
+corpus1-5s:136050,fractal-fill,fractal-fill,-,fast-drain still,,,listed,patch-5~flip,0.834
+corpus1-5s:144438,fractal-fill,fractal-fill,-,fast-drain still,,,same as above,patch-5~flip,0.834
+corpus1-5s:68262,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:98151,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:262824,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:26583,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:27951,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:110301,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:64419,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:30912,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:201759,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:251547,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:111831,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:150936,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:48516,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:45096,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:116394,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:6090,fractal-fill,fractal-fill,-,,,,gap,,
+corpus1-5s:39768,fractal-fill,fractal-fill,-,,,an interesting case of baloon,listed,patch-5~flip,0.833
+corpus1-5s:84567,fractal-fill,fractal-fill,-,still,,,listed,pixel-1,0.811
+corpus1-5s:203214,fractal-fill,fractal-fill,-,still,,,same as above,pixel-1,0.811
+corpus1-5s:14477,fireworks,fireworks,-,fast-drain blank,,dies in 5 steps,listed,patch-5,1.000
+corpus1-5s:98231,fireworks,fireworks,-,fast-drain blank,,dies in 7 steps,listed,patch-5,1.000
+corpus1-5s:120065,fireworks,fireworks,-,fast-drain blank,,dies in 7 steps,same as above,patch-5,1.000
+corpus1-5s:219453,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:129353,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:128103,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:220253,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:91203,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:233250,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:42989,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:237524,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:110796,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:68262,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:30912,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:190607,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:182004,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:98151,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:104486,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:24323,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:221928,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:68,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:133070,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:27951,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:74624,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:168099,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:201759,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:241502,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:211235,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:75660,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:132404,fireworks,fireworks,-,,,,gap,,

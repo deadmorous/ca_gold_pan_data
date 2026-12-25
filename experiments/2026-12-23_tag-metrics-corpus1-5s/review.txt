@@ -1,0 +1,493 @@
+# More explanations needed
+
+> Recipes (from example-rules)
+
+- In the table, what do the "families" column and "dense", "localized" values refer to? Is it about initial states?
+- In the table, what do the "terms (AUC on example-rules)" column and values exactly mean? Are tag metrics linear combinations of metrics listed, with weights in parentheses? What do the + and - mean? Explain the meaning of AUC; I am aware that vibe 3 says "(area under the ROC curve: the chance that a random positive ranks above a random negative)", and you told me that ROC is something from radar detection terminology; I'd like prefer to see more plain math backing this stuff, otherwise it looks too mysterious. Perhaps it's worth having a LaTeX document for that.
+
+> Marked runs of this scan: percentile of each score
+
+What do you call a score? Is it the value of tag metric? Then what's "best of wanted" in the table?
+Why are there no values in many table cells? Specifically, no values at all in the first row (run 215584)?
+When a cell contains a value, it also contains run number; but how does it relate to run in column 1?
+
+# Review of runs sieved
+
+I list runs in the report and comment on some, sometimes adding some (not all) tags that I'd add.
+My comments have format " [+|-] text[: tag[ tag ...]]", where the + and - indicate success or failure to match the actual score (+ matches, good; - does not match, bad). Sometimes I add comment to the tag/score itself. In my comments,
+- `dies` means blank or underpopulated state, still or with oscillators, without any interesting texture; 
+- `freezes` means that the state is still or almost still (with oscillators);
+- `...` means that I'd give almost the same comment as for the previous run.
+
+Also, if my list of runs stop early, with the rest replaced by ellipsis `...`, that means I have seen all listed runs and do not have much to add to comments to the above runs.
+
+At the end, there can be some conclusive remarks.
+
+General comments.
+- I started realizing that often drain and crystallization look very similar. Crystallization implies that what's froze no longer changes, whereas drain does not; both are about reducing cell activity. In many examples I find myself wavering between these options because already frozen part close to the boundary with the moving part can still change a bit; the less it changes, the closer we are to crystallization.
+
+## interesting
+
+Most subjectively assessed tag, I'd expect it's hard to measure automatically; I tend to set it for cases that show interesting dynamics.
+
+- 222724 fill-sparse 0.999 - dies in 96 steps: drain
+- 117461 fill-sparse~flip 0.999 - freezes after ~110 steps: broken-maze zebra still drain
+- 140959 fill-sparse 0.999 ...
+- 182332 fill-sparse 0.999 ...
+- 103393 fill-sparse 0.999 - dies in 82 steps: drain bubble still underpopulated oscillator 1 4
+- 253756 fill-sparse 0.999 - freezes after ~93 steps: broken-maze zebra still drain
+- 164872 fill-sparse 0.999 - freezes after ~140 steps: partition zebra still oscillator crystallization
+- 26244 fill-uniform 0.999 - freezes after ~100 steps: broken-maze still drain
+- 165033 fill-uniform 0.999 - freezes after ~100 steps: sponge still drain oscillator 1 2
+- 60841 fill-sparse 0.999 - freezes after ~100 steps: sponge islands still drain
+- 22187 fill-sparse~flip 0.998 - freezes after ~110 steps: broken-maze zebra drain oscillator 1 2
+...
+
+Basically drain/crystallization, a few examples with non-viable dynamics. All die/freeze within the run. None interesting. 
+
+## best of wanted
+
+- 46782 fill-uniform 1.000 (partition) + freezes in ~1400 steps: drain zebra partition oscillator 1 2
+- 194307 patch-5~flip 1.000 (partition) ...
+- 53832 pixel-1 1.000 (partition) + freezes in 91 steps: proliferator zebra partition still 
+- 153059 patch-5 1.000 (crystallization) - freezes in ~900 steps: proliferator chaos drain population-dance islands oscillator 1 2 3 6 12 36 
+- 57618 fill-uniform 1.000 (glider) - dies in 14 steps, no glider: bubble fast-drain still blank
+- 80381 fill-sparse~flip 1.000 (partition) + freezes in ~600 steps: partition crystallization zebra oscillator 1 3 4 5 12 24 60 120
+- 103392 fill-uniform 1.000 (fast-crystallization) - dies in ~130 steps: bubble drain underpopulated still fast-drain 
+- 149634 fill-uniform 1.000 (zebra) + freezes in ~750 steps: zebra partition drain population-dance still oscillator 1 2 4 6 7 84
+- 164873 fill-sparse~flip 1.000 (partition) +: partition crystallization zebra still oscillator
+- 24165 fill-uniform 1.000 (crystallization) + novelty texture after crystallization: coarse islands scatter crystallization oscillator 
+- 34088 patch-5 1.000 (crystallization) +
+- 110038 pixel-1~flip 1.000 (partition) - no clear domains seen, but nice still texture at end
+- 236479 pixel-1~flip 1.000 (crystallization) - too much melting: drain zebra
+- 30909 pixel-1 1.000 (partition) + novelty behavior, a baloon inflates and freezes
+- 119830 pixel-1~flip 1.000 (partition) - no clear domains seen
+- 140960 fill-sparse~flip 1.000 (partition) - no clear domains seen
+- 92637 fill-uniform 1.000 (zebra) - no zebra at all, dies in ~1200 steps: chaos partition population-dance phase-diversity slow-drain underpopulated still
+- 162428 patch-5 1.000 (crystallization) - : drain
+- 226173 pixel-1 1.000 (crystallization) - : drain
+- 204797 fill-sparse~flip 1.000 (partition) - no clear domains seen: zebra broken-maze still oscillator 1 2
+- 242499 pixel-1 1.000 (partition) + novelty like in 30909 (baloon)
+- 236791 fill-sparse 1.000 (phase-diversity) +
+- 15727 pixel-1~flip 1.000 (partition) - novelty (?), 4 worms in all directions
+- 49898 fill-sparse~flip 1.000 (partition) - : drain zebra broken-maze still oscillator
+- 155409 patch-5~flip 1.000 (size-diversity) + but more interesting here is slow proliferation: proliferator slow chaos scatter size-diversity noise
+- 138324 pixel-1 1.000 (crystallization) - : drain
+- 92630 fill-sparse~flip 1.000 (fast-crystallization) + interesting rule, complex dynamics inside green phase, I tried 500x500: interesting islands size-diversity phase-diversity fast-crystallization rich-dynamics still oscillator 1 2
+- 29745 fill-uniform 1.000 (crystallization) + novelty texture partly similar to that of 24165
+- 162865 fill-sparse 1.000 (crystallization) + but may also be classified as drain because of more melting than crystallization would typically have
+- 235929 pixel-1 1.000 (crystallization) ...
+
+## crystallization
+
+- 153059 patch-5 1.000 - see above
+- 194307 patch-5~flip 1.000 + but could also be qualified as drain
+- 24165 fill-uniform 1.000 +
+- 46784 fill-sparse~flip 1.000 +
+- 149634 fill-uniform 1.000 - I'd rather classify it as drain
+- 34088 patch-5 1.000 +
+- 236479 pixel-1~flip 1.000 - too much melting: drain zebra
+- 80381 fill-sparse~flip 1.000 +
+- 162428 patch-5 1.000 - : drain
+- 226173 pixel-1 1.000 - : drain
+- 138324 pixel-1 1.000 - : drain
+- 29745 fill-uniform 1.000 +
+- 162865 fill-sparse 1.000 +
+- 235929 pixel-1 1.000 + but may also be classified as drain because of more melting than crystallization would typically have
+- 23816 fill-sparse~flip 1.000 +
+- 257655 pixel-1 1.000 -
+- 82021 pixel-1~flip 1.000 -
+- 92637 fill-uniform 1.000 - : population-dance slow-drain
+- 218013 patch-5~flip 1.000 - : proliferator population-dance size-diversity phase-diversity self-sustained chaos
+- 236791 fill-sparse 1.000 - : drain population-dance phase-diversity still broken-maze
+- 21953 fill-sparse~flip 1.000 + novelty texture partly similar to that of 24165
+- 84882 pixel-1 1.000 - : drain
+- 119830 pixel-1~flip 1.000 +
+- 10453 pixel-1~flip 1.000 - : drain
+- 227630 fill-sparse~flip 1.000 + but could also be drain+population-dance+still, due to a bit of extra melting
+- 55740 pixel-1 0.999 ...
+- 252714 pixel-1 0.999 ...
+- 23640 patch-5~flip 0.999 +
+- 136126 fill-sparse 0.999 - : drain population-dance still scatter oscillator
+- 193942 fill-sparse 0.999 ...
+
+## fast-crystallization
+
+- 103392 fill-uniform 1.000 -
+- 92630 fill-sparse~flip 1.000 +
+- 105391 fill-sparse 1.000 -
+- 14473 fill-sparse 1.000 - : fast-drain bubble underpopulated still islands coarse
+- 130032 fill-uniform 0.999 - : fast-drain underpopulated still islands coarse
+- 48871 fill-sparse 0.999 ...
+- 138583 fill-sparse 0.999 - : fast-drain bubble underpopulated islands coarse glider
+- 256637 fill-sparse~flip 0.999 +
+- 43245 fill-uniform 0.999 - : fast-drain underpopulated still islands coarse
+- 99965 fill-sparse~flip 0.999 - : fast-drain bubble oscillator underpopulated
+- 43029 fill-uniform 0.999 - but it's interesting due to moving objects: worm
+- 85284 fill-uniform 0.999 -
+- 219132 fill-uniform 0.999 - too underpopulated to count as crystallization: fast-drain underpopulated still islands coarse
+- 126803 fill-sparse~flip 0.999 ...
+- 251921 fill-sparse~flip 0.999 ...
+- 107966 fill-sparse~flip 0.999 ...
+- 21728 fill-sparse~flip 0.999 ...
+- 146963 fill-sparse~flip 0.999 ...
+- 222723 fill-uniform 0.999 : fast-drain
+- 57620 fill-sparse~flip 0.999 - : fast-drain bubble underpopulated oscillator
+- 144244 fill-sparse 0.999 - too underpopulated to count as crystallization: fast-drain underpopulated still islands coarse
+- 143497 fill-sparse 0.999 ...
+- 12286 fill-sparse 0.999 ...
+- 227647 fill-sparse 0.999 ...
+- 268840 fill-sparse 0.999 ...
+- 157807 fill-sparse 0.999 ...
+- 44389 fill-sparse 0.999 ...
+- 113563 fill-sparse 0.999 ...
+- 114571 fill-sparse 0.999 ...
+- 216199 fill-sparse 0.999 ...
+
+Runs 126803, 251921, 107966, 21728, 146963, 144244, 143497, 12286, 227647, 268840,
+157807, 44389, 113563, 114571, 216199 all look same, they die in two steps, leaving a single
+2x2 square. So all match `coarse`, but there is not much value in the match, since it's
+all the same 2x2 square considered coarse. Perhaps false-positive. On size 500x500, exhibit
+multiple directed proliferators - growing cones, we need a tag name for it (fir?).
+
+## partition
+
+- 194307 patch-5~flip 1.000 +
+- 46784 fill-sparse~flip 1.000 - no partitions are seen clearly
+- 53832 pixel-1 1.000 +
+- 80381 fill-sparse~flip 1.000 +
+- 164873 fill-sparse~flip 1.000 +
+- 110038 pixel-1~flip 1.000 -
+- 30909 pixel-1 1.000 +
+- 236475 fill-uniform 1.000 +
+- 119830 pixel-1~flip 1.000 - no partitions are seen clearly
+- 149640 patch-5~flip 1.000 + novelty behavior, proliferator starts from a random patch (unlike baloon) and freezes midway: proliferator partition still oscillator zebra 1 2 4
+- 140960 fill-sparse~flip 1.000 -
+- 204797 fill-sparse~flip 1.000 -
+- 242499 pixel-1 1.000 +
+- 15727 pixel-1~flip 1.000 -
+- 49898 fill-sparse~flip 1.000 -
+- 195798 pixel-1 1.000 + : fractal-filler crystallization fractal partition zebra oscillator
+- 74659 pixel-1~flip 1.000 - : fractal-filler fractal still maze
+- 57970 fill-sparse 1.000 - no partitions are seen clearly
+- 34084 fill-sparse 1.000 +
+- 113955 patch-5~flip 1.000 +
+- 92639 fill-sparse~flip 1.000 +
+- 7219 fill-sparse 1.000 - no partitions are seen clearly
+- 155409 patch-5~flip 1.000 -
+- 188051 patch-5 1.000 - no partitions are seen clearly
+- 268626 pixel-1 1.000 - : dumb-filler
+- 251220 pixel-1 1.000 - : fractal-filler fractal still islands hv-lines
+- 43141 pixel-1~flip 0.999 - : dumb-filler
+- 97843 pixel-1~flip 0.999 ...
+- 144550 fill-sparse 0.999 - no partitions are seen clearly
+- 57676 pixel-1~flip 0.999 - : proliferator zebra maze still
+
+## porous-media
+
+- 14472 fill-uniform 0.999 - too underpopulated to count as porous media
+- 105390 fill-uniform 0.999 ...
+- 130032 fill-uniform 0.999 ...
+- 43245 fill-uniform 0.999 ...
+- 138582 fill-uniform 0.999 ...
+- 219132 fill-uniform 0.999 ...
+...
+
+All 30 runs listed in the report here are similar, all just die fast, leaving an underpopulate state.
+Porous media cannot be underpopulated, as it needs at least two equally populated states
+
+## coarse
+
+- 103392 fill-uniform 1.000 -
+- 92630 fill-sparse~flip 1.000 - : size-diversity
+- 105391 fill-sparse 1.000 -
+- 14473 fill-sparse 1.000 +
+- 130032 fill-uniform 1.000 +
+- 48871 fill-sparse 0.999 +
+- 256637 fill-sparse~flip 0.999 +
+- 43245 fill-uniform 0.999 +
+- 138583 fill-sparse 0.999 +
+- 219132 fill-uniform 0.999 +
+- 57620 fill-sparse~flip 0.999 -
+- 43029 fill-uniform 0.999 -
+- 107966 fill-sparse~flip 0.999 +
+- 126803 fill-sparse~flip 0.999 +
+- 251921 fill-sparse~flip 0.999 +
+- 21728 fill-sparse~flip 0.999 +
+- 146963 fill-sparse~flip 0.999 +
+- 85284 fill-uniform 0.999 +
+- 157807 fill-sparse 0.999 +
+- 59536 fill-sparse 0.999 +
+- 144244 fill-sparse 0.999 +
+- 227647 fill-sparse 0.999 +
+- 12286 fill-sparse 0.999 +
+- 216199 fill-sparse 0.999 +
+- 114571 fill-sparse 0.999 +
+- 143497 fill-sparse 0.999 +
+- 113563 fill-sparse 0.999 +
+- 44389 fill-sparse 0.999 +
+- 268840 fill-sparse 0.999 +
+- 222723 fill-uniform 0.999 +
+
+No good examples here. Most are dead states happened to have a 2x2 island.
+
+## zebra
+
+- 46784 fill-sparse~flip 1.000 +
+- 194307 patch-5~flip 1.000 +
+- 149634 fill-uniform 1.000 +
+- 34084 fill-sparse 1.000 +
+- 92637 fill-uniform 1.000 - no zebra here at all
+- 236475 fill-uniform 1.000 +
+- 138324 pixel-1 1.000 - : sponge islands
+- 204796 fill-sparse 1.000 +
+- 24165 fill-uniform 1.000 - no zebra here at all
+- 236791 fill-sparse 1.000 - too short lines to call them a zebra, but probably could be
+- 119830 pixel-1~flip 1.000 +
+- 235929 pixel-1 1.000 - : sponge islands
+- 80384 patch-5 0.999 +
+- 26579 fill-sparse~flip 0.999 - : population-dance chaos noise size-diversity drain
+- 7222 pixel-1~flip 0.999 +
+- 104706 fill-uniform 0.999 - : sponge
+- 67762 fill-sparse 0.999 - interesting for population balance and self-sustained behavior : scatter phase-diversity self-sustained population-dance chaos noise
+- 119369 fill-sparse~flip 0.999 - : sponge
+- 241380 fill-uniform 0.999 -
+- 161271 fill-uniform 0.999 -
+- 46508 patch-5 0.999 - lines are too short for zebra: population-dance slow-drain phase-diversity hv-lines noise chaos
+- 9092 fill-sparse~flip 0.999 - interesting for very noisy phases: population-dance chaos noise
+- 93249 fill-uniform 0.999 - lines are too short for zebra, interesting for porous media and rare phase diversity: sponge hv-lines population-dance drain oscillator porous-media phase-diversity
+- 124290 fill-uniform 0.999 - : population-dance noise
+- 258905 fill-sparse~flip 0.999 - : coarse size-diversity phase-diversity population-dance slow-drain porous-media
+- 84879 fill-uniform 0.999 +
+- 110034 fill-uniform 0.999 +
+- 136738 fill-sparse 0.999 -
+- 24599 fill-sparse~flip 0.999 -
+- 117462 pixel-1 0.999 +
+
+## size-diversity
+
+For pixel initial states and 64^2 size, the state is symmetric,
+and 32^2 area is usually not enough to make a conclusion about size diversity.
+Also, a 2x size diversity naturally exists at the symmetry lines, which
+does not characterize the rule at all - pure consequence of symmetry.
+
+- 153059 patch-5 1.000 - not enough to call it size diversity
+- 155409 patch-5~flip 1.000 +
+- 77379 patch-5~flip 1.000 +
+- 86964 patch-5~flip 1.000 - no objects are seen clearly, nothing to measure size of
+- 230657 patch-5 1.000 ...
+- 46788 patch-5~flip 1.000 -
+- 236479 pixel-1~flip 0.999 -
+- 194306 patch-5 0.999 -
+- 156813 patch-5~flip 0.999 +
+- 50649 patch-5~flip 0.999 +
+- 84882 pixel-1 0.999 -
+- 218013 patch-5~flip 0.999 +
+- 226175 patch-5 0.999 -
+- 34088 patch-5 0.999 -
+- 162869 patch-5 0.999 -
+- 138324 pixel-1 0.999 -
+- 258907 pixel-1~flip 0.999 +
+- 82021 pixel-1~flip 0.999 -
+- 214719 patch-5~flip 0.999 -
+- 121549 pixel-1~flip 0.999 + an interesting (novelty) thing here is that proliferation is slow, yet area boundary is clean
+- 2300 patch-5 0.999 -
+- 80384 patch-5 0.999 -
+- 73770 patch-5~flip 0.999 - what might seem large and small features are actually parts of the background
+- 54042 patch-5~flip 0.999 -
+- 63501 patch-5~flip 0.999 +
+- 138425 patch-5 0.999 - interesting here is appearance of short-lived worms whose tail produces laterally-moving worms, best viewed at a larger size: proliferator chaos worm lateral-branching
+- 41862 pixel-1 0.999 -
+- 162428 patch-5 0.999 -
+- 119830 pixel-1~flip 0.999 -
+- 257655 pixel-1 0.999 -
+
+Most runs show slow proliferation with chaos inside a growing area.
+No perfect example of size-diversity here, I think there must be better among manually tagged.
+
+## surface-tension
+
+- 98109 fill-uniform 0.998 - Nothing even close to surface-tension
+- 201420 fill-uniform 0.998 ...
+...
+- 156663 fill-uniform 0.998 + just a little bit of surface-tension
+- 110295 fill-uniform 0.998 - Nothing even close to surface-tension
+- 77670 fill-uniform 0.998 ...
+...
+
+Surface tension usually accompanies porous-media, or sometimes dynamic equilibrium of two or more phases,
+like in hand-tagged examples. Nothing close to it in all 30 runs, except for one example 156663
+showing a little of the effect, but I wouldn't really notice it if not looking for it specifically.
+
+## phase-diversity
+
+When a run shows two phases, and one is blank state or severely underpopulated,
+phase diversity does not count (TODO: There must be a run tagged wrongly in this regard).
+Also, phase diversity does not count for crystallization with one still phase and one moving phase.
+
+- 46784 fill-sparse~flip 1.000 - could have been phase diversity if there were a population-dance rather than crystallization
+- 149634 fill-uniform 1.000 ...
+- 34087 pixel-1~flip 1.000 - : crystallization
+- 194303 fill-sparse~flip 1.000 +
+- 80380 fill-sparse 1.000 +
+- 236791 fill-sparse 1.000 +
+- 236476 fill-sparse 1.000 +
+- 155409 patch-5~flip 1.000 -
+- 24165 fill-uniform 1.000 - could have been phase diversity if there were a population-dance rather than crystallization
+- 92637 fill-uniform 1.000 +
+- 235929 pixel-1 1.000 ...
+- 9092 fill-sparse~flip 1.000 - phases look similar
+- 110040 patch-5~flip 1.000 - : crystallization
+- 93251 fill-sparse~flip 0.999 +
+- 204797 fill-sparse~flip 0.999 -
+- 26579 fill-sparse~flip 0.999 - two phases, one is blank state.
+- 24599 fill-sparse~flip 0.999 - phases look similar
+- 119830 pixel-1~flip 0.999 - when crystallization counts, phase-diversity usually doesn't
+- 46508 patch-5 0.999 +
+- 241380 fill-uniform 0.999 - one of two phases counts as blank background
+- 119369 fill-sparse~flip 0.999 +
+- 164877 patch-5~flip 0.999 - : crystallization
+- 2297 fill-sparse~flip 0.999 +
+- 12405 pixel-1 0.999 - : crystallization
+- 124290 fill-uniform 0.999 - one phase is blank background
+- 104706 fill-uniform 0.999 +
+- 258905 fill-sparse~flip 0.999 +
+- 204472 fill-sparse 0.999 +
+- 161271 fill-uniform 0.999 - phases look similar
+- 136738 fill-sparse 0.999 ...
+
+## sponge
+
+- 171093 pixel-1 0.999 + : sponge coarse islands oscillator population-dance phase-diversity
+- 153059 patch-5 0.999 - : islands
+- 29750 patch-5 0.999 +
+- 219219 patch-5~flip 0.999 +
+- 23638 pixel-1~flip 0.998 +
+- 212952 pixel-1 0.998 - too much dynamics: proliferator phase-diversity islands noise chaos population-dance self-sustained
+- 250582 pixel-1~flip 0.998 - too much dynamics, no phase looks like a sponge
+- 235932 patch-5~flip 0.997 +
+- 27339 patch-5~flip 0.997 +
+- 10561 pixel-1~flip 0.997 - novelty behavior, islands of a fixed shape appear randomly and exist quite long, and then disappear, in an ocean of chaos, we don't have a tag for this
+- 23820 patch-5~flip 0.997 - : broken-maze
+- 21957 patch-5~flip 0.997 +
+- 55509 patch-5~flip 0.996 +
+- 201029 patch-5 0.996 - : maze
+- 252716 patch-5 0.996 + motionless phase shows one of the best examples of sponge
+- 231197 patch-5 0.996 - : underpopulated
+- 28209 pixel-1 0.996 - too many cell states survive, sponge usually has two dominant states
+- 110040 patch-5~flip 0.996 - : zebra
+- 242501 patch-5 0.995 - : scatter
+- 3551 patch-5 0.995 - something between scatter and maze: scatter maze
+- 74750 patch-5 0.994 - too much chaotic dynamics
+- 196077 pixel-1 0.994 ...
+- 224592 patch-5~flip 0.994 - : broken-maze
+- 124293 pixel-1 0.994 - : underpopulated
+- 10452 pixel-1 0.993 - : scatter
+- 115215 patch-5~flip 0.993 -
+- 128813 patch-5 0.993 -
+- 241584 patch-5~flip 0.993 + too much chaotic dynamics, though motionless phase is a sponge, just every piece of it lives short
+- 88853 patch-5 0.992 -
+- 69288 patch-5~flip 0.992 -
+
+Sponge is easy to mix with something else, like scatter or islands, sometimes my verdict might be wrong just because I don't have clear definitions of texture tags.
+
+## proliferator
+
+- 105395 patch-5 0.997 +
+- 220254 patch-5~flip 0.997 +
+- 60246 fill-uniform 0.997 - : drain
+- 218336 patch-5 0.997 +
+- 149288 patch-5 0.996 +
+- 137556 fill-uniform 0.996 - : drain
+- 120723 patch-5~flip 0.996 +
+- 141054 patch-5~flip 0.996 +
+- 222504 patch-5~flip 0.996 +
+- 43031 fill-sparse~flip 0.996 - : drain
+- 16781 patch-5 0.996 +
+- 129354 patch-5~flip 0.996 +
+- 106845 patch-5~flip 0.996 +
+- 136431 fill-uniform 0.996 - a perfect sponge once settled: sponge fast-drain oscillator
+- 121581 fill-uniform 0.995 - : drain
+- 165312 fill-uniform 0.995 -
+- 13455 fill-uniform 0.995 - : drain
+- 251483 patch-5 0.995 +
+- 11655 fill-uniform 0.995 - : drain
+- 262823 patch-5 0.995 +
+- 200250 fill-uniform 0.995 - : drain
+- 169993 fill-sparse 0.995 - : drain
+- 13100 patch-5 0.995 +
+- 24354 fill-uniform 0.995 - : drain
+- 221923 fill-sparse 0.995 - : drain
+- 563 patch-5 0.995 +
+- 74619 fill-uniform 0.995 - but a few nice little baloons here
+- 160304 patch-5 0.995 +
+- 157173 patch-5~flip 0.995 +
+- 138953 fill-sparse~flip 0.995 -
+
+In my remarks above, I might have used `drain` where `fast-drain` would actually be more precise.
+All positive examples above start from a patch, but that does not have to be this way.
+In a uniform start, there are too much interference, often making proliferators invisible.
+
+## glider
+
+- 57618 fill-uniform 1.000 - dies in 14 steps: blank
+- 18173 fill-sparse~flip 1.000 - dies in 1 step: blank
+...
+
+All die in 1-2 steps, resulting in a `blank` (all cells share the same state).
+Something must be wrong with the glider metric.
+
+## oscillator
+
+- 182157 patch-5~flip 1.000 +
+...
+- 24171 patch-5~flip 0.998 + interesting still state (two phases)
+- 139271 patch-5 0.998 +
+...
+
+All runs have oscillators, but all oscillators are quite trivial, none is
+interesting
+
+## fractal
+
+- 156344 patch-5 0.953 - : proliferator chaos noise
+...
+- 136886 patch-5 0.953 - a case of worm here: proliferator chaos noise worm
+- 47102 patch-5 0.953 - : proliferator chaos noise
+...
+- 38687 patch-5 0.953 - a case of lateral branching here: proliferator chaos noise worm lateral-branching
+- 260798 patch-5 0.953 - : proliferator chaos noise
+...
+
+No fractals here at all
+
+## fractal-fill
+
+- 98231 patch-5 0.834 - : fast-drain blank
+- 174218 patch-5 0.834 - : fast-drain still
+- 104486 patch-5 0.834 - : fast-drain blank
+- 74624 patch-5 0.834 ...
+- 155408 patch-5 0.834 - : fast-drain still oscillator
+- 9203 patch-5 0.834 - : fast-drain still
+- 35501 patch-5 0.834 ...
+- 142799 patch-5 0.834 ...
+- 219453 patch-5~flip 0.834 - : fast-drain blank
+- 136050 patch-5~flip 0.834 - : fast-drain still
+- 144438 patch-5~flip 0.834 ...
+...
+- 39768 patch-5~flip 0.833 - an interesting case of baloon
+- 84567 pixel-1 0.811 - : still
+- 203214 pixel-1 0.811 ...
+
+No fractal fills here, all runs die/freeze. Fractal fill is a
+case proliferator, whereas none of the runs above has it.
+
+## fireworks
+
+- 14477 patch-5 1.000 - dies in 5 steps: fast-drain blank
+- 98231 patch-5 1.000 - dies in 7 steps: fast-drain blank
+- 120065 patch-5 1.000 ...
+...
+
+All runs die in a few steps, no fireworks here. Also, why do they all
+start from a patch? Fireworks start with a single pixel.

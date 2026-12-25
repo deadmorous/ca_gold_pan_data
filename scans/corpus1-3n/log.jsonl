@@ -1,0 +1,7 @@
+{"time": "2026-12-13T13:35:09+00:00", "event": "start", "code_version": "d05392da9277", "host": "gold-fish-rtx", "spec_hash": "2e1cfe142a1040763434f2555a2d46dc79f76b297af6b9673ae38de62bfaf50f", "units_missing": 5}
+{"time": "2026-12-13T13:37:48+00:00", "event": "unit", "unit": 0, "runs": 65536, "seconds": 159.014}
+{"time": "2026-12-13T13:40:26+00:00", "event": "unit", "unit": 1, "runs": 65536, "seconds": 158.769}
+{"time": "2026-12-13T13:43:05+00:00", "event": "unit", "unit": 2, "runs": 65536, "seconds": 158.199}
+{"time": "2026-12-13T13:45:44+00:00", "event": "unit", "unit": 3, "runs": 65536, "seconds": 158.903}
+{"time": "2026-12-13T13:48:13+00:00", "event": "unit", "unit": 4, "runs": 61856, "seconds": 149.858}
+{"time": "2026-12-13T13:48:13+00:00", "event": "finished"}

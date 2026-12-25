@@ -1,0 +1,276 @@
+{
+ "format": "ca_gold_pan scan spec",
+ "index_version": 1,
+ "name": "example-rules",
+ "description": "All example rules from the preset recipes, 64 and 128, 3 seeds.",
+ "rule_blocks": [
+  {
+   "kind": "list",
+   "codes": [
+    "2n:011111110",
+    "2n:-------0-",
+    "2n:---1---0-",
+    "2n:-000---0-",
+    "2n:00-1-1101",
+    "2n:00111110-",
+    "2n:111111101",
+    "2n:1---10101",
+    "2n:111111101",
+    "2n:-----1-0-",
+    "2n:----10001",
+    "2n:--1---00-",
+    "2n:---1--00-",
+    "2n:--11--00-",
+    "2n:---10----",
+    "2n:---1-0---",
+    "2n:---1--0--",
+    "2n:---10--1-",
+    "2n:00-100000",
+    "2n:00-1000-0",
+    "3n:00-100200-2220000",
+    "3n:00000--111--22222",
+    "3n:00200000---222220",
+    "3n:02200000---222220",
+    "3n:02220000---222200",
+    "3n:00111112111100000",
+    "3n:00-100-20-0000000",
+    "3n:0002--2-0-0101111",
+    "3n:00012121112220222",
+    "3n:0002-2200-0000000",
+    "3n:111110-111-211111",
+    "3n:00111221111100000",
+    "3n:0002-0-0011111111",
+    "3n:00000-22100-22222",
+    "3n:00-1-0201-1110000",
+    "3n:00-10020120000000",
+    "3n:00-10-2------0000",
+    "3n:0-0-0-0-1-2-2-2-2",
+    "3n:0-0-0-01112-2-2-2",
+    "3n:00000001112222222",
+    "3n:00000011111222222",
+    "3n:00000--012--22222",
+    "3n:00220011111112200",
+    "3n:111110-012-211111",
+    "3n:110110-111-211211",
+    "4n:000000001033300300320332-",
+    "4n:000000001033300300310----",
+    "4n:-------------------------",
+    "4n:0000-1111111-2222222-3333",
+    "4n:0-------1-0000332-------3",
+    "4n:0---------0000332-------3",
+    "4n:0-------3-0000332-------3",
+    "4n:032-------0000332-------3",
+    "5n:000011112222333322111111100000000",
+    "5n:000000111111122222223333334444444",
+    "5n:000000011111122222223333334444444",
+    "5n:0000000111111222-2223333334444444"
+   ],
+   "origins": [
+    "../../examples/cell_aut/rules/2-state/fillers/chaotic_squares.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_filler-1.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_filler-2.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_filler-3.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_filler-4_chaotising.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_filler-5.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_fireworks-1.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_fireworks-2_blowing-up.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/fractal_fireworks-3_chaotising.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/serpinsky-1.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/serpinsky-2.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/weaver-1.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/weaver-2.rul",
+    "../../examples/cell_aut/rules/2-state/fillers/weaver-3.rul",
+    "../../examples/cell_aut/rules/2-state/labirnt1.rul",
+    "../../examples/cell_aut/rules/2-state/labirnt2.rul",
+    "../../examples/cell_aut/rules/2-state/labirnt3.rul",
+    "../../examples/cell_aut/rules/2-state/labirnt4.rul",
+    "../../examples/cell_aut/rules/2-state/life.rul",
+    "../../examples/cell_aut/rules/2-state/morelife.rul",
+    "../../examples/cell_aut/rules/3-state/amoeba.rul",
+    "../../examples/cell_aut/rules/3-state/cavities.rul",
+    "../../examples/cell_aut/rules/3-state/crystallization-1.rul",
+    "../../examples/cell_aut/rules/3-state/crystallization-2.rul",
+    "../../examples/cell_aut/rules/3-state/crystallization-3.rul",
+    "../../examples/cell_aut/rules/3-state/flies.rul",
+    "../../examples/cell_aut/rules/3-state/frog.rul",
+    "../../examples/cell_aut/rules/3-state/garden3.rul",
+    "../../examples/cell_aut/rules/3-state/hv_gliders.rul",
+    "../../examples/cell_aut/rules/3-state/life3.rul",
+    "../../examples/cell_aut/rules/3-state/lifelife.rul",
+    "../../examples/cell_aut/rules/3-state/new_york-2.rul",
+    "../../examples/cell_aut/rules/3-state/new_york.rul",
+    "../../examples/cell_aut/rules/3-state/partition_and_shooting.rul",
+    "../../examples/cell_aut/rules/3-state/plesen.rul",
+    "../../examples/cell_aut/rules/3-state/plesen2.rul",
+    "../../examples/cell_aut/rules/3-state/plesen3.rul",
+    "../../examples/cell_aut/rules/3-state/porous-media-1.rul",
+    "../../examples/cell_aut/rules/3-state/porous-media-2.rul",
+    "../../examples/cell_aut/rules/3-state/porous-media-3.rul",
+    "../../examples/cell_aut/rules/3-state/porous-media-4.rul",
+    "../../examples/cell_aut/rules/3-state/porous-media-5.rul",
+    "../../examples/cell_aut/rules/3-state/shuttles.rul",
+    "../../examples/cell_aut/rules/3-state/war2.rul",
+    "../../examples/cell_aut/rules/3-state/war3.rul",
+    "../../examples/cell_aut/rules/4-state/all_way_transfer.rul",
+    "../../examples/cell_aut/rules/4-state/fat_worms.rul",
+    "../../examples/cell_aut/rules/4-state/noop_4.rul",
+    "../../examples/cell_aut/rules/4-state/smooth_4.rul",
+    "../../examples/cell_aut/rules/4-state/t1_4.rul",
+    "../../examples/cell_aut/rules/4-state/t2_4.rul",
+    "../../examples/cell_aut/rules/4-state/t3_4.rul",
+    "../../examples/cell_aut/rules/4-state/t4_4.rul",
+    "../../examples/cell_aut/rules/5-state/dynamic_partition.rul",
+    "../../examples/cell_aut/rules/5-state/rectangles-1.rul",
+    "../../examples/cell_aut/rules/5-state/rectangles-2.rul",
+    "../../examples/cell_aut/rules/5-state/rectangles-3.rul"
+   ]
+  }
+ ],
+ "flip_sym": "cover",
+ "recipes": [
+  {
+   "id": "bacb2970d2673f3e53a13ca255d5f8f81804beaa34c5d861655693bd726f5260",
+   "name": "fill-uniform",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "90d193fb4844bd77f12e964edcc6cb917b467303719932216c2641d09fcb7ec5",
+   "name": "fill-sparse",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "71cf60fedd4ae9a24d704e7580dab6f0f4c1f662cf33e3c5b1e4236226434020",
+   "name": "fill-sparse~flip",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "35a65bfd5dd2b61444f2038390032279986574d605bcabce53a8267232cdc337",
+   "name": "pixel-1",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "58924b69f96ee385d280c7e9e7b516b72f7469c2b720a6e1f900c8fd44ef4060",
+   "name": "pixel-1~flip",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "65f9e9e6af6f6bc01fb00aa9742de575361f08ee24230d119e2a549e43c06729",
+   "name": "pixel-0-on-1",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "ded0acdfb4bc839e03a899d39c0ebb188eb8675dd6116eedaf35bc6391cfc780",
+   "name": "pixel-0-on-1~flip",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "8dda5aee5850eab50987a6e025a815a4cc2e35177af7145631b02bc185a69820",
+   "name": "patch-5",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "aca3de53a4607b352f5fbbfb972199f874ee6028595b86330885da132912cacc",
+   "name": "patch-5~flip",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "bf39dcc0d2c8e9bddb59b7124517a65983094180f968e613d87d4712a91a28d9",
+   "name": "disk-16",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "500bdcf52ec0ad7a65201f76e07b822217995778d95ba8edab209bb0853374bf",
+   "name": "disk-16~flip",
+   "state_counts": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "sizes": [
+  [
+   64,
+   64
+  ],
+  [
+   128,
+   128
+  ]
+ ],
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "protocol": {
+  "steps": 1000,
+  "time_bins": 16,
+  "metrics": [
+   "activity",
+   "state_entropy",
+   "global_cycle",
+   "periods",
+   "context_entropy",
+   "spatial_corr",
+   "euler",
+   "temporal_mi",
+   "shift_matching",
+   "damage",
+   "growth"
+  ]
+ },
+ "unit_slots": 65536,
+ "source": "# All rules from examples/cell_aut/rules from the preset recipes: a first look at the metrics\n# on known rules (replaces the C++ tool's configs/example_rules.yaml).\n#   ca_gold_pan scan start ca_gold_pan/scans/example-rules.yaml\nname: example-rules\ndescription: All example rules from the preset recipes, 64 and 128, 3 seeds.\nrules:\n  - dir: ../../examples/cell_aut/rules\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, pixel-0-on-1, patch-5, disk-16]\nsizes: [64, 128]\nseeds: 1..3\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n"
+}

@@ -1,0 +1,360 @@
+# The tag glossary: what each tag means (see ca_gold_pan/python/ca_gold_pan/labels.py).
+# Each entry: tag, doc (its meaning), aspect (the one aspect it belongs to), and optionally
+# see_also (related tags, e.g. [glider, hv-glider]) and renamed_from (old names; `labels
+# rename-tag` adds them). Entries for tags in use but missing here are added by
+# `ca_gold_pan labels glossary --add-missing`.
+- tag: '1'
+  doc: This run is worth watching at 1 step per update, although there are other periods.
+  aspect: periods
+- tag: '2'
+  doc: This run is worth watching at 2 steps per update.
+  aspect: periods
+- tag: '3'
+  doc: This run is worth watching at 3 steps per update.
+  aspect: periods
+- tag: '4'
+  doc: This run is worth watching at 4 steps per update.
+  aspect: periods
+- tag: '5'
+  doc: This run is worth watching at 5 steps per update.
+  aspect: periods
+- tag: '6'
+  doc: This run is worth watching at 6 steps per update.
+  aspect: periods
+- tag: '7'
+  doc: This run is worth watching at 7 steps per update.
+  aspect: periods
+- tag: '8'
+  doc: This run is worth watching at 8 steps per update.
+  aspect: periods
+- tag: '9'
+  doc: This run is worth watching at 9 steps per update.
+  aspect: periods
+- tag: '10'
+  doc: This run is worth watching at 10 steps per update.
+  aspect: periods
+- tag: '11'
+  doc: This run is worth watching at 11 steps per update.
+  aspect: periods
+- tag: '12'
+  doc: This run is worth watching at 12 steps per update.
+  aspect: periods
+- tag: '17'
+  doc: This run is worth watching at 17 steps per update.
+  aspect: periods
+- tag: '26'
+  doc: This run is worth watching at 26 steps per update.
+  aspect: periods
+- tag: '28'
+  doc: This run is worth watching at 28 steps per update.
+  aspect: periods
+- tag: '40'
+  doc: This run is worth watching at 40 steps per update.
+  aspect: periods
+- tag: '60'
+  doc: This run is worth watching at 60 steps per update.
+  aspect: periods
+- tag: '90'
+  doc: This run is worth watching at 90 steps per update.
+  aspect: periods
+- tag: back-and-forth
+  doc: Motion back and forth, e.g., a train moving between two stations back and forth
+  aspect: dynamics
+- tag: balloon
+  doc: A local structure that inflates and then freezes; unlike a bubble, it doesn't disappear.
+  aspect: moving_structures
+  see_also: [bubble]
+- tag: blank
+  doc: All cells of the area have the same state
+  aspect: texture
+- tag: blow-up
+  doc: Motion stops abruptly, leaving all or almost all cells in the same state
+  aspect: dynamics
+- tag: borders
+  doc: The area is partitioned into a few phases, and some phases are surrounded by a thin border
+  aspect: texture
+- tag: broken-maze
+  doc: Structure looking like a maze but having lots of dead ends blocking one from passing through it
+  aspect: texture
+  see_also: [maze, noise, scatter]
+- tag: bubble
+  doc: A local regular structure that grows fast and then disappears abruptly
+  aspect: moving_structures
+  see_also: [oscillator, pulsar]
+  renamed_from: [bomb]
+- tag: carpet
+  doc: An aesthetically pleasing, rich texture, typically symmetrical due to the symmetry of the initial state
+  aspect: texture
+- tag: chaos
+  doc: Turbulent, chaotic motion
+  aspect: dynamics
+  see_also: [stable-chaos]
+- tag: coarse
+  doc: Coarse-grained texture
+  aspect: texture
+- tag: cool
+  doc: One of the most interesting examples, worth exploring further
+  aspect: overall
+  see_also: [interesting, dull, seen]
+- tag: crowded
+  doc: The density of objects is visually high
+  aspect: texture
+- tag: crystallization
+  doc: Gradual, not too fast, transition from motion to still state. During the transition, what's already froze stays frozen.
+  aspect: dynamics
+  see_also: [fast-crystallization, drain]
+- tag: dense-islands
+  doc: Islands located close to each other
+  aspect: texture
+  see_also: [islands]
+- tag: diag-strips
+  doc: Diagonal strips
+  aspect: texture
+- tag: diagonal-spaceship
+  doc: A relatively big structure moving diagonally.
+  aspect: moving_structures
+  see_also: [glider]
+- tag: dot-grid
+  doc: A regular rectangular grid made of dots or little islands
+  aspect: texture
+  see_also: [islands]
+- tag: drain
+  doc: Gradual reduction in the system's overall mobility.
+  aspect: dynamics
+  see_also: [crystallization, fast-drain, slow-drain]
+- tag: dull
+  doc: Run has been seen, nothing interesting, but still some tags (other than this) were set.
+  aspect: overall
+  see_also: [cool, interesting, seen]
+- tag: dumb-fill
+  doc: Total fill of the area at the maximum rate - nothing interesting.
+  aspect: dynamics
+  see_also: [proliferator, total-fill]
+- tag: fast-crystallization
+  doc: Fast transition to still, often partitioned, state. During the transition, what's already froze stays frozen.
+  aspect: dynamics
+  see_also: [crystallization, partition]
+- tag: fast-drain
+  doc: Fast reduction in the system's overall mobility.
+  aspect: dynamics
+  see_also: [drain, fast-crystallization, slow-drain]
+- tag: fir
+  doc: Directed proliferators growing as cones; best seen at large sizes (500x500).
+  aspect: dynamics
+  see_also: [proliferator]
+- tag: fireworks
+  doc: Kind of dynamics starting with a dot that, after a few steps, replicates itself at a distance in both directions, and then new dots replicate themselves, creating a replication cascade.
+  aspect: dynamics
+- tag: fractal
+  doc: Self-similar structure, usually created by a fractal filler.
+  aspect: texture
+  see_also: [fractal-fill]
+- tag: fractal-fill
+  doc: A case of proliferator that generates a self-similar still structure from a single cell.
+  aspect: dynamics
+  see_also: [fractal, proliferator, still]
+- tag: frog
+  doc: A case of hv-glider moving similar to a frog.
+  aspect: moving_structures
+  see_also: [hv-glider]
+- tag: glider
+  doc: A small structure moving in a diagonal direction.
+  aspect: moving_structures
+  see_also: [hv-glider, spaceship, rake]
+- tag: glider-diversity
+  doc: Multiple types of gliders and/or hv-gliders
+  see_also: [glider, hv-glider]
+  aspect: moving_structures
+- tag: hv-glider
+  doc: A small structure moving in a horizontal or a vertical direction.
+  aspect: moving_structures
+  see_also: [glider, frog, spaceship]
+- tag: hv-lines
+  doc: Thin horizontal and/or vertical lines.
+  aspect: texture
+  see_also: [hv-strips, zebra]
+- tag: hv-strips
+  doc: Thick horizontal and/or vertical lines.
+  aspect: texture
+  see_also: [hv-lines]
+- tag: hv-train
+  doc: A series of hv-gliders, usually made possible due to an hv-glider generator.
+  aspect: moving_structures
+  see_also: [hv-glider]
+- tag: interesting
+  doc: An interesting example, worth exploring further
+  aspect: overall
+  see_also: [cool, dull, seen]
+- tag: interference
+  doc: A non-trivial interference of moving objects or wavefronts.
+  aspect: dynamics
+- tag: islands
+  doc: Multiple connected areas of a specific phase, in the ocean made of another phase.
+  aspect: texture
+  see_also: [maze, night-sky, scatter]
+- tag: lateral-branching
+  doc: A moving structure leaves a trace, from which other moving structures emerge and start moving in the lateral directions, also leaving traces.
+  aspect: dynamics
+- tag: liquid
+  doc: Kind of motion looking similar to a flow of a liquid
+  aspect: dynamics
+  see_also: [surface-tension]
+- tag: loops
+  doc: Closed lines, often (but not always) smooth. The fact they are closed suggests that they are at boundaries between phases.
+  aspect: texture
+  see_also: [surface-tension]
+- tag: maze
+  doc: A case of long islands making narrow corridors in the ocean.
+  aspect: texture
+  see_also: [scatter, noise, islands, broken-maze]
+- tag: metastable-islands
+  doc: Islands of a fixed shape appear at random in an ocean of chaos, live quite long, then disappear.
+  aspect: dynamics
+  see_also: [islands, chaos]
+- tag: mold
+  doc: A case of proliferator generating a still sponge texture.
+  aspect: dynamics
+  see_also: [proliferator, sponge, still]
+- tag: multiplex
+  doc: Phases alternate over time at a certain period.
+  aspect: dynamics
+  see_also: [partition]
+- tag: night-sky
+  doc: A case of underpopulated texture consisting of distant single-cell islands.
+  aspect: texture
+  see_also: [islands, scatter, underpopulated]
+- tag: noise
+  doc: Random distribution of cell states, usually no strongly dominant state.
+  aspect: texture
+  see_also: [maze, islands, broken-maze, night-sky, scatter, sponge]
+- tag: oscillator
+  doc: A structure reproducing itself within a certain period, at the same location. Does not produce new structures when isolated.
+  aspect: moving_structures
+  see_also: [glider, fireworks, pulsar, spaceship, torch]
+- tag: partition
+  doc: Area is partitioned into phases - areas separated by boundaries looking differently due to dominant state fraction or texture.
+  aspect: texture
+  see_also: [multiplex, phase-diversity]
+- tag: phase-diversity
+  doc: Area is partitioned and there are phases with significantly different textures.
+  aspect: texture
+  see_also: [partition]
+  renamed_from: [multi-phase]
+- tag: population-dance
+  doc: The universe is partitioned into phases or population and ocean, and shapes and sizes of components change dynamically; a phase may or may not eventually collapse.
+  aspect: dynamics
+  see_also: [partition, self-sustained]
+- tag: porous-media
+  doc: Partitioning into phases that do not separate into islands, allowing a flow to pass through the structure.
+  aspect: texture
+  see_also: [partition, scatter, maze, islands, sponge]
+- tag: proliferator
+  doc: Structure that grows in all directions.
+  aspect: dynamics
+  see_also: [fractal-fill, mold, slow-fill, total-fill]
+- tag: pulsar
+  doc: A case of oscillator with a symmetric cell state configuration and a relatively large period.
+  aspect: moving_structures
+  see_also: [bubble, oscillator, torch]
+- tag: pulsar-universe
+  doc: Higher chance of pulsar formation.
+  aspect: dynamics
+  see_also: [pulsar]
+- tag: quasi-1d
+  doc: Existence of a center, with all dynamics in 'radial' direction only.
+  aspect: dynamics
+- tag: rake
+  doc: Moving object reproducing itself in the direction perpendicular to its speed.
+  aspect: moving_structures
+  see_also: [glider, spaceship]
+- tag: rectangles
+  doc: Large rectangular or almost rectangular areas.
+  aspect: texture
+  see_also: [partition, islands]
+- tag: rich-dynamics
+  doc: Many aspects of dynamics, many moving structures.
+  aspect: dynamics
+- tag: scatter
+  doc: Loosely connected cells, whose fraction is less than that of the ocean surrounding them.
+  aspect: texture
+  see_also: [maze, night-sky, noise, islands, broken-maze]
+- tag: seen
+  doc: Run has been seen, nothing interesting, no specific tag. Only indicates that the run is seen.
+  aspect: overall
+  see_also: [cool, dull, interesting]
+- tag: self-sustained
+  doc: Never ending complex motion, presumably with self-excitation and a feedback controlling the population.
+  aspect: dynamics
+  see_also: [population-dance, chaos]
+- tag: sierpinski
+  doc: Sierpinski carpet.
+  aspect: texture
+  see_also: [carpet, partition]
+  renamed_from: [serpinsky]
+- tag: size-diversity
+  doc: A diversity of structure sizes - there are small and large ones.
+  aspect: texture
+- tag: slow
+  doc: Relatively slowly moving structures, due to a large period.
+  aspect: moving_structures
+- tag: slow-drain
+  doc: Slow reduction in the system's overall mobility.
+  aspect: dynamics
+  see_also: [drain, fast-drain, crystallization]
+- tag: slow-fill
+  doc: A slow proliferator
+  aspect: dynamics
+  see_also: [proliferator]
+- tag: smooth
+  doc: The motion is visually smooth.
+  aspect: dynamics
+- tag: spaceship
+  doc: A large hv-glider (a structure moving in a horizontal or vertical direction)
+  aspect: moving_structures
+  see_also: [hv-glider]
+- tag: sponge
+  doc: Small or size-diverse islands tending to organize a regular structure.
+  aspect: texture
+  see_also: [maze, islands, scatter]
+- tag: stable-chaos
+  doc: Self-sustained chaotic motion.
+  aspect: dynamics
+  see_also: [chaos, self-sustained]
+- tag: still
+  doc: No motion.
+  aspect: dynamics
+- tag: surface-tension
+  doc: Boundaries between phases move in a way making you think of liquid phases and surface tension on phase interface.
+  aspect: dynamics
+  see_also: [liquid, loops]
+- tag: torch
+  doc: A case of oscillator visually similar to a blazing torch.
+  aspect: moving_structures
+  see_also: [oscillator]
+- tag: total-fill
+  doc: A case of proliferator that eventually fills the entire universe with the same cell state. More interesting than a dumb fill.
+  aspect: dynamics
+  see_also: [dumb-fill, proliferator]
+- tag: train-runner
+  doc: A structure that produces a series of [hv-]gliders (a train) and moves in the train direction.
+  aspect: moving_structures
+  see_also: [glider, hv-glider]
+- tag: transfer
+  doc: State transfer in multiple directions at the same time.
+  aspect: dynamics
+- tag: underpopulated
+  doc: One of the cell states is overwhelmingly dominant, other states are rare.
+  aspect: texture
+  see_also: [night-sky]
+- tag: waves
+  doc: Moving waves.
+  aspect: dynamics
+- tag: worm
+  doc: A structure moving in a certain direction and leaving a trace behind itself.
+  aspect: moving_structures
+  see_also: [glider, hv-glider]
+- tag: zebra
+  doc: Alternating horizontal or vertical lines of two types, each line having width 1 and same state along it (one state per line type).
+  aspect: texture
+  see_also: [hv-lines, hv-strips]
+
