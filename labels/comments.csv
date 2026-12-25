@@ -12,3 +12,4 @@ target,author,time,run,text
 4n:000000001033300300320332-|65f9e9e6af6f6bc01fb00aa9742de575361f08ee24230d119e2a549e43c06729|128x128|1,stepan,2026-12-16T23:10:04.445279+00:00,example-rules:3003,Fill em all
 2n:011111110|65f9e9e6af6f6bc01fb00aa9742de575361f08ee24230d119e2a549e43c06729|500x500|1,stepan,2026-12-17T21:39:48.709788+00:00,,"At this size, on can see wavelength changing chaotically, which is not the case for the 2^n width and height."
 4n:000000001033300300310----|bacb2970d2673f3e53a13ca255d5f8f81804beaa34c5d861655693bd726f5260|128x128|1,stepan,2026-12-19T11:29:15.044466+00:00,example-rules:3039,"This is an example of super-interesting rules, but dies fast at small sizes. Worth looking at 500^2"
+4n:000000001033300300320332-|847f4c85f7cc1688c610a5efe09e4b9ec504da98fb3b939818ca167e528a1bc1|130x130|1,stepan,2026-12-25T19:21:44.240760+00:00,,Complex dynamics with balanced self-regulated population emerges from a simple seed
