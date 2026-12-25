@@ -1,0 +1,160 @@
+# Review of the top 10 runs of 10 lists (corpus1-5s, trivial runs left out)
+
+Per run, add + (the run has the list's tag) or - (it does not) after the score; a comment
+is optional. Runs reviewed before already carry that verdict, marked (earlier): change it
+if you disagree. In the heading: hits among the top 10 of the same list last time.
+
+## interesting (last time 0/10)
+
+- 222724 fill-sparse 0.996 - (earlier)
+- 117461 fill-sparse~flip 0.995 - (earlier)
+- 182332 fill-sparse 0.994 - (earlier)
+- 140959 fill-sparse 0.994 - (earlier)
+- 103393 fill-sparse 0.994 - (earlier)
+- 253756 fill-sparse 0.994 - (earlier)
+- 164872 fill-sparse 0.994 - (earlier)
+- 26244 fill-uniform 0.994 - (earlier)
+- 165033 fill-uniform 0.994 - (earlier)
+- 60841 fill-sparse 0.993 - (earlier)
+
+## glider (last time 0/10)
+
+- 85285 fill-sparse 0.982 - no gliders but an interesting oscillator with period 18 and a spectacular bubble: fast-drain bubble underpopulated oscillator 1 18
+- 238330 fill-sparse 0.962 - : chaos noise
+- 205390 fill-sparse 0.952 - multiplexing blank state, period 3
+- 35821 fill-sparse 0.952 ...
+- 102062 fill-sparse~flip 0.951 ...
+- 264980 fill-sparse~flip 0.951 ...
+- 47603 fill-sparse~flip 0.951 ...
+- 202034 fill-sparse~flip 0.950 - : chaos noise
+- 147250 fill-sparse 0.944 - could be a glider but it's too crowded: chaos crowded
+- 42714 fill-uniform 0.939 - : chaos noise
+
+A few observations.
+- Trivial runs sneaked in, both blank and chaotic - many runs have a blank state in one step,
+  and then blank states cycle at period 3. Some are chaotic. Two look like they could have
+  gliders, yet none in these runs.
+- A gliders is a local feature, therefore I think it's desperate to try analyzing
+  metrics for the entire area in a hope to find a glider. Moreover, in all runs
+  that I tagged with a kind of moving object, there are more things happening
+  in addition to those objects, no run has an initial state to reproduce a
+  "vanilla" moving object. Therefore metrics that we are looking at in these runs
+  are most likely irrelevant to gliders, so I am not surprised nothing is found.
+
+## fireworks (last time 0/10)
+
+- 564 patch-5~flip 1.000 - ironically, there is a glider survived: hv-glider
+- 35501 patch-5 0.999 - dies fast
+...
+
+All runs die fast (except the first one with a glider), leaving a few cells
+different from the background and/or sometimes an oscillator. But why are
+we looking at patch-5 and patch-5~flip runs? All known fireworks emerge from
+a pixel. Again, I am skeptical that we can find fireworks with general metrics
+we are looking at, because a fireworks is a case of structured proliferator,
+reproducing its initial point at a distance, in all directions, with the original
+seed either remaining or dead, I think a firework can be characterized with
+a few parameters and it's quite a regular thing.
+
+
+## fractal-fill (last time 0/10)
+
+- 155408 patch-5 0.834 - (earlier)
+- 35501 patch-5 0.834 - (earlier)
+- 142799 patch-5 0.834 - (earlier)
+- 45096 patch-5~flip 0.834 - (earlier)
+- 39768 patch-5~flip 0.833 - (earlier)
+- 73768 pixel-1~flip 0.814 +
+- 39000 pixel-1 0.812 - in 3 steps, leaves a still 3x3 square and an oscillator at the center
+- 164622 pixel-1 0.812 - in 4 steps, leaves a little pulsar with period 3
+- 207544 pixel-1~flip 0.806 + although what it leaves is looking like a 50% fractal; still counts
+- 251220 pixel-1 0.806 + (earlier)
+
+## porous-media (last time 0/10)
+
+- 105390 fill-uniform 0.995 - (earlier)
+- 138582 fill-uniform 0.995 - (earlier)
+- 219132 fill-uniform 0.995 - (earlier)
+- 48870 fill-uniform 0.994 - (earlier)
+- 261036 fill-uniform 0.994 - (earlier)
+- 106839 fill-uniform 0.994 - (earlier)
+- 220248 fill-uniform 0.994 - (earlier)
+- 120717 fill-uniform 0.993 - (earlier)
+- 219447 fill-uniform 0.993 - (earlier)
+- 130033 fill-sparse 0.993 - : fast-drain islands coarse underpopulated
+
+## surface-tension (last time 0/10)
+
+- 131850 fill-uniform 0.990 -
+- 150903 fill-uniform 0.990 -
+- 28314 fill-uniform 0.990 - (earlier)
+- 62514 fill-uniform 0.990 -
+- 60246 fill-uniform 0.990 -
+- 134379 fill-uniform 0.990 -
+- 98226 fill-uniform 0.990 -
+- 48870 fill-uniform 0.990 - (earlier)
+- 106839 fill-uniform 0.990 -
+- 42273 fill-uniform 0.990 -
+
+No surface-tension here.
+- It's not likely to capture with general metrics we have.
+- It's usually observed together with `partition` and `porous-media`,
+  none of which are present in the above runs.
+- Surface tension is when boundaries between partitions get smoother over time.
+  for still final states the characteristic movement of the bondary is seen
+  during a short period of time, when it's about to settle (see example-rules:3171);
+  in dynamic equilibrium, it's seen till there are more than one phase (see example-rules:3501).
+  Also, I think in the case of a dynamic equilibrium, there is also `population-dance`;
+  and perhaps a few tagged runs having `population-dance` are currently missing `surface-tension`.
+
+## fast-crystallization (last time 2/10)
+
+- 103392 fill-uniform 1.000 - (earlier)
+- 92630 fill-sparse~flip 0.999 + (earlier)
+- 138583 fill-sparse 0.998 - (earlier)
+- 105391 fill-sparse 0.998 - (earlier)
+- 256636 fill-sparse 0.998 + long curved stable islands might be novelty: fast-crystallization islands coarse size-diversity oscillator 1 2 3
+- 130033 fill-sparse 0.997 - I'd rather call it fast-drain because of too underpopulated final state, see above
+- 99965 fill-sparse~flip 0.997 - (earlier)
+- 85284 fill-uniform 0.996 - (earlier)
+- 43029 fill-uniform 0.996 - (earlier)
+- 219132 fill-uniform 0.996 - (earlier)
+
+## coarse (last time 7/10)
+
+- 103392 fill-uniform 0.999 - (earlier)
+- 92630 fill-sparse~flip 0.999 - (earlier)
+- 105391 fill-sparse 0.998 - (earlier)
+- 138583 fill-sparse 0.998 + (earlier)
+- 256636 fill-sparse 0.998 +
+- 130033 fill-sparse 0.997 +
+- 57620 fill-sparse~flip 0.996 - (earlier)
+- 219132 fill-uniform 0.996 + (earlier)
+- 85284 fill-uniform 0.996 + (earlier)
+- 43029 fill-uniform 0.996 - (earlier)
+
+## crystallization (last time 5/10)
+
+- 153059 patch-5 1.000 - (earlier)
+- 194307 patch-5~flip 1.000 + (earlier)
+- 236479 pixel-1~flip 1.000 - (earlier)
+- 46784 fill-sparse~flip 0.999 + (earlier)
+- 24165 fill-uniform 0.999 + (earlier)
+- 149634 fill-uniform 0.999 - (earlier)
+- 34088 patch-5 0.999 + (earlier)
+- 226173 pixel-1 0.999 - (earlier)
+- 80381 fill-sparse~flip 0.999 + (earlier)
+- 138324 pixel-1 0.999 - (earlier)
+
+## proliferator (last time 7/10)
+
+- 105395 patch-5 0.986 + (earlier)
+- 220254 patch-5~flip 0.985 + (earlier)
+- 218336 patch-5 0.984 + (earlier)
+- 60246 fill-uniform 0.984 - (earlier)
+- 149288 patch-5 0.983 + (earlier)
+- 120723 patch-5~flip 0.983 + (earlier)
+- 137556 fill-uniform 0.982 - (earlier)
+- 222504 patch-5~flip 0.982 + (earlier)
+- 141054 patch-5~flip 0.982 + (earlier)
+- 43031 fill-sparse~flip 0.981 - (earlier)

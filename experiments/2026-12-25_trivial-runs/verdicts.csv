@@ -1,0 +1,85 @@
+run,verdicts,periods,lists,comments,start
+corpus1-5s:564,-fireworks +hv-glider,,fireworks,"ironically, there is a glider survived",patch-5~flip
+corpus1-5s:24165,+crystallization,,crystallization,,fill-uniform
+corpus1-5s:26244,-interesting,,interesting,,fill-uniform
+corpus1-5s:28314,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:34088,+crystallization,,crystallization,,patch-5
+corpus1-5s:35501,-fireworks -fractal-fill,,fireworks; fractal-fill,dies fast,patch-5
+corpus1-5s:35821,-glider,,glider,,fill-sparse
+corpus1-5s:39000,-fractal-fill,,fractal-fill,"in 3 steps, leaves a still 3x3 square and an oscillator at the center",pixel-1
+corpus1-5s:39768,-fractal-fill,,fractal-fill,,patch-5~flip
+corpus1-5s:42273,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:42714,+chaos -glider +noise,,glider,,fill-uniform
+corpus1-5s:43029,-coarse -fast-crystallization,,fast-crystallization; coarse,,fill-uniform
+corpus1-5s:43031,-proliferator,,proliferator,,fill-sparse~flip
+corpus1-5s:45096,-fireworks -fractal-fill,,fireworks; fractal-fill,,patch-5~flip
+corpus1-5s:46784,+crystallization,,crystallization,,fill-sparse~flip
+corpus1-5s:47603,-glider,,glider,,fill-sparse~flip
+corpus1-5s:48870,-porous-media -surface-tension,,porous-media; surface-tension,,fill-uniform
+corpus1-5s:57620,-coarse,,coarse,,fill-sparse~flip
+corpus1-5s:60246,-proliferator -surface-tension,,surface-tension; proliferator,,fill-uniform
+corpus1-5s:60841,-interesting,,interesting,,fill-sparse
+corpus1-5s:62514,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:73768,+fractal-fill,,fractal-fill,,pixel-1~flip
+corpus1-5s:80381,+crystallization,,crystallization,,fill-sparse~flip
+corpus1-5s:83939,-fireworks,,fireworks,,
+corpus1-5s:85284,+coarse -fast-crystallization,,fast-crystallization; coarse,,fill-uniform
+corpus1-5s:85285,+bubble +fast-drain -glider +oscillator +underpopulated,1 18,glider,no gliders but an interesting oscillator with period 18 and a spectacular bubble,fill-sparse
+corpus1-5s:92630,-coarse +fast-crystallization,,fast-crystallization; coarse,,fill-sparse~flip
+corpus1-5s:98226,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:99965,-fast-crystallization,,fast-crystallization,,fill-sparse~flip
+corpus1-5s:102062,-glider,,glider,,fill-sparse~flip
+corpus1-5s:103392,-coarse -fast-crystallization,,fast-crystallization; coarse,,fill-uniform
+corpus1-5s:103393,-interesting,,interesting,,fill-sparse
+corpus1-5s:105390,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:105391,-coarse -fast-crystallization,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:105395,+proliferator,,proliferator,,patch-5
+corpus1-5s:106839,-porous-media -surface-tension,,porous-media; surface-tension,,fill-uniform
+corpus1-5s:117461,-interesting,,interesting,,fill-sparse~flip
+corpus1-5s:120717,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:120723,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:130033,+coarse -fast-crystallization +fast-drain +islands -porous-media +underpopulated,,porous-media; fast-crystallization; coarse,"I'd rather call it fast-drain because of too underpopulated final state, see above",fill-sparse
+corpus1-5s:131850,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:134379,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:137556,-proliferator,,proliferator,,fill-uniform
+corpus1-5s:138324,-crystallization,,crystallization,,pixel-1
+corpus1-5s:138582,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:138583,+coarse -fast-crystallization,,fast-crystallization; coarse,,fill-sparse
+corpus1-5s:140959,-interesting,,interesting,,fill-sparse
+corpus1-5s:141054,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:142799,-fractal-fill,,fractal-fill,,patch-5
+corpus1-5s:147250,+chaos +crowded -glider,,glider,could be a glider but it's too crowded,fill-sparse
+corpus1-5s:149288,+proliferator,,proliferator,,patch-5
+corpus1-5s:149634,-crystallization,,crystallization,,fill-uniform
+corpus1-5s:150903,-surface-tension,,surface-tension,,fill-uniform
+corpus1-5s:153059,-crystallization,,crystallization,,patch-5
+corpus1-5s:155408,-fractal-fill,,fractal-fill,,patch-5
+corpus1-5s:161132,-fireworks,,fireworks,,
+corpus1-5s:164622,-fractal-fill,,fractal-fill,"in 4 steps, leaves a little pulsar with period 3",pixel-1
+corpus1-5s:164872,-interesting,,interesting,,fill-sparse
+corpus1-5s:165033,-interesting,,interesting,,fill-uniform
+corpus1-5s:165282,-fireworks,,fireworks,,
+corpus1-5s:182332,-interesting,,interesting,,fill-sparse
+corpus1-5s:187161,-fireworks,,fireworks,,
+corpus1-5s:194307,+crystallization,,crystallization,,patch-5~flip
+corpus1-5s:195306,-fireworks,,fireworks,,
+corpus1-5s:202034,+chaos -glider +noise,,glider,,fill-sparse~flip
+corpus1-5s:204944,-fireworks,,fireworks,,
+corpus1-5s:205106,-fireworks,,fireworks,,
+corpus1-5s:205390,-glider,,glider,"multiplexing blank state, period 3",fill-sparse
+corpus1-5s:207544,+fractal-fill,,fractal-fill,although what it leaves is looking like a 50% fractal; still counts,pixel-1~flip
+corpus1-5s:218336,+proliferator,,proliferator,,patch-5
+corpus1-5s:219132,+coarse -fast-crystallization -porous-media,,porous-media; fast-crystallization; coarse,,fill-uniform
+corpus1-5s:219447,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:220248,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:220254,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:222504,+proliferator,,proliferator,,patch-5~flip
+corpus1-5s:222724,-interesting,,interesting,,fill-sparse
+corpus1-5s:226173,-crystallization,,crystallization,,pixel-1
+corpus1-5s:236479,-crystallization,,crystallization,,pixel-1~flip
+corpus1-5s:238330,+chaos -glider +noise,,glider,,fill-sparse
+corpus1-5s:251220,+fractal-fill,,fractal-fill,,pixel-1
+corpus1-5s:253756,-interesting,,interesting,,fill-sparse
+corpus1-5s:256636,+coarse +fast-crystallization +islands +oscillator +size-diversity,1 2 3,fast-crystallization; coarse,long curved stable islands might be novelty,fill-sparse
+corpus1-5s:261036,-porous-media,,porous-media,,fill-uniform
+corpus1-5s:264980,-glider,,glider,,fill-sparse~flip

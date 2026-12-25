@@ -1,0 +1,101 @@
+run,list,list_tag,verdict,tags,periods,comment,source,start,score
+corpus1-5s:222724,interesting,interesting,-,,,,earlier,fill-sparse,0.996
+corpus1-5s:117461,interesting,interesting,-,,,,earlier,fill-sparse~flip,0.995
+corpus1-5s:182332,interesting,interesting,-,,,,earlier,fill-sparse,0.994
+corpus1-5s:140959,interesting,interesting,-,,,,earlier,fill-sparse,0.994
+corpus1-5s:103393,interesting,interesting,-,,,,earlier,fill-sparse,0.994
+corpus1-5s:253756,interesting,interesting,-,,,,earlier,fill-sparse,0.994
+corpus1-5s:164872,interesting,interesting,-,,,,earlier,fill-sparse,0.994
+corpus1-5s:26244,interesting,interesting,-,,,,earlier,fill-uniform,0.994
+corpus1-5s:165033,interesting,interesting,-,,,,earlier,fill-uniform,0.994
+corpus1-5s:60841,interesting,interesting,-,,,,earlier,fill-sparse,0.993
+corpus1-5s:85285,glider,glider,-,fast-drain bubble underpopulated oscillator,1 18,no gliders but an interesting oscillator with period 18 and a spectacular bubble,listed,fill-sparse,0.982
+corpus1-5s:238330,glider,glider,-,chaos noise,,,listed,fill-sparse,0.962
+corpus1-5s:205390,glider,glider,-,,,"multiplexing blank state, period 3",listed,fill-sparse,0.952
+corpus1-5s:35821,glider,glider,-,,,"multiplexing blank state, period 3",same as above,fill-sparse,0.952
+corpus1-5s:102062,glider,glider,-,,,"multiplexing blank state, period 3",same as above,fill-sparse~flip,0.951
+corpus1-5s:264980,glider,glider,-,,,"multiplexing blank state, period 3",same as above,fill-sparse~flip,0.951
+corpus1-5s:47603,glider,glider,-,,,"multiplexing blank state, period 3",same as above,fill-sparse~flip,0.951
+corpus1-5s:202034,glider,glider,-,chaos noise,,,listed,fill-sparse~flip,0.950
+corpus1-5s:147250,glider,glider,-,chaos crowded,,could be a glider but it's too crowded,listed,fill-sparse,0.944
+corpus1-5s:42714,glider,glider,-,chaos noise,,,listed,fill-uniform,0.939
+corpus1-5s:564,fireworks,fireworks,-,hv-glider,,"ironically, there is a glider survived",listed,patch-5~flip,1.000
+corpus1-5s:35501,fireworks,fireworks,-,,,dies fast,listed,patch-5,0.999
+corpus1-5s:205106,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:161132,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:45096,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:204944,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:165282,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:195306,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:83939,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:187161,fireworks,fireworks,-,,,,gap,,
+corpus1-5s:155408,fractal-fill,fractal-fill,-,,,,earlier,patch-5,0.834
+corpus1-5s:35501,fractal-fill,fractal-fill,-,,,,earlier,patch-5,0.834
+corpus1-5s:142799,fractal-fill,fractal-fill,-,,,,earlier,patch-5,0.834
+corpus1-5s:45096,fractal-fill,fractal-fill,-,,,,earlier,patch-5~flip,0.834
+corpus1-5s:39768,fractal-fill,fractal-fill,-,,,,earlier,patch-5~flip,0.833
+corpus1-5s:73768,fractal-fill,fractal-fill,+,,,,listed,pixel-1~flip,0.814
+corpus1-5s:39000,fractal-fill,fractal-fill,-,,,"in 3 steps, leaves a still 3x3 square and an oscillator at the center",listed,pixel-1,0.812
+corpus1-5s:164622,fractal-fill,fractal-fill,-,,,"in 4 steps, leaves a little pulsar with period 3",listed,pixel-1,0.812
+corpus1-5s:207544,fractal-fill,fractal-fill,+,,,although what it leaves is looking like a 50% fractal; still counts,listed,pixel-1~flip,0.806
+corpus1-5s:251220,fractal-fill,fractal-fill,+,,,,earlier,pixel-1,0.806
+corpus1-5s:105390,porous-media,porous-media,-,,,,earlier,fill-uniform,0.995
+corpus1-5s:138582,porous-media,porous-media,-,,,,earlier,fill-uniform,0.995
+corpus1-5s:219132,porous-media,porous-media,-,,,,earlier,fill-uniform,0.995
+corpus1-5s:48870,porous-media,porous-media,-,,,,earlier,fill-uniform,0.994
+corpus1-5s:261036,porous-media,porous-media,-,,,,earlier,fill-uniform,0.994
+corpus1-5s:106839,porous-media,porous-media,-,,,,earlier,fill-uniform,0.994
+corpus1-5s:220248,porous-media,porous-media,-,,,,earlier,fill-uniform,0.994
+corpus1-5s:120717,porous-media,porous-media,-,,,,earlier,fill-uniform,0.993
+corpus1-5s:219447,porous-media,porous-media,-,,,,earlier,fill-uniform,0.993
+corpus1-5s:130033,porous-media,porous-media,-,fast-drain islands coarse underpopulated,,,listed,fill-sparse,0.993
+corpus1-5s:131850,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:150903,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:28314,surface-tension,surface-tension,-,,,,earlier,fill-uniform,0.990
+corpus1-5s:62514,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:60246,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:134379,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:98226,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:48870,surface-tension,surface-tension,-,,,,earlier,fill-uniform,0.990
+corpus1-5s:106839,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:42273,surface-tension,surface-tension,-,,,,listed,fill-uniform,0.990
+corpus1-5s:103392,fast-crystallization,fast-crystallization,-,,,,earlier,fill-uniform,1.000
+corpus1-5s:92630,fast-crystallization,fast-crystallization,+,,,,earlier,fill-sparse~flip,0.999
+corpus1-5s:138583,fast-crystallization,fast-crystallization,-,,,,earlier,fill-sparse,0.998
+corpus1-5s:105391,fast-crystallization,fast-crystallization,-,,,,earlier,fill-sparse,0.998
+corpus1-5s:256636,fast-crystallization,fast-crystallization,+,fast-crystallization islands coarse size-diversity oscillator,1 2 3,long curved stable islands might be novelty,listed,fill-sparse,0.998
+corpus1-5s:130033,fast-crystallization,fast-crystallization,-,,,"I'd rather call it fast-drain because of too underpopulated final state, see above",listed,fill-sparse,0.997
+corpus1-5s:99965,fast-crystallization,fast-crystallization,-,,,,earlier,fill-sparse~flip,0.997
+corpus1-5s:85284,fast-crystallization,fast-crystallization,-,,,,earlier,fill-uniform,0.996
+corpus1-5s:43029,fast-crystallization,fast-crystallization,-,,,,earlier,fill-uniform,0.996
+corpus1-5s:219132,fast-crystallization,fast-crystallization,-,,,,earlier,fill-uniform,0.996
+corpus1-5s:103392,coarse,coarse,-,,,,earlier,fill-uniform,0.999
+corpus1-5s:92630,coarse,coarse,-,,,,earlier,fill-sparse~flip,0.999
+corpus1-5s:105391,coarse,coarse,-,,,,earlier,fill-sparse,0.998
+corpus1-5s:138583,coarse,coarse,+,,,,earlier,fill-sparse,0.998
+corpus1-5s:256636,coarse,coarse,+,,,,listed,fill-sparse,0.998
+corpus1-5s:130033,coarse,coarse,+,,,,listed,fill-sparse,0.997
+corpus1-5s:57620,coarse,coarse,-,,,,earlier,fill-sparse~flip,0.996
+corpus1-5s:219132,coarse,coarse,+,,,,earlier,fill-uniform,0.996
+corpus1-5s:85284,coarse,coarse,+,,,,earlier,fill-uniform,0.996
+corpus1-5s:43029,coarse,coarse,-,,,,earlier,fill-uniform,0.996
+corpus1-5s:153059,crystallization,crystallization,-,,,,earlier,patch-5,1.000
+corpus1-5s:194307,crystallization,crystallization,+,,,,earlier,patch-5~flip,1.000
+corpus1-5s:236479,crystallization,crystallization,-,,,,earlier,pixel-1~flip,1.000
+corpus1-5s:46784,crystallization,crystallization,+,,,,earlier,fill-sparse~flip,0.999
+corpus1-5s:24165,crystallization,crystallization,+,,,,earlier,fill-uniform,0.999
+corpus1-5s:149634,crystallization,crystallization,-,,,,earlier,fill-uniform,0.999
+corpus1-5s:34088,crystallization,crystallization,+,,,,earlier,patch-5,0.999
+corpus1-5s:226173,crystallization,crystallization,-,,,,earlier,pixel-1,0.999
+corpus1-5s:80381,crystallization,crystallization,+,,,,earlier,fill-sparse~flip,0.999
+corpus1-5s:138324,crystallization,crystallization,-,,,,earlier,pixel-1,0.999
+corpus1-5s:105395,proliferator,proliferator,+,,,,earlier,patch-5,0.986
+corpus1-5s:220254,proliferator,proliferator,+,,,,earlier,patch-5~flip,0.985
+corpus1-5s:218336,proliferator,proliferator,+,,,,earlier,patch-5,0.984
+corpus1-5s:60246,proliferator,proliferator,-,,,,earlier,fill-uniform,0.984
+corpus1-5s:149288,proliferator,proliferator,+,,,,earlier,patch-5,0.983
+corpus1-5s:120723,proliferator,proliferator,+,,,,earlier,patch-5~flip,0.983
+corpus1-5s:137556,proliferator,proliferator,-,,,,earlier,fill-uniform,0.982
+corpus1-5s:222504,proliferator,proliferator,+,,,,earlier,patch-5~flip,0.982
+corpus1-5s:141054,proliferator,proliferator,+,,,,earlier,patch-5~flip,0.982
+corpus1-5s:43031,proliferator,proliferator,-,,,,earlier,fill-sparse~flip,0.981
