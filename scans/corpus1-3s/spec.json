@@ -105,5 +105,10 @@
   ]
  },
  "unit_slots": 65536,
- "source": "# M6, the first corpus (vibes/000003_scanner-plan.md, \"M6 in detail\"): 36k random 3s rules\n# (sum9-uniform/v1, unbiased; canonical forms), 9 recipes, one seed; about 0.5 GB.\nname: corpus1-3s\ndescription: 36k random 3s rules, canonical, 5 recipes + flips, 64x64, one seed.\nrules:\n  - uniform: 3s:0..35999\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, patch-5, disk-16]\nsizes: [64]\nseeds: 1\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n"
+ "source": "# M6, the first corpus (vibes/000003_scanner-plan.md, \"M6 in detail\"): 36k random 3s rules\n# (sum9-uniform/v1, unbiased; canonical forms), 9 recipes, one seed; about 0.5 GB.\nname: corpus1-3s\ndescription: 36k random 3s rules, canonical, 5 recipes + flips, 64x64, one seed.\nrules:\n  - uniform: 3s:0..35999\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, patch-5, disk-16]\nsizes: [64]\nseeds: 1\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n# Dull runs go to dull/ (vibe 000011, milestone 3b; rescanned 2026-12-26).\ndrop_runs: [vanished, chaotic]\n",
+ "drop_runs": [
+  "vanished",
+  "chaotic"
+ ],
+ "keep_dull": true
 }

@@ -1,6 +1,7 @@
-# Scan results (Parquet units, ~3 GB): kept out of git. A scan's description.yaml,
-# spec.json and log.jsonl are kept; the units are its output.
+# Scan results (Parquet units and the dull runs they drop, ~3 GB): kept out of git. A scan's
+# description.yaml, spec.json and log.jsonl are kept; units/ and dull/ are its output.
 scans/*/units/
+scans/*/dull/
 
 # Lock files of labels and scans: empty, recreated on use.
 lock

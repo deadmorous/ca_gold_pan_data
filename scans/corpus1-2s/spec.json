@@ -107,5 +107,10 @@
   ]
  },
  "unit_slots": 65536,
- "source": "# M6, the first corpus (vibes/000003_scanner-plan.md, \"M6 in detail\"): every 2s rule\n# (sum9-enum/v1, canonical tables; the flip-closed recipes cover the twins), 9 recipes, 3 seeds.\n# pixel-1 ignores the seed, so its seeds 2 and 3 repeat seed 1 (vibes/backlog/000005).\nname: corpus1-2s\ndescription: All 2s rules, canonical, 5 recipes + flips, 64x64, 3 seeds.\nrules:\n  - enum: 2s\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, patch-5, disk-16]\nsizes: [64]\nseeds: 1..3\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n"
+ "source": "# M6, the first corpus (vibes/000003_scanner-plan.md, \"M6 in detail\"): every 2s rule\n# (sum9-enum/v1, canonical tables; the flip-closed recipes cover the twins), 9 recipes, 3 seeds.\n# pixel-1 ignores the seed, so its seeds 2 and 3 repeat seed 1 (vibes/backlog/000005).\nname: corpus1-2s\ndescription: All 2s rules, canonical, 5 recipes + flips, 64x64, 3 seeds.\nrules:\n  - enum: 2s\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, patch-5, disk-16]\nsizes: [64]\nseeds: 1..3\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n# Dull runs go to dull/ (vibe 000011, milestone 3b; rescanned 2026-12-26).\ndrop_runs: [vanished, chaotic]\n",
+ "drop_runs": [
+  "vanished",
+  "chaotic"
+ ],
+ "keep_dull": true
 }

@@ -1,27 +1,27 @@
-{"time": "2026-12-26T12:03:53+00:00", "event": "start", "code_version": "eaf370e4dab0", "tree": "eaf370e4dab0", "clean": true, "host": "gold-fish-rtx", "spec_hash": "3f9a8587df6a4a011129a99203c336d92831b9c32c61723f68e6997099f0e3dd", "units_missing": 25, "expected_runs": 800442, "expected_exact": true}
-{"time": "2026-12-26T12:04:48+00:00", "event": "unit", "unit": 0, "runs": 32677, "seconds": 55.748}
-{"time": "2026-12-26T12:05:50+00:00", "event": "unit", "unit": 1, "runs": 31435, "seconds": 61.84}
-{"time": "2026-12-26T12:06:50+00:00", "event": "unit", "unit": 2, "runs": 32461, "seconds": 59.966}
-{"time": "2026-12-26T12:07:38+00:00", "event": "unit", "unit": 3, "runs": 24576, "seconds": 47.903}
-{"time": "2026-12-26T12:08:31+00:00", "event": "unit", "unit": 4, "runs": 25515, "seconds": 53.342}
-{"time": "2026-12-26T12:09:41+00:00", "event": "unit", "unit": 5, "runs": 35196, "seconds": 69.934}
-{"time": "2026-12-26T12:11:01+00:00", "event": "unit", "unit": 6, "runs": 38568, "seconds": 79.909}
-{"time": "2026-12-26T12:12:13+00:00", "event": "unit", "unit": 7, "runs": 41661, "seconds": 71.262}
-{"time": "2026-12-26T12:12:38+00:00", "event": "unit", "unit": 8, "runs": 14580, "seconds": 25.548}
-{"time": "2026-12-26T12:12:56+00:00", "event": "unit", "unit": 9, "runs": 9099, "seconds": 17.584}
-{"time": "2026-12-26T12:13:18+00:00", "event": "unit", "unit": 10, "runs": 11637, "seconds": 22.326}
-{"time": "2026-12-26T12:13:23+00:00", "event": "unit", "unit": 11, "runs": 3105, "seconds": 5.077}
-{"time": "2026-12-26T12:13:28+00:00", "event": "unit", "unit": 12, "runs": 3159, "seconds": 4.581}
-{"time": "2026-12-26T12:13:48+00:00", "event": "unit", "unit": 13, "runs": 11988, "seconds": 20.762}
-{"time": "2026-12-26T12:14:18+00:00", "event": "unit", "unit": 14, "runs": 16872, "seconds": 29.229}
-{"time": "2026-12-26T12:14:47+00:00", "event": "unit", "unit": 15, "runs": 19281, "seconds": 29.367}
-{"time": "2026-12-26T12:16:26+00:00", "event": "unit", "unit": 16, "runs": 47396, "seconds": 98.891}
-{"time": "2026-12-26T12:18:22+00:00", "event": "unit", "unit": 17, "runs": 52684, "seconds": 116.616}
-{"time": "2026-12-26T12:20:18+00:00", "event": "unit", "unit": 18, "runs": 56356, "seconds": 115.814}
-{"time": "2026-12-26T12:21:51+00:00", "event": "unit", "unit": 19, "runs": 47009, "seconds": 92.515}
-{"time": "2026-12-26T12:23:01+00:00", "event": "unit", "unit": 20, "runs": 46386, "seconds": 70.321}
-{"time": "2026-12-26T12:24:26+00:00", "event": "unit", "unit": 21, "runs": 54397, "seconds": 85.327}
-{"time": "2026-12-26T12:26:22+00:00", "event": "unit", "unit": 22, "runs": 60758, "seconds": 115.179}
-{"time": "2026-12-26T12:27:54+00:00", "event": "unit", "unit": 23, "runs": 62322, "seconds": 92.1}
-{"time": "2026-12-26T12:28:22+00:00", "event": "unit", "unit": 24, "runs": 21324, "seconds": 28.055}
-{"time": "2026-12-26T12:28:22+00:00", "event": "finished"}
+{"time": "2026-12-26T16:38:11+00:00", "event": "start", "code_version": "3f42ef1792dc", "tree": "3f42ef1792dc", "clean": true, "host": "gold-fish-rtx", "spec_hash": "a87fda54b9de23c4569be7ced95bd0755023eb15bd2d72248695727467c6eaf8", "units_missing": 25, "expected_runs": 800442, "expected_exact": true}
+{"time": "2026-12-26T16:39:07+00:00", "event": "unit", "unit": 0, "runs": 32677, "dull": 17974, "dull_tests": {"vanished": 9967, "chaotic": 8007}, "seconds": 56.497}
+{"time": "2026-12-26T16:40:08+00:00", "event": "unit", "unit": 1, "runs": 31435, "dull": 16781, "dull_tests": {"vanished": 7795, "chaotic": 8986}, "seconds": 60.492}
+{"time": "2026-12-26T16:41:05+00:00", "event": "unit", "unit": 2, "runs": 32461, "dull": 14930, "dull_tests": {"vanished": 7856, "chaotic": 7074}, "seconds": 57.089}
+{"time": "2026-12-26T16:41:51+00:00", "event": "unit", "unit": 3, "runs": 24576, "dull": 14386, "dull_tests": {"vanished": 4928, "chaotic": 9458}, "seconds": 45.727}
+{"time": "2026-12-26T16:42:42+00:00", "event": "unit", "unit": 4, "runs": 25515, "dull": 10089, "dull_tests": {"vanished": 4729, "chaotic": 5360}, "seconds": 50.876}
+{"time": "2026-12-26T16:43:48+00:00", "event": "unit", "unit": 5, "runs": 35196, "dull": 16282, "dull_tests": {"vanished": 5483, "chaotic": 10799}, "seconds": 66.69}
+{"time": "2026-12-26T16:45:04+00:00", "event": "unit", "unit": 6, "runs": 38568, "dull": 16846, "dull_tests": {"vanished": 5758, "chaotic": 11088}, "seconds": 75.936}
+{"time": "2026-12-26T16:46:10+00:00", "event": "unit", "unit": 7, "runs": 41661, "dull": 12420, "dull_tests": {"vanished": 5604, "chaotic": 6816}, "seconds": 66.203}
+{"time": "2026-12-26T16:46:34+00:00", "event": "unit", "unit": 8, "runs": 14580, "dull": 5527, "dull_tests": {"vanished": 2389, "chaotic": 3138}, "seconds": 23.787}
+{"time": "2026-12-26T16:46:51+00:00", "event": "unit", "unit": 9, "runs": 9099, "dull": 5092, "dull_tests": {"vanished": 1859, "chaotic": 3233}, "seconds": 16.787}
+{"time": "2026-12-26T16:47:12+00:00", "event": "unit", "unit": 10, "runs": 11637, "dull": 4969, "dull_tests": {"vanished": 1772, "chaotic": 3197}, "seconds": 21.187}
+{"time": "2026-12-26T16:47:17+00:00", "event": "unit", "unit": 11, "runs": 3105, "dull": 2105, "dull_tests": {"vanished": 1375, "chaotic": 730}, "seconds": 4.757}
+{"time": "2026-12-26T16:47:21+00:00", "event": "unit", "unit": 12, "runs": 3159, "dull": 1988, "dull_tests": {"vanished": 1542, "chaotic": 446}, "seconds": 4.262}
+{"time": "2026-12-26T16:47:41+00:00", "event": "unit", "unit": 13, "runs": 11988, "dull": 7332, "dull_tests": {"vanished": 3803, "chaotic": 3529}, "seconds": 19.313}
+{"time": "2026-12-26T16:48:08+00:00", "event": "unit", "unit": 14, "runs": 16872, "dull": 8578, "dull_tests": {"vanished": 5182, "chaotic": 3396}, "seconds": 27.157}
+{"time": "2026-12-26T16:48:34+00:00", "event": "unit", "unit": 15, "runs": 19281, "dull": 8654, "dull_tests": {"vanished": 6210, "chaotic": 2444}, "seconds": 26.692}
+{"time": "2026-12-26T16:50:07+00:00", "event": "unit", "unit": 16, "runs": 47396, "dull": 21526, "dull_tests": {"vanished": 6565, "chaotic": 14961}, "seconds": 92.739}
+{"time": "2026-12-26T16:51:57+00:00", "event": "unit", "unit": 17, "runs": 52684, "dull": 24856, "dull_tests": {"vanished": 5941, "chaotic": 18915}, "seconds": 109.438}
+{"time": "2026-12-26T16:53:44+00:00", "event": "unit", "unit": 18, "runs": 56356, "dull": 22338, "dull_tests": {"vanished": 6543, "chaotic": 15795}, "seconds": 107.601}
+{"time": "2026-12-26T16:55:11+00:00", "event": "unit", "unit": 19, "runs": 47009, "dull": 27926, "dull_tests": {"vanished": 11551, "chaotic": 16375}, "seconds": 86.581}
+{"time": "2026-12-26T16:56:15+00:00", "event": "unit", "unit": 20, "runs": 46386, "dull": 28133, "dull_tests": {"vanished": 23272, "chaotic": 4861}, "seconds": 64.311}
+{"time": "2026-12-26T16:57:33+00:00", "event": "unit", "unit": 21, "runs": 54397, "dull": 28008, "dull_tests": {"vanished": 19023, "chaotic": 8985}, "seconds": 77.503}
+{"time": "2026-12-26T16:59:20+00:00", "event": "unit", "unit": 22, "runs": 60758, "dull": 32958, "dull_tests": {"vanished": 17428, "chaotic": 15530}, "seconds": 107.296}
+{"time": "2026-12-26T17:00:43+00:00", "event": "unit", "unit": 23, "runs": 62322, "dull": 28896, "dull_tests": {"vanished": 22089, "chaotic": 6807}, "seconds": 83.062}
+{"time": "2026-12-26T17:01:08+00:00", "event": "unit", "unit": 24, "runs": 21324, "dull": 8411, "dull_tests": {"vanished": 7826, "chaotic": 585}, "seconds": 24.958}
+{"time": "2026-12-26T17:01:08+00:00", "event": "finished"}

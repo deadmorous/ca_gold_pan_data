@@ -1,7 +1,7 @@
-{"time": "2026-12-26T12:41:46+00:00", "event": "start", "code_version": "eaf370e4dab0", "tree": "eaf370e4dab0", "clean": true, "host": "gold-fish-rtx", "spec_hash": "b949c01c4a524441b38f3a408835fd419166774bc361c88d1d8bef13d344edb4", "units_missing": 5, "expected_runs": 324000, "expected_exact": true}
-{"time": "2026-12-26T12:44:16+00:00", "event": "unit", "unit": 0, "runs": 65536, "seconds": 150.494}
-{"time": "2026-12-26T12:46:46+00:00", "event": "unit", "unit": 1, "runs": 65536, "seconds": 149.382}
-{"time": "2026-12-26T12:49:15+00:00", "event": "unit", "unit": 2, "runs": 65536, "seconds": 149.114}
-{"time": "2026-12-26T12:51:44+00:00", "event": "unit", "unit": 3, "runs": 65536, "seconds": 148.886}
-{"time": "2026-12-26T12:54:06+00:00", "event": "unit", "unit": 4, "runs": 61856, "seconds": 142.043}
-{"time": "2026-12-26T12:54:06+00:00", "event": "finished"}
+{"time": "2026-12-26T17:12:27+00:00", "event": "start", "code_version": "3f42ef1792dc", "tree": "3f42ef1792dc", "clean": true, "host": "gold-fish-rtx", "spec_hash": "d52f2791d35479a5d929eda2fb7d2805583e2de3782f8522ab3d200bca480217", "units_missing": 5, "expected_runs": 324000, "expected_exact": true}
+{"time": "2026-12-26T17:14:53+00:00", "event": "unit", "unit": 0, "runs": 65536, "dull": 38110, "dull_tests": {"vanished": 8200, "chaotic": 29910}, "seconds": 145.904}
+{"time": "2026-12-26T17:17:19+00:00", "event": "unit", "unit": 1, "runs": 65536, "dull": 38320, "dull_tests": {"vanished": 8253, "chaotic": 30067}, "seconds": 146.091}
+{"time": "2026-12-26T17:19:44+00:00", "event": "unit", "unit": 2, "runs": 65536, "dull": 38120, "dull_tests": {"vanished": 8287, "chaotic": 29833}, "seconds": 144.756}
+{"time": "2026-12-26T17:22:09+00:00", "event": "unit", "unit": 3, "runs": 65536, "dull": 37646, "dull_tests": {"vanished": 8255, "chaotic": 29391}, "seconds": 144.423}
+{"time": "2026-12-26T17:24:26+00:00", "event": "unit", "unit": 4, "runs": 61856, "dull": 36266, "dull_tests": {"vanished": 7759, "chaotic": 28507}, "seconds": 137.456}
+{"time": "2026-12-26T17:24:26+00:00", "event": "finished"}
