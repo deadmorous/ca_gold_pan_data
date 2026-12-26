@@ -1,7 +1,7 @@
-{"time": "2026-12-26T17:35:52+00:00", "event": "start", "code_version": "3f42ef1792dc", "tree": "3f42ef1792dc", "clean": true, "host": "gold-fish-rtx", "spec_hash": "3f78129bbd3adb0c940c57ebb47562aac0b0f51f2ac131beb0981f36c1a15b4b", "units_missing": 5, "expected_runs": 297000, "expected_exact": true}
-{"time": "2026-12-26T17:38:27+00:00", "event": "unit", "unit": 0, "runs": 65536, "dull": 47361, "dull_tests": {"vanished": 5007, "chaotic": 42354}, "seconds": 155.688}
-{"time": "2026-12-26T17:41:04+00:00", "event": "unit", "unit": 1, "runs": 65536, "dull": 47633, "dull_tests": {"vanished": 4883, "chaotic": 42750}, "seconds": 156.441}
-{"time": "2026-12-26T17:43:40+00:00", "event": "unit", "unit": 2, "runs": 65536, "dull": 47572, "dull_tests": {"vanished": 4962, "chaotic": 42610}, "seconds": 156.376}
-{"time": "2026-12-26T17:46:16+00:00", "event": "unit", "unit": 3, "runs": 65536, "dull": 47858, "dull_tests": {"vanished": 5007, "chaotic": 42851}, "seconds": 156.37}
-{"time": "2026-12-26T17:47:39+00:00", "event": "unit", "unit": 4, "runs": 34856, "dull": 25644, "dull_tests": {"vanished": 2598, "chaotic": 23046}, "seconds": 83.036}
-{"time": "2026-12-26T17:47:39+00:00", "event": "finished"}
+{"time": "2026-12-26T22:11:09+00:00", "event": "start", "code_version": "89d371b8abcc", "tree": "89d371b8abcc", "clean": true, "host": "gold-fish-rtx", "spec_hash": "1ffbdb71e6aec9964edf1fe9d45e7c5bb399c767e10a6e5e69b9b840b29a6bb2", "units_missing": 5, "expected_runs": 297000, "expected_exact": true}
+{"time": "2026-12-26T22:11:59+00:00", "event": "unit", "unit": 0, "runs": 65536, "dull": 58873, "dull_tests": {"vanished": 5640, "chaotic": 53233}, "dull_stopped": {"vanished": 5640, "chaotic": 41749}, "seconds": 50.105}
+{"time": "2026-12-26T22:12:49+00:00", "event": "unit", "unit": 1, "runs": 65536, "dull": 59085, "dull_tests": {"vanished": 5429, "chaotic": 53656}, "dull_stopped": {"vanished": 5429, "chaotic": 42110}, "seconds": 50.155}
+{"time": "2026-12-26T22:13:40+00:00", "event": "unit", "unit": 2, "runs": 65536, "dull": 58813, "dull_tests": {"vanished": 5504, "chaotic": 53309}, "dull_stopped": {"vanished": 5504, "chaotic": 41974}, "seconds": 50.537}
+{"time": "2026-12-26T22:14:30+00:00", "event": "unit", "unit": 3, "runs": 65536, "dull": 59029, "dull_tests": {"vanished": 5520, "chaotic": 53509}, "dull_stopped": {"vanished": 5519, "chaotic": 42402}, "seconds": 49.714}
+{"time": "2026-12-26T22:14:56+00:00", "event": "unit", "unit": 4, "runs": 34856, "dull": 31365, "dull_tests": {"vanished": 2799, "chaotic": 28566}, "dull_stopped": {"vanished": 2799, "chaotic": 22658}, "seconds": 26.573}
+{"time": "2026-12-26T22:14:56+00:00", "event": "finished"}

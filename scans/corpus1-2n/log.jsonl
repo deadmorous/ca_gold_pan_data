@@ -1,11 +1,11 @@
-{"time": "2026-12-26T16:31:40+00:00", "event": "start", "code_version": "3f42ef1792dc", "tree": "3f42ef1792dc", "clean": true, "host": "gold-fish-rtx", "spec_hash": "4c23730cfb5a489a86502bed2a1bc31bca82a299c9d87df88804006e972d909a", "units_missing": 9, "expected_runs": 266814, "expected_exact": true}
-{"time": "2026-12-26T16:32:25+00:00", "event": "unit", "unit": 0, "runs": 32191, "dull": 16320, "dull_tests": {"vanished": 9449, "chaotic": 6871}, "seconds": 45.382}
-{"time": "2026-12-26T16:33:11+00:00", "event": "unit", "unit": 1, "runs": 28438, "dull": 13303, "dull_tests": {"vanished": 5755, "chaotic": 7548}, "seconds": 45.39}
-{"time": "2026-12-26T16:33:56+00:00", "event": "unit", "unit": 2, "runs": 31624, "dull": 10336, "dull_tests": {"vanished": 5386, "chaotic": 4950}, "seconds": 45.485}
-{"time": "2026-12-26T16:34:09+00:00", "event": "unit", "unit": 3, "runs": 7917, "dull": 4482, "dull_tests": {"vanished": 2285, "chaotic": 2197}, "seconds": 12.631}
-{"time": "2026-12-26T16:34:24+00:00", "event": "unit", "unit": 4, "runs": 10692, "dull": 6213, "dull_tests": {"vanished": 4249, "chaotic": 1964}, "seconds": 14.935}
-{"time": "2026-12-26T16:35:29+00:00", "event": "unit", "unit": 5, "runs": 39786, "dull": 16872, "dull_tests": {"vanished": 6747, "chaotic": 10125}, "seconds": 65.37}
-{"time": "2026-12-26T16:36:44+00:00", "event": "unit", "unit": 6, "runs": 49930, "dull": 22032, "dull_tests": {"vanished": 13065, "chaotic": 8967}, "seconds": 74.6}
-{"time": "2026-12-26T16:38:03+00:00", "event": "unit", "unit": 7, "runs": 59137, "dull": 25978, "dull_tests": {"vanished": 18733, "chaotic": 7245}, "seconds": 78.866}
-{"time": "2026-12-26T16:38:10+00:00", "event": "unit", "unit": 8, "runs": 7099, "dull": 2822, "dull_tests": {"vanished": 2646, "chaotic": 176}, "seconds": 7.83}
-{"time": "2026-12-26T16:38:10+00:00", "event": "finished"}
+{"time": "2026-12-26T21:38:58+00:00", "event": "start", "code_version": "89d371b8abcc", "tree": "89d371b8abcc", "clean": true, "host": "gold-fish-rtx", "spec_hash": "7e8c39630a760b42e8c07061cc132bd024ce21327d9cf0e27f81d5ad7287c03a", "units_missing": 9, "expected_runs": 266814, "expected_exact": true}
+{"time": "2026-12-26T21:39:25+00:00", "event": "unit", "unit": 0, "runs": 32191, "dull": 18075, "dull_tests": {"vanished": 10120, "chaotic": 7955}, "dull_stopped": {"vanished": 10120, "chaotic": 6159}, "seconds": 26.941}
+{"time": "2026-12-26T21:39:51+00:00", "event": "unit", "unit": 1, "runs": 28438, "dull": 15455, "dull_tests": {"vanished": 6317, "chaotic": 9138}, "dull_stopped": {"vanished": 6316, "chaotic": 6891}, "dropped_tagged": [[72427, "vanished"]], "seconds": 26.732}
+{"time": "2026-12-26T21:40:23+00:00", "event": "unit", "unit": 2, "runs": 31624, "dull": 12027, "dull_tests": {"vanished": 5857, "chaotic": 6170}, "dull_stopped": {"vanished": 5856, "chaotic": 4651}, "seconds": 32.111}
+{"time": "2026-12-26T21:40:30+00:00", "event": "unit", "unit": 3, "runs": 7917, "dull": 5253, "dull_tests": {"vanished": 2603, "chaotic": 2650}, "dull_stopped": {"vanished": 2602, "chaotic": 2075}, "seconds": 6.283}
+{"time": "2026-12-26T21:40:37+00:00", "event": "unit", "unit": 4, "runs": 10692, "dull": 7353, "dull_tests": {"vanished": 5050, "chaotic": 2303}, "dull_stopped": {"vanished": 5050, "chaotic": 1795}, "seconds": 6.887}
+{"time": "2026-12-26T21:41:18+00:00", "event": "unit", "unit": 5, "runs": 39786, "dull": 19756, "dull_tests": {"vanished": 7955, "chaotic": 11801}, "dull_stopped": {"vanished": 7955, "chaotic": 8972}, "seconds": 41.271}
+{"time": "2026-12-26T21:42:01+00:00", "event": "unit", "unit": 6, "runs": 49930, "dull": 26651, "dull_tests": {"vanished": 15338, "chaotic": 11313}, "dull_stopped": {"vanished": 15336, "chaotic": 8514}, "seconds": 43.46}
+{"time": "2026-12-26T21:42:47+00:00", "event": "unit", "unit": 7, "runs": 59137, "dull": 30439, "dull_tests": {"vanished": 21369, "chaotic": 9070}, "dull_stopped": {"vanished": 21367, "chaotic": 6551}, "seconds": 46.103}
+{"time": "2026-12-26T21:42:53+00:00", "event": "unit", "unit": 8, "runs": 7099, "dull": 3091, "dull_tests": {"vanished": 2817, "chaotic": 274}, "dull_stopped": {"vanished": 2816, "chaotic": 127}, "seconds": 5.258}
+{"time": "2026-12-26T21:42:53+00:00", "event": "finished"}

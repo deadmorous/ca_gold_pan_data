@@ -105,10 +105,27 @@
   ]
  },
  "unit_slots": 65536,
- "source": "# M6, the first corpus (vibes/000003_scanner-plan.md, \"M6 in detail\"): 30k random 5s rules\n# (sum9-uniform/v1, unbiased; canonical forms), 9 recipes, one seed; about 0.5 GB.\nname: corpus1-5s\ndescription: 30k random 5s rules, canonical, 5 recipes + flips, 64x64, one seed.\nrules:\n  - uniform: 5s:0..29999\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, patch-5, disk-16]\nsizes: [64]\nseeds: 1\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n# Dull runs go to dull/ (vibe 000011, milestone 3b; rescanned 2026-12-26).\ndrop_runs: [vanished, chaotic]\n",
+ "source": "# M6, the first corpus (vibes/000003_scanner-plan.md, \"M6 in detail\"): 30k random 5s rules\n# (sum9-uniform/v1, unbiased; canonical forms), 9 recipes, one seed; about 0.5 GB.\nname: corpus1-5s\ndescription: 30k random 5s rules, canonical, 5 recipes + flips, 64x64, one seed.\nrules:\n  - uniform: 5s:0..29999\nflip_sym: cover\ninits: [fill-uniform, fill-sparse, pixel-1, patch-5, disk-16]\nsizes: [64]\nseeds: 1\nprotocol:\n  steps: 1000\n  time_bins: 16\n  metrics: all\n# Dull runs go to dull/ (vibe 000011, milestone 3b; rescanned 2026-12-26).\n# Looser tests after the threshold review (data repo,\n# experiments/2026-12-26_threshold-review), and dull stops (vibe 000011, 3c-3).\ndrop_runs: [{vanished: {period: 64, cells: 64}}, {chaotic: {memory: 0.3}}]\ndull_stops: [vanished, {chaotic: {memory: 0.1}}]\n",
  "drop_runs": [
-  "vanished",
-  "chaotic"
+  {
+   "vanished": {
+    "period": 64.0,
+    "cells": 64.0
+   }
+  },
+  {
+   "chaotic": {
+    "memory": 0.3
+   }
+  }
  ],
- "keep_dull": true
+ "keep_dull": true,
+ "dull_stops": [
+  "vanished",
+  {
+   "chaotic": {
+    "memory": 0.1
+   }
+  }
+ ]
 }
