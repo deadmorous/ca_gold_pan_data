@@ -1,0 +1,12 @@
+title: "Review: kept runs vanished would drop with period <= 64, cells <= 64"
+sql: |
+  -- Kept runs (default vanished: period <= 2, cells <= 4) that vanished with
+  -- {period: 64, cells: 64} would drop (experiments/2026-12-26_threshold-review), in a stable
+  -- random order. off: cells off the dominant state at the end.
+  SELECT * FROM (
+    SELECT *, CAST(width * height - round(dominant_state_frac_final * width * height) AS BIGINT) AS off
+    FROM runs_marked WHERE scan IN $scans)
+  WHERE cycle_start >= 0
+    AND (off = 0 OR (cycle_period <= 64
+         AND ((cycle_start <= 20 AND dominant_state_frac_final >= 0.99) OR off <= 64)))
+  ORDER BY hash(run_index, 'review')
