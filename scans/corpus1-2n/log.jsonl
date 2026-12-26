@@ -1,11 +1,11 @@
-{"time": "2026-12-13T12:55:37+00:00", "event": "start", "code_version": "d05392da9277", "host": "gold-fish-rtx", "spec_hash": "a2585770ecab9d2b83ad5840e1f93bf36aba418dc313091d738a4963e5538d5a", "units_missing": 9}
-{"time": "2026-12-13T12:56:41+00:00", "event": "unit", "unit": 0, "runs": 32191, "seconds": 63.91}
-{"time": "2026-12-13T12:57:42+00:00", "event": "unit", "unit": 1, "runs": 28438, "seconds": 60.894}
-{"time": "2026-12-13T12:58:49+00:00", "event": "unit", "unit": 2, "runs": 31624, "seconds": 66.956}
-{"time": "2026-12-13T12:59:06+00:00", "event": "unit", "unit": 3, "runs": 7917, "seconds": 16.92}
-{"time": "2026-12-13T12:59:27+00:00", "event": "unit", "unit": 4, "runs": 10692, "seconds": 21.352}
-{"time": "2026-12-13T13:00:54+00:00", "event": "unit", "unit": 5, "runs": 39786, "seconds": 86.901}
-{"time": "2026-12-13T13:02:40+00:00", "event": "unit", "unit": 6, "runs": 49930, "seconds": 105.659}
-{"time": "2026-12-13T13:04:39+00:00", "event": "unit", "unit": 7, "runs": 59137, "seconds": 119.476}
-{"time": "2026-12-13T13:04:53+00:00", "event": "unit", "unit": 8, "runs": 7099, "seconds": 13.171}
-{"time": "2026-12-13T13:04:53+00:00", "event": "finished"}
+{"time": "2026-12-26T11:42:41+00:00", "event": "start", "code_version": "eaf370e4dab0", "tree": "eaf370e4dab0", "clean": true, "host": "gold-fish-rtx", "spec_hash": "a2585770ecab9d2b83ad5840e1f93bf36aba418dc313091d738a4963e5538d5a", "units_missing": 9, "expected_runs": 266814, "expected_exact": true}
+{"time": "2026-12-26T11:43:31+00:00", "event": "unit", "unit": 0, "runs": 32191, "seconds": 49.902}
+{"time": "2026-12-26T11:44:20+00:00", "event": "unit", "unit": 1, "runs": 28438, "seconds": 49.281}
+{"time": "2026-12-26T11:45:10+00:00", "event": "unit", "unit": 2, "runs": 31624, "seconds": 49.977}
+{"time": "2026-12-26T11:45:24+00:00", "event": "unit", "unit": 3, "runs": 7917, "seconds": 13.714}
+{"time": "2026-12-26T11:45:40+00:00", "event": "unit", "unit": 4, "runs": 10692, "seconds": 16.395}
+{"time": "2026-12-26T11:46:51+00:00", "event": "unit", "unit": 5, "runs": 39786, "seconds": 70.666}
+{"time": "2026-12-26T11:48:12+00:00", "event": "unit", "unit": 6, "runs": 49930, "seconds": 81.669}
+{"time": "2026-12-26T11:49:40+00:00", "event": "unit", "unit": 7, "runs": 59137, "seconds": 87.323}
+{"time": "2026-12-26T11:49:49+00:00", "event": "unit", "unit": 8, "runs": 7099, "seconds": 8.82}
+{"time": "2026-12-26T11:49:49+00:00", "event": "finished"}

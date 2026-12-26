@@ -1,7 +1,7 @@
-{"time": "2026-12-13T14:14:21+00:00", "event": "start", "code_version": "d05392da9277", "host": "gold-fish-rtx", "spec_hash": "4e534da6db867163cd5cd82454ef45672457c0f69a74ea24f74ec581a299db67", "units_missing": 5}
-{"time": "2026-12-13T14:17:11+00:00", "event": "unit", "unit": 0, "runs": 65536, "seconds": 169.597}
-{"time": "2026-12-13T14:20:00+00:00", "event": "unit", "unit": 1, "runs": 65536, "seconds": 169.103}
-{"time": "2026-12-13T14:22:49+00:00", "event": "unit", "unit": 2, "runs": 65536, "seconds": 169.236}
-{"time": "2026-12-13T14:25:38+00:00", "event": "unit", "unit": 3, "runs": 65536, "seconds": 169.406}
-{"time": "2026-12-13T14:27:09+00:00", "event": "unit", "unit": 4, "runs": 34856, "seconds": 90.157}
-{"time": "2026-12-13T14:27:09+00:00", "event": "finished"}
+{"time": "2026-12-26T13:05:47+00:00", "event": "start", "code_version": "eaf370e4dab0", "tree": "eaf370e4dab0", "clean": true, "host": "gold-fish-rtx", "spec_hash": "4e534da6db867163cd5cd82454ef45672457c0f69a74ea24f74ec581a299db67", "units_missing": 5, "expected_runs": 297000, "expected_exact": true}
+{"time": "2026-12-26T13:08:26+00:00", "event": "unit", "unit": 0, "runs": 65536, "seconds": 159.13}
+{"time": "2026-12-26T13:11:05+00:00", "event": "unit", "unit": 1, "runs": 65536, "seconds": 159.225}
+{"time": "2026-12-26T13:13:44+00:00", "event": "unit", "unit": 2, "runs": 65536, "seconds": 158.7}
+{"time": "2026-12-26T13:16:23+00:00", "event": "unit", "unit": 3, "runs": 65536, "seconds": 159.125}
+{"time": "2026-12-26T13:17:48+00:00", "event": "unit", "unit": 4, "runs": 34856, "seconds": 84.495}
+{"time": "2026-12-26T13:17:48+00:00", "event": "finished"}
