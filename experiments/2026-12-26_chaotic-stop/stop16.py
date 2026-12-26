@@ -9,7 +9,7 @@ The stop test at the end of bin e over the k bins e-k+1..e: no cycle detected by
 MI/H < mem in every bin, sd of the k bins' activity < 0.03 * activity * sqrt(4096 / area).
 Probes at the ends of bins first..last.
 
-    cd ~/my/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \\
+    cd path/to/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \\
         .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-26_chaotic-stop/stop16.py
 """
 import sys

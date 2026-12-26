@@ -5,7 +5,7 @@ measured again with the metrics of the chaotic test on 100 time bins of 10 steps
 probe every 10 steps sees. 16 384 random runs per scan plus every tagged run; writes
 probes.parquet with the rescan's verdict (dull_reason) and the tags.
 
-    cd ~/my/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \\
+    cd path/to/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \\
         .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-26_chaotic-stop/probes.py
 """
 import dataclasses

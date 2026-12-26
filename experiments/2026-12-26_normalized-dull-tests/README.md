@@ -18,7 +18,7 @@ Ad hoc: nothing in the scans, marks or `ca_gold_pan` changes.
 | `results.txt` | Output of `tests.py` |
 
 ```bash
-cd ~/my/graph_computation
+cd path/to/graph_computation
 export PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module
 .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-26_normalized-dull-tests/features.py
 .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-26_normalized-dull-tests/tests.py

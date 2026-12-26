@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Flag trivial runs of a scan: `vanished` and `chaotic` (see README.md).
 
-    source ~/my/graph_computation/ca_gold_pan/python/env.sh
+    source path/to/graph_computation/ca_gold_pan/python/env.sh
     python3 flags.py                 # writes flags.csv, prints shares and the known-runs check
 
 Reads the catalog with `ca_gold_pan sql` ($CA_GOLD_PAN_CMD, else `ca_gold_pan` through bash).

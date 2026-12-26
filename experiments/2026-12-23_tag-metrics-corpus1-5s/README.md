@@ -4,7 +4,7 @@ Tag-metrics learned on the tagged example-rules scan, used to order corpus1-5s (
 5-state rules, 64², 1000 steps) so that runs with wanted tags come first; the user reviewed
 the top 30 runs (distinct rules) of each of 18 orders.
 
-Experiments live in `experiments/YYYY-MM-DD_slug/` of the data directory (`~/my/ca_gold_pan_data`), each with its own
+Experiments live in `experiments/YYYY-MM-DD_slug/` of the data directory (`ca_gold_pan_data`, by default next to the graph_computation checkout), each with its own
 files and this kind of README. They are deliberately ad hoc: nothing here is part of the
 repository's database, UI or CLI design; copy and change files from one experiment to the
 next freely. Once a way of working proves itself, it may move into `ca_gold_pan`.
@@ -90,7 +90,7 @@ Caveats:
 ### Recording positive verdicts as marks
 
 ```bash
-source ~/my/graph_computation/ca_gold_pan/python/env.sh   # sets CA_GOLD_PAN_CMD
+source path/to/graph_computation/ca_gold_pan/python/env.sh   # sets CA_GOLD_PAN_CMD
 export CA_GOLD_PAN_AUTHOR=stepan
 python3 record_tags.py            # dry run: per run and aspect, the tags it would add
 python3 record_tags.py --apply    # adds them with `ca_gold_pan mark`

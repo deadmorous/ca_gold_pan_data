@@ -8,7 +8,7 @@ W steps is the chaotic test of ca::dull over the bins in (t - W, t], plus "no cy
 by t" (cycle_start + cycle_period > t). Steadiness: the sample standard deviation of the
 activity of sub-windows of `sub` steps < `steady` * activity * sqrt(4096 / area).
 
-    cd ~/my/graph_computation && .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-26_chaotic-stop/stop.py
+    cd path/to/graph_computation && .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-26_chaotic-stop/stop.py
 """
 import itertools
 import sys

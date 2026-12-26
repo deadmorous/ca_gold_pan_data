@@ -20,9 +20,9 @@ Ad hoc, like every experiment here: nothing in the scans, marks or `ca_gold_pan`
 | `record_tags.py` | Copied unchanged: records the positive verdicts as marks (dry run; `--apply`) |
 
 ```bash
-source ~/my/graph_computation/ca_gold_pan/python/env.sh
+source path/to/graph_computation/ca_gold_pan/python/env.sh
 python3 flags.py
-cd ~/my/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \
+cd path/to/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \
   .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-25_trivial-runs/tag_metrics.py \
   corpus1-5s ../ca_gold_pan_data/experiments/2026-12-25_trivial-runs/report.html
 ```

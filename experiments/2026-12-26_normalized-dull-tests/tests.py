@@ -5,7 +5,7 @@ on features.parquet (run features.py first). Prints shares per scan and size, wh
 and new tests disagree, whether the verdict of a run at 64x64 holds at 128x128
 (example-rules), and the tagged runs each new test hides that the old one kept.
 
-    cd ~/my/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \
+    cd path/to/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module \
         .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-26_normalized-dull-tests/tests.py
 """
 from pathlib import Path

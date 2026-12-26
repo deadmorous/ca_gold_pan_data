@@ -3,7 +3,7 @@
 """Per-run quantities the dull tests are built from, for every run of the corpus1 scans and
 example-rules, into features.parquet (not kept in git: rebuild with this script).
 
-    cd ~/my/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module .venv/bin/python \
+    cd path/to/graph_computation && PYTHONPATH=$PWD/ca_gold_pan/python:$PWD/build/release/ca_gold_pan/python/module .venv/bin/python \
         ../ca_gold_pan_data/experiments/2026-12-26_normalized-dull-tests/features.py
 """
 from pathlib import Path
