@@ -1,0 +1,31 @@
+# Initial-state recipe: a 500x500 paletted image (palette index = state) centred on
+# the field, padded with state 1. Made by the ca_gold_pan editor.
+graph:
+  nodes:
+    - name: image
+      type: image_loader
+    - name: initial_state
+      type: fit_image
+  edges:
+    - [image.image, initial_state.input_image]
+  inputs:
+    - name: image_file
+      type: String
+      value: "store:files/5612e436e0bdd67cda79a4de430abcc1e529ed20012775848326ade8ad884222.png"
+      destinations: [image.file]
+    - name: padding
+      type: I8
+      value: 1
+      destinations: [initial_state.background]
+    - name: seed
+      type: U64
+      value: 0
+      destinations: []
+    - name: size
+      type: UintSize
+      value: {width: 500, height: 500}
+      destinations: [initial_state.size]
+    - name: state_count
+      type: U8
+      value: 2
+      destinations: []
