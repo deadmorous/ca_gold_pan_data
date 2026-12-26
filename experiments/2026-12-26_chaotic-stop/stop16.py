@@ -30,13 +30,14 @@ COST = {2: dict(vanished=10.7, chaotic=32.9, kept=20.0, rest=46.6 - 20.0 + 8.9),
 
 def load(con, scan):
     rows = con.execute(f"""
-        SELECT coalesce(dull_reason, 'kept') AS verdict, width * height AS area, cycle_start,
+        SELECT run_index, coalesce(dull_reason, 'kept') AS verdict, width * height AS area, cycle_start,
                cycle_period, t.target IS NOT NULL AS tagged, {', '.join(SERIES)}
         FROM runs_all r LEFT JOIN (SELECT DISTINCT target FROM tags_long
                                    WHERE aspect <> 'periods') t ON t.target = r.trajectory
         WHERE scan = '{scan}'""").fetchnumpy()
     d = {"verdict": rows["verdict"].astype(str), "area": rows["area"].astype(np.float64),
-         "tagged": np.asarray(rows["tagged"], dtype=bool)}
+         "tagged": np.asarray(rows["tagged"], dtype=bool),
+         "run_index": rows["run_index"].astype(np.int64)}
     cs, cp = rows["cycle_start"].astype(np.int64), rows["cycle_period"].astype(np.int64)
     d["detected"] = np.where(cs >= 0, cs + cp, np.iinfo(np.int64).max)
     for c in SERIES:
