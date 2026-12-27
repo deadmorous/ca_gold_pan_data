@@ -1,0 +1,289 @@
+== 1. Mean field predicted against measured (fill recipes, sample rerun) ==
+Normalized activity act_n = activity / (1 - state_sumsq) and memory (MI / H), means
+over the tail (bins 11..16); prediction from the recipe's own start, steps 625..1000.
+
+scan  runs  corr(activity)  corr(memory)
+  2n  4817  0.66  0.578
+  2s  4970  0.748  0.65
+  3n  5490  0.725  0.678
+  3s  5654  0.734  0.625
+  4n  5757  0.77  0.635
+  4s  5934  0.773  0.631
+  5n  5929  0.843  0.628
+  5s  6054  0.795  0.603
+
+fill-uniform: scan  verdict  runs  median(Δact)  q90|Δact|  median(Δmem)  q90|Δmem|
+  2n  chaotic  544  -0.017  0.108  0.003  0.036
+  2n  kept  1125  -0.439  0.753  0.618  0.828
+  2n  vanished  34  -0.338  0.929  0.374  0.986
+  2s  chaotic  645  -0.02  0.102  0.002  0.031
+  2s  kept  1064  -0.352  0.707  0.431  0.824
+  2s  vanished  53  -0.285  0.932  0.329  0.987
+  3n  chaotic  1283  -0.015  0.079  0.004  0.034
+  3n  kept  598  -0.337  0.702  0.167  0.821
+  3n  vanished  17  -0.81  0.997  0.844  0.999
+  3s  chaotic  1348  -0.014  0.08  0.004  0.034
+  3s  kept  559  -0.252  0.649  0.131  0.801
+  3s  vanished  20  -0.444  0.796  0.352  0.952
+  4n  chaotic  1720  -0.009  0.05  0.004  0.024
+  4n  kept  231  -0.282  0.694  0.12  0.833
+  4n  vanished  9  -0.666  0.995  0.798  1.0
+  4s  chaotic  1760  -0.007  0.05  0.003  0.024
+  4s  kept  217  -0.091  0.656  0.058  0.778
+  4s  vanished  13  -0.53  0.866  0.513  0.973
+  5n  chaotic  1909  -0.005  0.033  0.003  0.018
+  5n  kept  79  -0.098  0.674  0.084  0.831
+  5n  vanished  2  -0.543  0.579  0.703  0.802
+  5s  chaotic  1935  -0.004  0.035  0.004  0.018
+  5s  kept  74  -0.273  0.649  0.242  0.733
+  5s  vanished  11  -0.575  0.863  0.568  0.937
+
+fill-uniform: scan  verdict  runs  predicted memory q10/50/90  predicted activity q10/50/90
+  2n  chaotic  544  [0.0, 0.03, 0.078]  [0.68, 0.83, 1.0]
+  2n  kept  1125  [0.039, 0.174, 0.999]  [0.0, 0.53, 0.99]
+  2n  vanished  36  [0.0, 0.06, 0.998]  [0.0, 0.72, 0.98]
+  2s  chaotic  645  [0.001, 0.021, 0.085]  [0.66, 0.85, 1.06]
+  2s  kept  1064  [0.024, 0.144, 0.999]  [0.0, 0.57, 1.16]
+  2s  vanished  53  [0.001, 0.048, 0.998]  [0.0, 0.78, 0.99]
+  3n  chaotic  1283  [0.001, 0.033, 0.098]  [0.67, 0.82, 0.99]
+  3n  kept  598  [0.041, 0.177, 0.998]  [0.0, 0.56, 0.93]
+  3n  vanished  18  [0.0, 0.014, 0.321]  [0.57, 0.87, 0.98]
+  3s  chaotic  1348  [0.006, 0.037, 0.11]  [0.66, 0.83, 1.01]
+  3s  kept  559  [0.03, 0.175, 0.998]  [0.0, 0.58, 1.02]
+  3s  vanished  22  [0.025, 0.084, 0.991]  [0.01, 0.76, 0.93]
+  4n  chaotic  1720  [0.001, 0.031, 0.097]  [0.68, 0.83, 0.98]
+  4n  kept  231  [0.039, 0.166, 0.995]  [0.29, 0.58, 0.86]
+  4n  vanished  10  [0.0, 0.024, 0.111]  [0.66, 0.9, 1.09]
+  4s  chaotic  1760  [0.009, 0.038, 0.109]  [0.68, 0.83, 0.97]
+  4s  kept  217  [0.038, 0.19, 0.999]  [0.0, 0.56, 0.88]
+  4s  vanished  14  [0.02, 0.056, 0.998]  [0.0, 0.82, 0.92]
+  5n  chaotic  1909  [0.001, 0.026, 0.087]  [0.71, 0.85, 0.97]
+  5n  kept  79  [0.056, 0.175, 0.738]  [0.49, 0.58, 0.82]
+  5n  vanished  3  [0.033, 0.034, 0.145]  [0.64, 0.83, 0.83]
+  5s  chaotic  1935  [0.009, 0.031, 0.095]  [0.71, 0.85, 0.97]
+  5s  kept  74  [0.044, 0.195, 0.4]  [0.42, 0.57, 0.82]
+  5s  vanished  12  [0.011, 0.045, 1.0]  [0.0, 0.85, 0.93]
+
+tagged fill runs: verdict  runs  predicted memory < 0.2 but measured > 0.5
+  chaotic  4  0
+  kept  75  37
+  vanished  39  6
+
+== 2. Rule-level skip candidates, against all corpus1 runs ==
+Per scan: % of rules skipped, % of work (steps run) saved, kept runs lost (% of kept),
+tagged runs lost (of all tagged), rules where the recipe decides lost (kept and chaotic
+runs), and among skipped rules the % whose runs are all chaotic / all vanished.
+
+chaotic: memory < 0.1 at every non-vertex start
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  22.4  23.1  17.13  0/2  300  23.4  0.0
+  2s  24.4  25.0  18.54  0/0  1152  24.4  0.0
+  3n  46.5  37.3  16.14  0/6  1279  37.7  0.0
+  3s  48.3  38.8  17.45  0/0  1615  37.4  0.0
+  4n  65.9  52.8  13.55  0/5  652  51.5  0.0
+  4s  67.2  52.9  14.38  0/0  639  51.9  0.0
+  5n  81.6  70.0  13.75  0/4  275  60.6  0.0
+  5s  82.5  69.4  12.91  49/246  256  60.4  0.0
+
+chaotic: memory < 0.2 at every non-vertex start
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  29.5  34.1  30.54  1/2  310  18.1  0.0
+  2s  31.2  35.8  31.28  0/0  1245  20.2  0.0
+  3n  57.7  55.6  39.74  1/6  1607  32.8  0.0
+  3s  60.2  57.6  37.87  0/0  2051  33.5  0.0
+  4n  75.7  72.0  44.49  0/5  885  48.6  0.0
+  4s  78.2  74.0  38.08  0/0  916  49.8  0.0
+  5n  88.5  86.2  46.67  0/4  392  59.5  0.0
+  5s  90.7  87.9  39.37  91/246  352  59.6  0.0
+
+chaotic: memory < 0.1, activity > 0.5
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  1.6  2.4  2.4  0/2  50  3.8  0.0
+  2s  3.0  3.6  3.36  0/0  194  14.0  0.0
+  3n  20.2  12.5  2.85  0/6  309  42.3  0.0
+  3s  23.2  15.8  5.09  0/0  623  40.6  0.0
+  4n  51.2  35.2  2.94  0/5  290  53.4  0.0
+  4s  54.7  38.4  4.93  0/0  332  53.2  0.0
+  5n  76.5  62.5  5.14  0/4  156  61.2  0.0
+  5s  78.6  63.7  5.78  23/246  163  60.8  0.0
+
+chaotic: memory < 0.1, activity > 0.6
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  0.2  0.3  0.38  0/2  2  0.0  0.0
+  2s  0.3  0.4  0.53  0/0  8  0.0  0.0
+  3n  4.8  3.2  0.9  0/6  77  41.9  0.0
+  3s  6.3  4.6  1.79  0/0  214  39.6  0.0
+  4n  23.0  15.1  0.94  0/5  109  54.1  0.0
+  4s  26.5  17.6  1.73  0/0  145  54.0  0.0
+  5n  51.5  38.6  1.74  0/4  83  61.4  0.0
+  5s  54.3  40.1  2.2  7/246  77  60.9  0.0
+
+chaotic: memory < 0.1, activity > 0.7
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  0.0  0.0  0.0  0/2  0  0.0  0.0
+  2s  0.0  0.0  0.01  0/0  0  0.0  0.0
+  3n  0.2  0.3  0.3  0/6  17  24.4  0.0
+  3s  0.3  0.4  0.45  0/0  21  17.0  0.0
+  4n  3.3  2.2  0.25  0/5  27  54.4  0.0
+  4s  4.3  3.0  0.67  0/0  44  55.1  0.0
+  5n  14.7  11.0  0.47  0/4  14  62.7  0.0
+  5s  16.2  11.9  0.62  0/246  27  60.7  0.0
+
+chaotic: memory < 0.2, no fixed uniform state
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  6.3  8.0  7.71  0/2  69  18.6  0.0
+  2s  6.8  8.5  8.34  0/0  222  21.5  0.0
+  3n  10.3  10.1  7.31  1/6  312  42.2  0.0
+  3s  10.4  10.3  7.36  0/0  361  42.2  0.0
+  4n  12.5  11.4  6.67  0/5  117  58.7  0.0
+  4s  12.5  11.6  5.82  0/0  136  59.4  0.0
+  5n  13.1  12.2  5.41  0/4  26  70.0  0.0
+  5s  13.1  11.9  3.54  3/246  28  68.5  0.0
+
+vanished: every start ends with entropy < 1e-6
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  12.1  6.7  7.24  0/2  3  0.0  29.4
+  2s  10.7  6.2  7.17  0/0  0  0.0  27.8
+  3n  4.3  3.1  5.44  0/6  2  0.0  32.1
+  3s  2.5  1.8  3.49  0/0  0  0.0  29.8
+  4n  1.5  1.4  5.28  2/5  2  0.0  32.4
+  4s  0.5  0.4  1.77  0/0  0  0.0  28.1
+  5n  0.4  0.5  5.22  3/4  0  0.0  33.3
+  5s  0.1  0.1  1.1  18/246  1  0.0  40.6
+
+vanished: and no seed gives birth on any cycling background
+  scan  rules%  work%  kept%  tagged  mixed  all_chaotic%  all_vanished%
+  2n  1.3  0.6  0.69  0/2  0  0.0  29.7
+  2s  0.9  0.4  0.5  0/0  0  0.0  29.7
+  3n  0.0  0.0  0.0  0/6  0  0.0  0.0
+  3s  0.0  0.0  0.0  0/0  0  0.0  0.0
+  4n  0.0  0.0  0.0  0/5  0  0.0  0.0
+  4s  0.0  0.0  0.0  0/0  0  0.0  0.0
+  5n  0.0  0.0  0.0  0/4  0  0.0  0.0
+  5s  0.0  0.0  0.0  0/246  0  0.0  0.0
+
+AUC of features for 'some kept run' among rules whose mean field is noise (memory < 0.2
+at every non-vertex start; > 0.5: higher values go with kept runs)
+  2n
+    rule_nochange          0.656   (1744 rules with kept runs, 1171 without)
+    still_avg              0.656   (1744 rules with kept runs, 1171 without)
+    still_mf_avg           0.744   (1744 rules with kept runs, 1171 without)
+    tiles_still_share      0.587   (1744 rules with kept runs, 1171 without)
+    tiles_periodic_share   0.410   (1744 rules with kept runs, 1171 without)
+    frame_monotone         0.466   (1744 rules with kept runs, 1171 without)
+    nv_act                 0.256   (1744 rules with kept runs, 1171 without)
+    nv_mem                 0.816   (1744 rules with kept runs, 1171 without)
+    birth_min              0.475   (1744 rules with kept runs, 1171 without)
+  3s
+    rule_nochange          0.603   (5383 rules with kept runs, 16280 without)
+    still_avg              0.616   (5383 rules with kept runs, 16280 without)
+    still_mf_avg           0.657   (5383 rules with kept runs, 16280 without)
+    tiles_still_share      0.624   (5383 rules with kept runs, 16280 without)
+    tiles_periodic_share   0.414   (5383 rules with kept runs, 16280 without)
+    frame_monotone         0.567   (5383 rules with kept runs, 16280 without)
+    nv_act                 0.252   (5383 rules with kept runs, 16280 without)
+    nv_mem                 0.736   (5383 rules with kept runs, 16280 without)
+    birth_min              0.502   (5383 rules with kept runs, 16280 without)
+  4n
+    rule_nochange          0.714   (2447 rules with kept runs, 22524 without)
+    still_avg              0.715   (2447 rules with kept runs, 22524 without)
+    still_mf_avg           0.787   (2447 rules with kept runs, 22524 without)
+    tiles_still_share      0.698   (2447 rules with kept runs, 22524 without)
+    tiles_periodic_share   0.388   (2447 rules with kept runs, 22524 without)
+    frame_monotone         0.573   (2447 rules with kept runs, 22524 without)
+    nv_act                 0.131   (2447 rules with kept runs, 22524 without)
+    nv_mem                 0.824   (2447 rules with kept runs, 22524 without)
+    birth_min              0.504   (2447 rules with kept runs, 22524 without)
+  5s
+    rule_nochange          0.694   (672 rules with kept runs, 26552 without)
+    still_avg              0.697   (672 rules with kept runs, 26552 without)
+    still_mf_avg           0.716   (672 rules with kept runs, 26552 without)
+    tiles_still_share      0.693   (672 rules with kept runs, 26552 without)
+    tiles_periodic_share   0.437   (672 rules with kept runs, 26552 without)
+    frame_monotone         0.570   (672 rules with kept runs, 26552 without)
+    nv_act                 0.149   (672 rules with kept runs, 26552 without)
+    nv_mem                 0.782   (672 rules with kept runs, 26552 without)
+    birth_min              0.505   (672 rules with kept runs, 26552 without)
+
+== 3. Blinking backgrounds ==
+scan  rules  % with a uniform cycle (lcm >= 2)  % background 0 blinks  % N-1 blinks  % 0 moves
+  2n  9882  11.2  11.2  11.2  33.3
+  2s  29646  11.2  11.2  11.2  33.3
+  3n  36000  21.8  17.1  14.1  50.0
+  3s  36000  21.8  17.0  14.0  49.9
+  4n  33000  30.7  19.6  15.9  59.9
+  4s  33000  31.1  19.8  15.9  60.4
+  5n  30000  38.0  20.9  16.7  66.9
+  5s  30000  38.4  21.0  17.0  66.4
+
+seeded runs of the sample by their background (0, or N-1 for ~flip): background  verdict  runs
+  fixed  chaotic  23657
+  fixed  kept  9868
+  fixed  vanished  12078
+  period 2  chaotic  7403
+  period 2  kept  2742
+  period 2  vanished  1009
+  period 3  chaotic  2758
+  period 3  kept  296
+  period 3  vanished  231
+  period 4  chaotic  669
+  period 4  kept  18
+  period 4  vanished  36
+  period 5  chaotic  85
+  period 5  vanished  11
+  transient  chaotic  24016
+  transient  kept  5711
+  transient  vanished  5412
+
+seeded runs on a period-2 background: verdict  runs  lag-2 activity < 0.05  median lag-1  lag-2  memory
+  chaotic  7403  1  0.547  0.633  0.047
+  kept  2742  1785  0.038  0.008  0.758
+  vanished  1009  1009  1.0  0.0  0.0
+
+== 4. Additions ==
+Edge midpoints (1/2 on two states) as extra starts, for the rules the candidate
+'memory < 0.1, activity > 0.7' skips: rules where some midpoint ends with memory >= 0.1
+or activity <= 0.7 (the midpoint would keep the rule).
+  corpus1-2s: 0 of 2 skipped rules
+  corpus1-3n: 1 of 82 skipped rules
+  corpus1-3s: 2 of 112 skipped rules
+  corpus1-4n: 8 of 1080 skipped rules
+  corpus1-4s: 10 of 1420 skipped rules
+  corpus1-5n: 32 of 4416 skipped rules
+  corpus1-5s: 17 of 4871 skipped rules
+
+5s, tagged rules: median percentile among 5s rules with kept runs
+  tag  rules  rule_nochange  tiles_still_share  tiles_periodic_share  rule_monotone
+  oscillator  49  57.0  59.0  52.0  55.0
+  still  32  57.0  53.0  38.0  56.0
+  drain  30  57.0  69.0  52.0  57.0
+  proliferator  25  27.0  46.0  38.0  43.0
+  zebra  21  57.0  70.0  61.0  52.0
+  crystallization  20  57.0  57.0  27.0  51.0
+  phase-diversity  18  57.0  64.0  61.0  51.0
+  population-dance  17  27.0  48.0  52.0  45.0
+  sponge  17  57.0  50.0  38.0  52.0
+  fast-drain  17  27.0  25.0  38.0  88.0
+  chaos  16  27.0  40.0  38.0  54.0
+  islands  15  27.0  37.0  38.0  70.0
+  partition  14  57.0  69.0  56.0  53.0
+  broken-maze  11  41.0  67.0  52.0  59.0
+  size-diversity  11  57.0  50.0  52.0  59.0
+  scatter  10  41.0  39.0  38.0  47.0
+  noise  10  27.0  30.0  38.0  47.0
+  coarse  9  16.0  37.0  71.0  63.0
+  underpopulated  9  16.0  37.0  52.0  50.0
+  self-sustained  6  12.0  30.0  32.0  59.0
+  slow-drain  5  41.0  72.0  38.0  50.0
+  fractal-fill  5  57.0  41.0  38.0  46.0
+
+scan  % with a still tiling  median still share  median periodic share  % frame != rule monotone
+  2n  99.9  0.389  0.0  10.92
+  2s  98.2  0.306  0.0  10.87
+  3n  100.0  0.128  0.0132  3.04
+  3s  99.6  0.218  0.0038  3.12
+  4n  100.0  0.056  0.0161  0.16
+  4s  99.9  0.163  0.0015  0.17
+  5n  100.0  0.028  0.012  0.02
+  5s  100.0  0.121  0.001  0.04
+

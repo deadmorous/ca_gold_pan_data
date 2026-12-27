@@ -1,0 +1,19 @@
+title: "Kept seeded runs on a blinking background (period 2)"
+sql: |
+  -- Seeded recipes (not fill-*) whose background b (0, or N-1 for ~flip) blinks with period
+  -- 2 under the rule's uniform-field map g(v) = next(v, 8v) (9v with count_self): g(b) = w,
+  -- g(w) = b, w != b (experiments/2026-12-27_rule-calibration, vibe 000013). From the rule
+  -- code: entry s is character 4 + s, '-' keeps the state (up to 10 states). In a stable
+  -- random order.
+  WITH x AS (
+    SELECT *, CASE WHEN init_name LIKE '%~flip' THEN state_count - 1 ELSE 0 END AS bg,
+           CASE WHEN count_self THEN 9 ELSE 8 END AS mult
+    FROM runs_marked
+    WHERE scan IN $scans AND init_name NOT LIKE 'fill-%' AND state_count <= 10),
+  y AS (
+    SELECT *, CASE WHEN substr(rule, 4 + mult * bg, 1) = '-' THEN bg
+                   ELSE CAST(substr(rule, 4 + mult * bg, 1) AS INT) END AS bg_next
+    FROM x)
+  SELECT * EXCLUDE (bg, mult, bg_next) FROM y
+  WHERE bg_next <> bg AND substr(rule, 4 + mult * bg_next, 1) = CAST(bg AS VARCHAR)
+  ORDER BY hash(run_index, 'blinking')
