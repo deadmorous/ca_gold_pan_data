@@ -1,0 +1,101 @@
+Population (corpus1, per space and background v): share fixed | grow1 given fixed | xor given grow1 | affine >= 2 given grow1 | mean still | mean still_hi
+  2n v=0: 0.67 | 0.33 | 0.67 | 0.67 | 0.67 | 0.70
+  2n v=1: 0.67 | 0.33 | 0.67 | 0.67 | 0.67 | 0.70
+  3n v=0: 0.50 | 0.76 | 0.67 | 0.29 | 0.50 | 0.52
+  3n v=1: 0.50 | 0.75 | 0.58 | 0.31 | 0.50 | 0.52
+  3n v=2: 0.50 | 0.75 | 0.67 | 0.29 | 0.50 | 0.52
+  4n v=0: 0.40 | 0.94 | 0.65 | 0.43 | 0.40 | 0.41
+  4n v=1: 0.40 | 0.94 | 0.65 | 0.44 | 0.40 | 0.41
+  4n v=3: 0.40 | 0.94 | 0.64 | 0.43 | 0.40 | 0.41
+  5n v=0: 0.33 | 0.99 | 0.71 | 0.37 | 0.33 | 0.34
+  5n v=1: 0.33 | 0.99 | 0.68 | 0.37 | 0.33 | 0.34
+  5n v=4: 0.33 | 0.99 | 0.71 | 0.37 | 0.33 | 0.34
+  5s v=0: 0.34 | 0.99 | 0.71 | 0.37 | 0.33 | 0.33
+  5s v=1: 0.33 | 0.99 | 0.67 | 0.38 | 0.33 | 0.33
+  5s v=4: 0.33 | 0.99 | 0.72 | 0.36 | 0.33 | 0.33
+
+Tagged runs: features on the run's background, still as percentile in the population
+  balloon  5s:0030010-0--111-132304313321333222-411 fill-uniform       noise  fixed=1 grow1=1 xor=1 affine=1 still=0.32 (p44) still_hi=0.22 (p3) nc=0.14  balloon
+  balloon  5s:10420222341442020134-33303--3----340- pixel-1            v=0    fixed=0 grow1=1 xor=1 affine=1 still=0.38 (p80) still_hi=0.54 (p99) nc=0.22  balloon,partition
+  balloon  5s:110311122421-2-21422--42-0-2-1-0--0-- patch-5~flip       v=4    fixed=1 grow1=1 xor=1 affine=1 still=0.45 (p99) still_hi=0.59 (p100) nc=0.32  balloon
+  balloon  5s:24433-300001000442-323-044-34344440-- pixel-1            v=0    fixed=0 grow1=1 xor=1 affine=2 still=0.30 (p27) still_hi=0.34 (p53) nc=0.16  balloon,partition
+  crystal  2n:----10001                             fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.72 (p65) still_hi=0.50 (p0) nc=0.44  crystallization,oscillator,partition,zebra
+  crystal  2n:---10----                             fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.89 (p99) still_hi=0.90 (p92) nc=0.78  crystallization,oscillator,partition,zebra
+  crystal  2n:01011-0--                             pixel-1            v=0    fixed=1 grow1=1 xor=1 affine=3 still=0.67 (p38) still_hi=0.80 (p69) nc=0.33  crystallization,drain,maze,oscillator,proliferator,still
+  crystal  2n:011111110                             pixel-0-on-1       v=1    fixed=0 grow1=0 xor=0 affine=0 still=0.50 (p0) still_hi=0.50 (p0) nc=0.00  crystallization,hv-strips,interference,oscillator,partition,phase-diversity,proliferator,quasi-1d,scatter,stable-chaos,still,waves,zebra
+  crystal  3n:0-0-0-0-1-2-2-2-2                     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.65 (p96) still_hi=0.63 (p78) nc=0.47  coarse,fast-crystallization,partition,porous-media
+  crystal  3n:0-0-0-01112-2-2-2                     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.57 (p78) still_hi=0.56 (p52) nc=0.35  coarse,fast-crystallization,oscillator,partition,porous-media,surface-tension
+  crystal  3n:00000--012--22222                     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.49 (p35) still_hi=0.48 (p26) nc=0.24  coarse,fast-crystallization,oscillator,partition,porous-media,surface-tension
+  crystal  3n:00000--111--22222                     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.49 (p35) still_hi=0.48 (p26) nc=0.24  fast-crystallization,islands,size-diversity
+  crystal  3n:00000001112222222                     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.33 (p0) still_hi=0.33 (p0) nc=0.00  coarse,fast-crystallization,oscillator,partition,porous-media,surface-tension
+  crystal  3n:00000011111222222                     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.33 (p0) still_hi=0.33 (p0) nc=0.00  coarse,fast-crystallization,oscillator,partition,porous-media,surface-tension
+  crystal  3n:00200000---222220                     fill-uniform       noise  fixed=1 grow1=1 xor=1 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,islands,oscillator,size-diversity,sponge
+  crystal  3n:02200000---222220                     fill-uniform       noise  fixed=1 grow1=1 xor=1 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,islands,oscillator,size-diversity,sponge
+  crystal  3n:02220000---222200                     fill-uniform       noise  fixed=1 grow1=1 xor=1 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,islands,oscillator,size-diversity,sponge
+  crystal  3n:111110-012-211111                     pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=1 still=0.41 (p5) still_hi=0.41 (p5) nc=0.12  crystallization,maze,oscillator,zebra
+  crystal  4n:000----231-00---0-2030-01             patch-5~flip       v=3    fixed=0 grow1=1 xor=1 affine=1 still=0.55 (p98) still_hi=0.54 (p94) nc=0.40  crystallization,hv-lines,maze,oscillator,still
+  crystal  4n:0000-1111111-2222222-3333             fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.34 (p14) still_hi=0.37 (p25) nc=0.12  coarse,fast-crystallization,partition,porous-media,still,surface-tension
+  crystal  5n:0000000111111222-2223333334444444     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.22 (p1) still_hi=0.25 (p4) nc=0.03  borders,fast-crystallization,interesting,islands,phase-diversity,rectangles,size-diversity,still
+  crystal  5n:000000011111122222223333334444444     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.20 (p0) still_hi=0.20 (p0) nc=0.00  borders,fast-crystallization,interesting,islands,phase-diversity,rectangles,size-diversity,still
+  crystal  5n:000000111111122222223333334444444     fill-uniform       noise  fixed=1 grow1=0 xor=0 affine=0 still=0.20 (p0) still_hi=0.20 (p0) nc=0.00  borders,fast-crystallization,interesting,islands,phase-diversity,rectangles,size-diversity,still
+  crystal  5s:-10--3444--2-4-004-4-423-0-322031433- pixel-1            v=0    fixed=1 grow1=1 xor=1 affine=1 still=0.46 (p99) still_hi=0.39 (p78) nc=0.32  crystallization
+  crystal  5s:0--2--22--20-00202-0200143033--01031- patch-5~flip       v=4    fixed=1 grow1=1 xor=1 affine=3 still=0.42 (p96) still_hi=0.33 (p49) nc=0.30  crystallization,oscillator,zebra
+  crystal  5s:0-2034114212-1-1-0-414331414144324110 fill-sparse~flip   noise  fixed=1 grow1=1 xor=0 affine=1 still=0.31 (p31) still_hi=0.22 (p3) nc=0.14  crystallization,oscillator,partition,zebra
+  crystal  5s:0-4-42241343-0-33-413401203--4--44433 fill-sparse~flip   noise  fixed=1 grow1=1 xor=0 affine=1 still=0.41 (p91) still_hi=0.41 (p84) nc=0.24  chaos,coarse,crystallization,islands
+  crystal  5s:01044234-032-132111-33--2-210221-12-0 patch-5            v=0    fixed=1 grow1=1 xor=1 affine=2 still=0.39 (p84) still_hi=0.46 (p94) nc=0.22  crystallization
+  crystal  5s:01044234-032-132111-33--2-210221-12-0 pixel-1~flip       v=4    fixed=0 grow1=1 xor=1 affine=1 still=0.39 (p84) still_hi=0.46 (p94) nc=0.22  crystallization
+  crystal  5s:011-4-112-441--221--12032-1-340441143 fill-sparse~flip   noise  fixed=1 grow1=1 xor=0 affine=1 still=0.42 (p95) still_hi=0.36 (p67) nc=0.24  crystallization
+  crystal  5s:0244-1-131032-2-221210-423-30320--002 patch-5~flip       v=4    fixed=0 grow1=1 xor=1 affine=1 still=0.38 (p78) still_hi=0.36 (p66) nc=0.22  crystallization
+  crystal  5s:0333-124333-12-2-1231234-3-121-1--101 pixel-1            v=0    fixed=1 grow1=1 xor=1 affine=1 still=0.41 (p91) still_hi=0.44 (p92) nc=0.24  crystallization,islands,phase-diversity,sponge
+  crystal  5s:04024144-0--22-1-2-40---144123241--30 pixel-1~flip       v=4    fixed=0 grow1=1 xor=1 affine=1 still=0.46 (p99) still_hi=0.44 (p90) nc=0.30  crystallization,zebra
+  crystal  5s:0410-21401-4-30300-3--01--30000-34200 fill-sparse        noise  fixed=1 grow1=1 xor=1 affine=1 still=0.42 (p95) still_hi=0.48 (p97) nc=0.24  crystallization
+  crystal  5s:0413--31411-1-22210-232324411034-0100 fill-sparse~flip   noise  fixed=1 grow1=1 xor=1 affine=1 still=0.34 (p54) still_hi=0.27 (p17) nc=0.16  coarse,fast-crystallization
+  crystal  5s:0413--31411-1-22210-232324411034-0100 fill-sparse        noise  fixed=1 grow1=1 xor=1 affine=1 still=0.34 (p54) still_hi=0.27 (p17) nc=0.16  coarse,fast-crystallization,islands,oscillator,size-diversity
+  crystal  5s:0430411113-0-41122424024-4-0242142042 fill-sparse~flip   noise  fixed=1 grow1=1 xor=0 affine=2 still=0.30 (p24) still_hi=0.28 (p22) nc=0.11  crystallization
+  crystal  5s:1024-13030303--32-22--23-4333-4340322 fill-sparse~flip   noise  fixed=0 grow1=1 xor=1 affine=2 still=0.39 (p84) still_hi=0.40 (p81) nc=0.22  fast-crystallization,interesting,islands,oscillator,phase-diversity,rich-dynamics,size-diversity,still
+  crystal  5s:1024-13030303--32-22--23-4333-4340322 disk-16~flip       v=4    fixed=0 grow1=1 xor=1 affine=1 still=0.39 (p84) still_hi=0.40 (p81) nc=0.22  fast-crystallization,oscillator,partition,rich-dynamics,slow-drain,still
+  crystal  5s:1100----003-21-143120-144-33441042012 fill-uniform       noise  fixed=0 grow1=1 xor=1 affine=1 still=0.39 (p86) still_hi=0.28 (p22) nc=0.22  coarse,crystallization,islands,oscillator,scatter
+  crystal  5s:13142140032202-012342222--2234-4--3-1 fill-uniform       noise  fixed=0 grow1=1 xor=1 affine=4 still=0.35 (p59) still_hi=0.42 (p88) nc=0.19  crystallization
+  crystal  5s:2--20120-2-4004-323-224424-3--4-33311 fill-sparse~flip   noise  fixed=0 grow1=1 xor=0 affine=1 still=0.42 (p94) still_hi=0.41 (p86) nc=0.27  crystallization,zebra
+  crystal  5s:22--4-30-21-2-1--0-030230324433231-00 patch-5~flip       v=4    fixed=0 grow1=1 xor=1 affine=2 still=0.41 (p92) still_hi=0.27 (p17) nc=0.27  crystallization
+  crystal  5s:22--4-30-21-2-1--0-030230324433231-00 fill-sparse~flip   noise  fixed=0 grow1=1 xor=1 affine=1 still=0.41 (p92) still_hi=0.27 (p17) nc=0.27  crystallization,oscillator,partition,still,zebra
+  crystal  5s:22--4-30-21-2-1--0-030230324433231-00 fill-sparse        noise  fixed=0 grow1=1 xor=1 affine=1 still=0.41 (p92) still_hi=0.27 (p17) nc=0.27  crystallization,oscillator,partition,still,zebra
+  crystal  5s:23-2000--0-12041000004142-240-0400010 fill-sparse~flip   noise  fixed=0 grow1=1 xor=1 affine=1 still=0.32 (p44) still_hi=0.29 (p28) nc=0.16  crystallization
+  crystal  5s:230213-4-2212-22-20330001200-2312-02- pixel-1            v=0    fixed=0 grow1=1 xor=1 affine=1 still=0.34 (p56) still_hi=0.29 (p28) nc=0.19  crystallization
+  crystal  5s:41-004440-411-14-321134--4-3---44121- pixel-1            v=0    fixed=0 grow1=1 xor=1 affine=1 still=0.44 (p97) still_hi=0.51 (p98) nc=0.30  crystallization
+  crystal  5s:413320320213--04-12----44-43--4-33310 patch-5~flip       v=4    fixed=0 grow1=1 xor=1 affine=2 still=0.47 (p99) still_hi=0.59 (p100) nc=0.30  crystallization,drain,oscillator,partition,zebra
+  fill     3n:00-100-20-0000000                     fill-sparse        noise  fixed=1 grow1=0 xor=0 affine=0 still=0.45 (p16) still_hi=0.41 (p14) nc=0.18  crowded,frog,interesting,self-sustained,slow-fill
+  fill     4n:000000001033300300310----             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=2 still=0.37 (p24) still_hi=0.48 (p70) nc=0.16  blank,dull,dumb-fill,still
+  fill     4n:000000001033300300320332-             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=2 still=0.28 (p0) still_hi=0.31 (p4) nc=0.04  blank,dull,dumb-fill,still
+  fill     5s:014-020041-4134200-12---222-4-12-3223 pixel-1~flip       v=4    fixed=0 grow1=1 xor=1 affine=1 still=0.42 (p94) still_hi=0.53 (p99) nc=0.24  dumb-fill
+  fill     5s:041324333301-101---2--310--3304211430 pixel-1~flip       v=4    fixed=0 grow1=1 xor=1 affine=3 still=0.41 (p91) still_hi=0.46 (p95) nc=0.22  dumb-fill
+  fill     5s:13-234-041133323--114-20123-011301411 pixel-1            v=0    fixed=0 grow1=1 xor=1 affine=1 still=0.33 (p53) still_hi=0.33 (p49) nc=0.16  dumb-fill
+  fill     5s:20131233-131---12310400202-0241212340 patch-5            v=0    fixed=0 grow1=1 xor=1 affine=1 still=0.33 (p50) still_hi=0.26 (p13) nc=0.14  chaos,population-dance,scatter,self-sustained,slow-fill
+  fractal  2n:-------0-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=2 still=0.94 (p100) still_hi=0.90 (p92) nc=0.89  fractal,fractal-fill,maze,still
+  fractal  2n:-----1-0-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=2 still=0.89 (p99) still_hi=0.80 (p69) nc=0.78  dense-islands,fractal,fractal-fill,sierpinski
+  fractal  2n:----10001                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=1 still=0.72 (p65) still_hi=0.50 (p0) nc=0.44  crystallization,fractal,fractal-fill,oscillator,partition,phase-diversity,sierpinski,zebra
+  fractal  2n:---1---0-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=2 still=0.89 (p99) still_hi=0.90 (p92) nc=0.78  fractal,fractal-fill,maze,still
+  fractal  2n:---1--00-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=1 still=0.83 (p96) still_hi=0.80 (p69) nc=0.67  carpet,fractal,fractal-fill,sierpinski,still,zebra
+  fractal  2n:--1---00-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=1 still=0.83 (p96) still_hi=0.80 (p69) nc=0.67  carpet,fractal,fractal-fill,still,zebra
+  fractal  2n:--11--00-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=1 still=0.78 (p91) still_hi=0.80 (p69) nc=0.56  fractal,fractal-fill,sierpinski,still,zebra
+  fractal  2n:-000---0-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=2 still=0.78 (p91) still_hi=0.90 (p92) nc=0.56  fractal-fill,night-sky,still
+  fractal  2n:00-1-1101                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=2 still=0.61 (p17) still_hi=0.60 (p20) nc=0.22  blank,blow-up,dot-grid,fireworks,fractal
+  fractal  2n:00111110-                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=2 still=0.56 (p3) still_hi=0.60 (p20) nc=0.11  dot-grid,fractal,fractal-fill,oscillator,still
+  fractal  2n:1---10101                             pixel-1            v=0    fixed=0 grow1=0 xor=0 affine=0 still=0.67 (p52) still_hi=0.50 (p0) nc=0.33  blank,blow-up,fireworks,fractal,maze
+  fractal  2n:1---10101                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=4 still=0.67 (p52) still_hi=0.50 (p0) nc=0.33  blank,blow-up,fireworks,fractal,maze
+  fractal  2n:111111101                             pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=2 still=0.50 (p0) still_hi=0.50 (p0) nc=0.00  blank,blow-up,dot-grid,fireworks,fractal
+  fractal  3n:00000--012--22222                     pixel-0-on-1       v=1    fixed=1 grow1=1 xor=1 affine=1 still=0.49 (p35) still_hi=0.48 (p26) nc=0.24  blank,fractal,total-fill
+  fractal  3n:00200000---222220                     pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,fractal,size-diversity,sponge
+  fractal  3n:02200000---222220                     pixel-1            v=0    fixed=1 grow1=1 xor=1 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,fractal,size-diversity,sponge
+  fractal  3n:02200000---222220                     pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,fractal,size-diversity,sponge
+  fractal  3n:02220000---222200                     pixel-0-on-1       v=1    fixed=1 grow1=1 xor=0 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,fractal,size-diversity,sponge
+  fractal  3n:02220000---222200                     pixel-1            v=0    fixed=1 grow1=1 xor=1 affine=1 still=0.45 (p16) still_hi=0.56 (p52) nc=0.18  crystallization,fractal,size-diversity,sponge
+  fractal  4n:032-------0000332-------3             patch-5            v=0    fixed=1 grow1=1 xor=1 affine=2 still=0.67 (p100) still_hi=0.65 (p99) nc=0.56  fractal,fractal-fill,still,zebra
+  fractal  5s:0-2--41-030041-4-04342-4041243320420- pixel-1~flip       v=4    fixed=1 grow1=1 xor=1 affine=3 still=0.36 (p72) still_hi=0.27 (p17) nc=0.22  dot-grid,fireworks,fractal
+  fractal  5s:01---00404123430014-2242344011032-213 pixel-1            v=0    fixed=1 grow1=1 xor=1 affine=1 still=0.31 (p31) still_hi=0.28 (p22) nc=0.14  fractal,fractal-fill,hv-lines,islands,still
+  fractal  5s:01-00-04014403223-2--1040011-20--3340 pixel-1            v=0    fixed=1 grow1=1 xor=1 affine=1 still=0.40 (p89) still_hi=0.46 (p94) nc=0.22  fireworks,fractal
+  fractal  5s:13--312-2-134-2---030-014323202410232 pixel-1            v=0    fixed=0 grow1=1 xor=1 affine=1 still=0.40 (p89) still_hi=0.28 (p22) nc=0.24  crystallization,fractal,fractal-fill,oscillator,partition,zebra
+  fractal  5s:21013-403430321333-3----221--4-201230 pixel-1~flip       v=4    fixed=0 grow1=1 xor=1 affine=4 still=0.43 (p96) still_hi=0.56 (p100) nc=0.24  fractal,fractal-fill,maze,still
+  fractal  5s:3104-11240420004142024-34--4---1-422- pixel-1~flip       v=4    fixed=1 grow1=1 xor=1 affine=1 still=0.40 (p89) still_hi=0.54 (p100) nc=0.24  fractal-fill
+  fractal  5s:40244420331442-2-42101---30204300-12- pixel-1            v=0    fixed=0 grow1=1 xor=0 affine=2 still=0.34 (p54) still_hi=0.39 (p78) nc=0.19  dot-grid,fireworks,fractal
+  fractal  5s:4301300044-222122340-04043---423-021- pixel-1~flip       v=4    fixed=1 grow1=1 xor=1 affine=1 still=0.35 (p59) still_hi=0.42 (p87) nc=0.19  fractal-fill
