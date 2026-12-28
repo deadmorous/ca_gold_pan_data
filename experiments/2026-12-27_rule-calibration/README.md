@@ -35,6 +35,15 @@ freeze where the mean field stays noise).
 | memory < 0.1, activity > 0.6 | 52–54 % | 39–40 % | 1.7–2.2 % | 7 |
 | memory < 0.1, activity > 0.7 | 15–16 % | 11–12 % | 0.5–0.6 % | 0 |
 
+Columns: the rule-level skip (a rule is skipped if its mean-field series from every start
+other than the N uniform fields end with the stated memory and activity); the share of the
+scan's rules it skips; "work", the steps the skipped rules' runs ran (the step a dull stop
+ended a run, else 1000) over the steps of all runs; "kept lost", of the scan's kept runs
+(runs the drop tests did not drop as dull) the share that belongs to skipped rules; "tagged
+lost", tagged runs among the skipped rules' runs, of all tagged runs. Kept is not the same as
+interesting, and tagged runs are few and unevenly chosen: both only show how far the skip
+disagrees with what the runs showed.
+
 The last is the only near-safe one, and it acts at four states (3–4 % of rules) and five,
 hardly at two and three. Vanished skips do not work: "every start collapses to a vertex"
 skips rules of which only about 30 % have only vanished runs, and adding "no seed gives birth"
