@@ -1,0 +1,30 @@
+title: 'Rules: chaotic from some starts, kept from others'
+sql: |
+  -- Rules with runs dropped as chaotic and runs kept: the outcome depends on the initial
+  -- state (e.g. structure from seeds, chaos from fills, or slow crystallization from
+  -- chaos). Most chaotic first.
+  -- The per-rule table (view rules): what happened to each rule's runs, the tags of
+  -- its runs, and some features from its table alone (all: SELECT * FROM rules;
+  -- features appear after `ca_gold_pan scan rules <scan>`; see doc/rule-features.md)
+  SELECT scan, rule,
+         COLUMNS(lambda c: c IN ('runs', 'runs_kept', 'runs_dull', 'runs_stopped')
+                           OR c LIKE 'dull\_%' ESCAPE '\'),
+         t.tags,
+         COLUMNS(lambda c: c IN ('analysis', 'rule_nochange', 'rule_monotone', 'uniform_fixed',
+                                 'uniform_period_lcm', 'mf_memory_max', 'mf_activity_min',
+                                 'mf_activity_norm_min', 'tiles_still_share',
+                                 'tiles_periodic_share')),
+         state_count, count_self, rule_slot
+  FROM rules r
+  LEFT JOIN (SELECT rule AS tag_rule,
+                    nullif(list_sort(list_distinct(flatten(list(tags)))), []) AS tags
+             FROM runs_marked WHERE scan IN $scans OR scan IS NULL GROUP BY rule) t
+    ON t.tag_rule = r.rule
+  WHERE scan IN $scans
+  ORDER BY scan, rule_slot
+filters:
+- runs_kept > 0
+- dull_chaotic > 0
+sort:
+- field: dull_chaotic
+  dir: desc

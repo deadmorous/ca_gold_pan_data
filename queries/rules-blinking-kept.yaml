@@ -1,0 +1,30 @@
+title: 'Rules: a blinking uniform background, yet runs kept'
+sql: |
+  -- Rules some of whose uniform fields cycle (uniform_period_lcm > 1: e.g. all cells
+  -- alternate between two states every step) and with kept runs: structure that survives
+  -- on (or replaces) a blinking background. Needs features (scan rules).
+  -- The per-rule table (view rules): what happened to each rule's runs, the tags of
+  -- its runs, and some features from its table alone (all: SELECT * FROM rules;
+  -- features appear after `ca_gold_pan scan rules <scan>`; see doc/rule-features.md)
+  SELECT scan, rule,
+         COLUMNS(lambda c: c IN ('runs', 'runs_kept', 'runs_dull', 'runs_stopped')
+                           OR c LIKE 'dull\_%' ESCAPE '\'),
+         t.tags,
+         COLUMNS(lambda c: c IN ('analysis', 'rule_nochange', 'rule_monotone', 'uniform_fixed',
+                                 'uniform_period_lcm', 'mf_memory_max', 'mf_activity_min',
+                                 'mf_activity_norm_min', 'tiles_still_share',
+                                 'tiles_periodic_share')),
+         state_count, count_self, rule_slot
+  FROM rules r
+  LEFT JOIN (SELECT rule AS tag_rule,
+                    nullif(list_sort(list_distinct(flatten(list(tags)))), []) AS tags
+             FROM runs_marked WHERE scan IN $scans OR scan IS NULL GROUP BY rule) t
+    ON t.tag_rule = r.rule
+  WHERE scan IN $scans
+  ORDER BY scan, rule_slot
+filters:
+- uniform_period_lcm > 1
+- runs_kept > 0
+sort:
+- field: runs_kept
+  dir: desc
