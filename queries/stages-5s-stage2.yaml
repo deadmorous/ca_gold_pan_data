@@ -1,0 +1,30 @@
+title: "stages-5s: stage-2 runs (256x256, 4000 steps) by what the rule does there"
+sql: |
+  -- The stage-2 runs of the scan stages-5s (vibe 000011, 4c): fill-uniform, fill-sparse and
+  -- fill-sparse~flip at 256x256, seeds 1-2, 4000 steps, made for the 84 rules whose stage-1
+  -- runs (64x64, 1000 steps) passed moving_quiet or late_settle. Stage-2 runs are told apart
+  -- by steps = 4000 (stage 1 has 1000).
+  -- rule_class, from the rule's six stage-2 runs:
+  --   1 active: some kept run with no global cycle of period <= 64 and at least 5 % of the
+  --     cells aperiodic at the end (period_hist_final[1]: no period 1..8 in place);
+  --   2 periodic cells: else some kept run with no global cycle, but under 5 % of the cells
+  --     aperiodic (cells repeat with periods <= 8, yet the whole field does not within 64
+  --     steps: oscillators of mixed periods, or a few movers);
+  --   3 late cycle: every kept run cycles, at least one starting at step 1000 or later;
+  --   4 early cycle: every kept run cycles, all starting before step 1000.
+  -- Rows of a rule together; within a class, by the rule's median final activity.
+  WITH r AS (
+    SELECT * FROM runs_all WHERE scan = 'stages-5s' AND steps = 4000),
+  c AS (
+    SELECT rule,
+      count(*) FILTER (WHERE dull_reason IS NULL AND cycle_period = 0
+                         AND period_hist_final[1] >= 0.05) AS n_active,
+      count(*) FILTER (WHERE dull_reason IS NULL AND cycle_period = 0) AS n_nocycle,
+      max(cycle_start) AS max_cycle_start,
+      median(activity_last) AS rule_activity
+    FROM r GROUP BY rule)
+  SELECT CASE WHEN n_active > 0 THEN 1 WHEN n_nocycle > 0 THEN 2
+              WHEN max_cycle_start >= 1000 THEN 3 ELSE 4 END AS rule_class,
+         r.*
+  FROM r JOIN c USING (rule)
+  ORDER BY rule_class, rule_activity, rule, run_index
