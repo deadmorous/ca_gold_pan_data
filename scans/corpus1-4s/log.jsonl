@@ -5,3 +5,4 @@
 {"time": "2026-12-26T22:14:30+00:00", "event": "unit", "unit": 3, "runs": 65536, "dull": 59029, "dull_tests": {"vanished": 5520, "chaotic": 53509}, "dull_stopped": {"vanished": 5519, "chaotic": 42402}, "seconds": 49.714}
 {"time": "2026-12-26T22:14:56+00:00", "event": "unit", "unit": 4, "runs": 34856, "dull": 31365, "dull_tests": {"vanished": 2799, "chaotic": 28566}, "dull_stopped": {"vanished": 2799, "chaotic": 22658}, "seconds": 26.573}
 {"time": "2026-12-26T22:14:56+00:00", "event": "finished"}
+{"time": "2026-12-28T00:19:52+00:00", "event": "rules", "features_code_version": "d8d2c7d892df", "features_tree": "d8d2c7d892df", "features_clean": true, "analysis": "full", "units": 5}
