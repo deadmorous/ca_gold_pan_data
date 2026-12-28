@@ -1,0 +1,90 @@
+{
+ "format": "ca_gold_pan scan spec",
+ "index_version": 1,
+ "name": "stages-5s-all",
+ "description": "First 3000 rules of corpus1-5s at 256x256 for 4000 steps, no entry test.",
+ "rule_blocks": [
+  {
+   "kind": "family",
+   "family": "sum9-uniform/v1",
+   "space": "5s",
+   "first": 0,
+   "last": 2999
+  }
+ ],
+ "flip_sym": "cover",
+ "recipes": [
+  {
+   "id": "bacb2970d2673f3e53a13ca255d5f8f81804beaa34c5d861655693bd726f5260",
+   "name": "fill-uniform",
+   "state_counts": [
+    5
+   ]
+  },
+  {
+   "id": "90d193fb4844bd77f12e964edcc6cb917b467303719932216c2641d09fcb7ec5",
+   "name": "fill-sparse",
+   "state_counts": [
+    5
+   ]
+  },
+  {
+   "id": "71cf60fedd4ae9a24d704e7580dab6f0f4c1f662cf33e3c5b1e4236226434020",
+   "name": "fill-sparse~flip",
+   "state_counts": [
+    5
+   ]
+  }
+ ],
+ "sizes": [
+  [
+   256,
+   256
+  ]
+ ],
+ "seeds": [
+  1,
+  2
+ ],
+ "protocol": {
+  "steps": 4000,
+  "time_bins": 16,
+  "metrics": [
+   "activity",
+   "state_entropy",
+   "global_cycle",
+   "periods",
+   "context_entropy",
+   "spatial_corr",
+   "euler",
+   "temporal_mi",
+   "shift_matching",
+   "damage",
+   "growth"
+  ]
+ },
+ "unit_slots": 65536,
+ "source": "# Vibe 000011, milestone 4c: the comparison for stages-5s.yaml. The runs of its stage 2\n# (fill-uniform and fill-sparse with its flip, 256x256, seeds 1 and 2, 4000 steps, the same\n# drop tests and dull stops) for every one of the first 3000 rules of corpus1-5s, whether or\n# not the rule passes the entry test. It shows what the entry test lets through and what it\n# misses among these rules. One stage-2 run costs about 64 corpus1 runs, so this is about\n# 1.2 million corpus1-run equivalents; all 30 000 rules would be ten times that.\nname: stages-5s-all\ndescription: First 3000 rules of corpus1-5s at 256x256 for 4000 steps, no entry test.\nrules:\n  - uniform: 5s:0..2999\nflip_sym: cover\ninits: [fill-uniform, fill-sparse]\nsizes: [256]\nseeds: 1..2\nprotocol:\n  steps: 4000\n  time_bins: 16\n  metrics: all\ndrop_runs: [{vanished: {period: 64, cells: 64}}, {chaotic: {memory: 0.3}}]\ndull_stops: [vanished, {chaotic: {memory: 0.1}}]\n",
+ "drop_runs": [
+  {
+   "vanished": {
+    "period": 64.0,
+    "cells": 64.0
+   }
+  },
+  {
+   "chaotic": {
+    "memory": 0.3
+   }
+  }
+ ],
+ "keep_dull": true,
+ "dull_stops": [
+  "vanished",
+  {
+   "chaotic": {
+    "memory": 0.1
+   }
+  }
+ ]
+}
