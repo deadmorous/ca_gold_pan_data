@@ -116,6 +116,29 @@ vanished):
   being dropped as chaotic, and the bigger field shows nothing that 64 × 64 did not.
 - All 3 class-3 rules of the sample entered; 3 of 21 class-2 rules entered.
 
+## Viewing (user, 2026-12-29)
+
+The user watched one run per rule, all 84 (the stage-2 runs with fill-uniform, seed 1, in
+the preset `stages-5s-stage2`).
+
+- All 84 look non-trivial, and a couple of the most interesting rules tagged before are
+  among them.
+- The most interesting are in class 1, and each later class is less interesting on the
+  whole. Best: 5s:123413111--011141-2-0130441231-124220; promising:
+  5s:3230433312-02-3-04---232-3-1400432401.
+- Exceptions, both movers:
+  - "Ants", 5s:131-4-011-1-2-02---23232-1----414-013, is class 2. A few movers on a quiet
+    field (its runs: activity about 1 %, 93 % of the field in one state) stay under the 5 %
+    aperiodic threshold.
+  - Gliders were seen in 5s:1-230214-332-2-322-2113243214--410032, class 4. The rule entered
+    by `moving_quiet`; its 256 × 256 fill runs all cycle before step about 380, so the
+    gliders are gone by the end, and the classes only read the end of a run.
+- So on these 84 rules (selected by the entry test, a small sample) the classes are a usable
+  order for viewing, not a measure of interest. Movers escape the end-of-run summary when
+  they are few or short-lived; a sign of "something moves for a while" (e.g. the shifted
+  match over time, not only at the last frame) would catch both cases. That is a question of
+  metrics, apart from staged scans.
+
 ## Conclusion
 
 - The entry test is narrow as intended (84 of 30 000) and finds what it aims at: rules whose
