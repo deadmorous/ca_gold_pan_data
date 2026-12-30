@@ -1,0 +1,93 @@
+First 1000 islands per rule; T=64 t0=10 G=8 d=4 still_share=0.05 merge_cells=1024; movers max_speed 0.75.
+Outcome counts: van vanished, per periodic, ship spaceship, bnd bounded aperiodic, line grows in <= 2 directions,
+still / act grows in all directions with a still / active interior, mrg merged.
+
+== gliders (moving_structures: glider, hv-glider, spaceship, ...)
+5s:123413111--011141-2-0130441231-124220  [hv-glider, train-runner, bubble]
+    0.37 s, boxes complete up to 2x2: van=151 per=46 ship=4 bnd=1 line=7 still=21 act=374 mrg=396
+    kept: movers 22, fillers 21; spaceships ['p1(1,0)', 'p8(8,0)']
+5s:1-230214-332-2-322-2113243214--410032  [hv-glider]
+    0.72 s, boxes complete up to 2x2: van=90 per=39 ship=1 bnd=1 line=1 act=544 mrg=324
+    kept: movers 4, fillers 0; spaceships ['p2(1,0)']
+3n:00-100-20-0000000  [frog, glider]
+    0.01 s, boxes complete up to 3x2: van=398 per=52 ship=1 bnd=9 line=23 still=1 act=21 mrg=495
+    kept: movers 54, fillers 1; spaceships ['p4(1,1)']
+5s:14340111020003--212324443333331414201  [hv-glider, bubble]
+    0.66 s, boxes complete up to 2x2: van=110 per=6 still=2 act=601 mrg=281
+    kept: movers 0, fillers 2; spaceships []
+4n:000000001033300300320332-  [glider, hv-glider, rake, worm]
+    0.35 s, boxes complete up to 4x1: van=276 per=11 ship=1 line=2 still=204 act=119 mrg=387
+    kept: movers 3, fillers 204; spaceships ['p1(1,1)']
+5s:23022-2224-44-42324341-2-33-24-44-10-  [diagonal-spaceship, bubble]
+    0.29 s, boxes complete up to 2x2: van=66 per=75 ship=1 bnd=3 line=4 still=2 act=513 mrg=336
+    kept: movers 303, fillers 2; spaceships ['p8(1,1)']
+5s:04444-111-0111-4300110030240043414033  [hv-glider, bubble]
+    0.70 s, boxes complete up to 2x2: van=71 per=6 line=2 still=3 act=548 mrg=370
+    kept: movers 2, fillers 3; spaceships []
+5s:0310111-11004-0034-0004434230402141-3  [glider-diversity]
+    0.76 s, boxes complete up to 2x2: van=30 per=6 ship=4 line=7 still=46 act=661 mrg=246
+    kept: movers 13, fillers 46; spaceships ['p1(1,1)', 'p2(2,2)']
+3n:111110-012-211111  [spaceship]
+    0.72 s, boxes complete up to 3x2: van=315 act=370 mrg=315
+    kept: movers 0, fillers 0; spaceships []
+3n:00012121112220222  [hv_gliders.rul]
+    0.29 s, boxes complete up to 3x2: van=176 per=7 ship=1 still=92 act=209 mrg=515
+    kept: movers 1, fillers 92; spaceships ['p6(1,0)']
+3n:00111112111100000  [flies.rul]
+    0.08 s, boxes complete up to 3x2: van=263 per=2 line=1 still=83 act=1 mrg=650
+    kept: movers 1, fillers 83; spaceships []
+
+== fractal fillers (texture: fractal; dynamics: fractal-fill)
+2n:---1--00-  [fractal, sierpinski, fractal-fill]
+    0.58 s, boxes complete up to 5x2: per=221 line=3 still=516 act=1 mrg=259
+    kept: movers 3, fillers 516; spaceships []
+2n:--11--00-  [fractal, sierpinski, fractal-fill]
+    0.95 s, boxes complete up to 5x2: per=17 still=518 act=214 mrg=251
+    kept: movers 0, fillers 518; spaceships []
+2n:----10001  [fractal, sierpinski, fractal-fill]
+    0.55 s, boxes complete up to 5x2: per=375 still=162 act=195 mrg=268
+    kept: movers 0, fillers 162; spaceships []
+2n:-----1-0-  [fractal, sierpinski, fractal-fill]
+    0.71 s, boxes complete up to 5x2: per=463 still=499 mrg=38
+    kept: movers 0, fillers 499; spaceships []
+5n:1-11-22221-0-004-1-4-13033014-41-  [fractal, fractal-fill]
+    0.95 s, boxes complete up to 2x2: van=33 per=21 still=379 act=456 mrg=111
+    kept: movers 0, fillers 379; spaceships []
+4n:032-------0000332-------3  [fractal, fractal-fill]
+    0.22 s, boxes complete up to 4x1: van=53 per=411 line=1 still=198 act=2 mrg=335
+    kept: movers 1, fillers 198; spaceships []
+5s:01---00404123430014-2242344011032-213  [fractal, fractal-fill]
+    1.06 s, boxes complete up to 2x2: van=19 per=19 still=16 act=796 mrg=150
+    kept: movers 0, fillers 16; spaceships []
+5s:13--312-2-134-2---030-014323202410232  [fractal, fractal-fill]
+    1.05 s, boxes complete up to 2x2: van=14 act=874 mrg=112
+    kept: movers 0, fillers 0; spaceships []
+3n:02220000---222200  [fractal, sponge]
+    0.79 s, boxes complete up to 3x2: van=4 per=20 act=538 mrg=438
+    kept: movers 6, fillers 0; spaceships []
+3n:02200000---222220  [fractal, sponge]
+    0.55 s, boxes complete up to 3x2: per=20 still=4 act=386 mrg=590
+    kept: movers 1, fillers 4; spaceships []
+
+== worms (moving_structures: worm)
+4n:000000001033300300310----  [worm; also fat_worms.rul]
+    0.20 s, boxes complete up to 4x1: van=269 per=76 ship=1 line=14 still=142 act=69 mrg=429
+    kept: movers 29, fillers 142; spaceships ['p6(6,0)']
+5s:13142001024244013---23-12-0-2204-10-3  [worm]
+    0.69 s, boxes complete up to 2x2: van=20 per=252 bnd=94 line=50 act=445 mrg=139
+    kept: movers 203, fillers 0; spaceships []
+5s:1021-42-02-4-43243-2--220223-321-2412  [worm]
+    0.70 s, boxes complete up to 2x2: van=40 per=88 line=12 still=23 act=610 mrg=227
+    kept: movers 19, fillers 23; spaceships []
+
+== growth_speed of grows_active_interior islands (count per interval)
+    [0.00,0.25) [0.25,0.50) [0.50,0.75) [0.75,0.90) [0.90,1.00]
+    [23, 77, 229, 139, 3493]  gliders
+    [0, 0, 7, 106, 3349]  fractal fillers
+    [35, 17, 28, 25, 1019]  worms
+
+== interior_change of islands growing in all directions (count per interval)
+    [0.00,0.02) [0.02,0.05) [0.05,0.10) [0.10,0.20) [0.20,1.00]
+    [233, 276, 290, 1583, 2033]  gliders
+    [1566, 756, 441, 100, 2891]  fractal fillers
+    [165, 33, 91, 426, 574]  worms
