@@ -72,9 +72,10 @@ def main():
     for group, rules in GROUPS.items():
         print(f"== {group}")
         for rule, tags in rules:
-            movers = ii.pre_run(rule, BUDGET)
+            # early_step=0: the pre-run as in A1 (the early stop came with A2).
+            movers = ii.pre_run(rule, BUDGET, params=ii.PreRunParams(early_step=0))
             fillers = ii.pre_run(rule, BUDGET,
-                                 params=ii.PreRunParams(profile="fillers"))
+                                 params=ii.PreRunParams(profiles=("fillers",), early_step=0))
             rows = movers.rows()
             counts = " ".join(f"{SHORT[o]}={n}" for o, n in movers.counts.items() if n)
             print(f"{rule}  [{tags}]")
