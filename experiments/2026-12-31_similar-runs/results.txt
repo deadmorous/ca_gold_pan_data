@@ -1,0 +1,124 @@
+tagged runs 274; same-rule, same-size pairs: 57 (same 20, conflict 37); different cycle period: 30 (conflict 21)
+
+== library (each series a group, the finals one group)
+  same     pairs   20, different cycle   9; distance quantiles 1/5/10/25/50 %: [0.014, 0.015, 0.015, 0.067, 0.161]
+  conflict pairs   37, different cycle  21; distance quantiles 1/5/10/25/50 %: [0.053, 0.054, 0.056, 0.073, 0.193]
+  delta  0.01: conflicting pairs under it   0.0 %, same-tag pairs   0.0 %
+  delta  0.02: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta  0.03: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta  0.05: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta 0.075: conflicting pairs under it  10.8 %, same-tag pairs  15.0 %
+  delta   0.1: conflicting pairs under it  13.5 %, same-tag pairs  20.0 %
+
+== max over all columns as groups
+  same     pairs   20, different cycle   9; distance quantiles 1/5/10/25/50 %: [0.016, 0.019, 0.023, 0.079, 0.161]
+  conflict pairs   37, different cycle  21; distance quantiles 1/5/10/25/50 %: [0.053, 0.054, 0.056, 0.088, 0.336]
+  delta  0.01: conflicting pairs under it   0.0 %, same-tag pairs   0.0 %
+  delta  0.02: conflicting pairs under it   0.0 %, same-tag pairs   5.0 %
+  delta  0.03: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta  0.05: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta 0.075: conflicting pairs under it  10.8 %, same-tag pairs  15.0 %
+  delta   0.1: conflicting pairs under it  13.5 %, same-tag pairs  20.0 %
+
+== max over series
+  same     pairs   20, different cycle   9; distance quantiles 1/5/10/25/50 %: [0.014, 0.015, 0.015, 0.067, 0.161]
+  conflict pairs   37, different cycle  21; distance quantiles 1/5/10/25/50 %: [0.053, 0.054, 0.056, 0.073, 0.193]
+  delta  0.01: conflicting pairs under it   0.0 %, same-tag pairs   0.0 %
+  delta  0.02: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta  0.03: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta  0.05: conflicting pairs under it   0.0 %, same-tag pairs  10.0 %
+  delta 0.075: conflicting pairs under it  10.8 %, same-tag pairs  15.0 %
+  delta   0.1: conflicting pairs under it  13.5 %, same-tag pairs  20.0 %
+
+== max over finals
+  same     pairs   20, different cycle   9; distance quantiles 1/5/10/25/50 %: [0.001, 0.006, 0.011, 0.014, 0.023]
+  conflict pairs   37, different cycle  21; distance quantiles 1/5/10/25/50 %: [0.023, 0.037, 0.048, 0.056, 0.121]
+  delta  0.01: conflicting pairs under it   0.0 %, same-tag pairs   5.0 %
+  delta  0.02: conflicting pairs under it   2.7 %, same-tag pairs  25.0 %
+  delta  0.03: conflicting pairs under it   2.7 %, same-tag pairs  35.0 %
+  delta  0.05: conflicting pairs under it   5.4 %, same-tag pairs  40.0 %
+  delta 0.075: conflicting pairs under it  18.9 %, same-tag pairs  45.0 %
+  delta   0.1: conflicting pairs under it  21.6 %, same-tag pairs  50.0 %
+
+== closest conflicting pairs (max over all groups): distance, runs, the group deciding it, tags
+  0.053 example-rules:1455 example-rules:1485 (ctx_entropy)
+      moving_structures=oscillator; texture=islands,size-diversity,sponge; dynamics=crystallization
+      texture=fractal,size-diversity,sponge; dynamics=crystallization
+  0.054 example-rules:201 example-rules:231 (state_entropy)
+      texture=night-sky; dynamics=fast-drain,still
+      texture=night-sky; dynamics=fractal-fill,still
+  0.058 example-rules:1521 example-rules:1551 (ctx_entropy)
+      moving_structures=oscillator; texture=islands,size-diversity,sponge; dynamics=crystallization
+      texture=fractal,size-diversity,sponge; dynamics=crystallization
+  0.059 example-rules:1587 example-rules:1617 (shift_match_final)
+      moving_structures=oscillator; texture=islands,size-diversity,sponge; dynamics=crystallization
+      texture=fractal,size-diversity,sponge; dynamics=crystallization
+  0.077 example-rules:3039 example-rules:3069 (shift_match_final)
+      moving_structures=worm; texture=night-sky; dynamics=drain
+      texture=blank; dynamics=dumb-fill,still
+  0.113 corpus1-5s:215578 corpus1-5s:215582 (shift_match_final)
+      moving_structures=bubble,hv-glider,spaceship; texture=underpopulated; dynamics=population-dance,rich-dynamics
+      moving_structures=hv-glider,hv-train,train-runner; texture=underpopulated; dynamics=fast-drain,self-sustained
+  0.158 example-rules:135 example-rules:165 (shift_match_final)
+      texture=maze,noise; dynamics=fast-drain,still
+      texture=fractal,maze; dynamics=fractal-fill,still
+  0.183 example-rules:2313 example-rules:2343 (ctx_entropy_s2_final)
+      texture=crowded,noise; dynamics=chaos,population-dance,self-sustained
+      texture=crowded,noise; dynamics=chaos,population-dance,slow-drain
+  0.203 corpus1-5s:92630 corpus1-5s:92636 (dominant_state_frac_final)
+      moving_structures=oscillator; texture=islands,phase-diversity,size-diversity; dynamics=fast-crystallization,rich-dynamics,still; periods=1,2
+      moving_structures=oscillator; texture=partition; dynamics=fast-crystallization,rich-dynamics,slow-drain,still; periods=1,2
+  0.316 example-rules:729 example-rules:759 (ctx_entropy)
+      texture=broken-maze,noise; dynamics=fast-drain,still
+      texture=carpet,fractal,zebra; dynamics=fractal-fill,still
+
+== islands-examples: runs and representatives per delta
+  rule                                           runs   0.01   0.02   0.03   0.04   0.05  0.075
+  2-state/fillers/fractal_filler-1.rul            429     50     13      5      3      3      1
+  2-state/fillers/fractal_filler-2.rul            530    160     74     48     30     26     18
+  2-state/fillers/fractal_filler-3.rul            371     40     24     16     12      8      6
+  2-state/fillers/fractal_filler-4_chaotising.rul    47     13      2      1      1      1      1
+  2-state/fillers/fractal_fireworks-1.rul           1      1      1      1      1      1      1
+  2-state/fillers/fractal_fireworks-3_chaotising.rul     1      1      1      1      1      1      1
+  2-state/fillers/serpinsky-1.rul                 429    231     89     51     38     28     16
+  2-state/fillers/serpinsky-2.rul                 143    141    118    101     86     69     52
+  2-state/fillers/weaver-1.rul                    732    100     30     16     13     10      7
+  2-state/fillers/weaver-2.rul                    472    166     67     43     31     29     17
+  2-state/fillers/weaver-3.rul                    461    169     81     57     43     35     23
+  2-state/labirnt1.rul                            154     66     30     24     16     15     12
+  2-state/labirnt2.rul                            252     19      8      8      6      6      6
+  2-state/labirnt3.rul                            507    129     53     34     26     25     19
+  2-state/labirnt4.rul                            154    132     39     15      8      6      3
+  2-state/life.rul                                  7      7      7      7      7      7      7
+  2-state/morelife.rul                             80     75     49     29     24     18     12
+  3-state/amoeba.rul                               10      7      7      7      7      7      5
+  3-state/crystallization-1.rul                     5      4      4      3      3      3      3
+  3-state/crystallization-2.rul                     5      4      4      3      3      3      3
+  3-state/crystallization-3.rul                     5      5      4      3      3      3      2
+  3-state/flies.rul                                72      4      3      3      2      2      2
+  3-state/frog.rul                                 48     46     28     22     18     15     13
+  3-state/garden3.rul                             164    160     97     54     34     26     17
+  3-state/hv_gliders.rul                           88     10      7      6      6      6      4
+  3-state/life3.rul                                30     29     21     18     18     17     15
+  3-state/new_york-2.rul                          153     23     16     10      8      7      6
+  3-state/new_york.rul                              3      3      3      3      3      3      3
+  3-state/plesen.rul                              141     19      4      3      2      2      2
+  3-state/plesen2.rul                               6      6      5      4      4      4      4
+  3-state/plesen3.rul                             100     97     73     54     42     37     24
+  3-state/porous-media-1.rul                      159     42     18     12      8      6      5
+  3-state/porous-media-2.rul                      105     37     20     12     10      9      8
+  3-state/porous-media-3.rul                       99      8      7      5      4      4      3
+  3-state/porous-media-4.rul                        2      1      1      1      1      1      1
+  3-state/porous-media-5.rul                      258     48     29     20     20     17     12
+  3-state/shuttles.rul                            252     36     11      8      6      5      5
+  3-state/war3.rul                                106     46     14      8      7      6      6
+  4-state/all_way_transfer.rul                    138     94     69     56     41     32     23
+  4-state/fat_worms.rul                           123     87     70     57     48     46     31
+  4-state/t1_4.rul                                 44     35     21     16     13     12     11
+  4-state/t2_4.rul                                 41     36     23     16     11      8      6
+  4-state/t3_4.rul                                 42     29     15      8      8      7      7
+  4-state/t4_4.rul                                137     52     35     22     18     13     12
+  5-state/dynamic_partition.rul                     6      3      2      2      2      2      2
+  5-state/rectangles-1.rul                          6      1      1      1      1      1      1
+  5-state/rectangles-2.rul                         12      1      1      1      1      1      1
+  5-state/rectangles-3.rul                         12      1      1      1      1      1      1
