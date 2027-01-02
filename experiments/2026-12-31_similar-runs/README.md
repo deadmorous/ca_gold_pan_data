@@ -36,3 +36,46 @@ one representative of runs that look alike, without merging runs that look diffe
 
 **Choice** (Claude's proposal): δ = 0.04, a margin below the closest conflicting pair. It is the
 `similar` setting of the rerun descriptions `islands-examples` and `islands-5s`.
+
+## Revision (2027-01-02): the pairs viewed, a new definition
+
+The user viewed the 9 pairs of tagged runs with conflicting tags that lie within 0.1 under
+some variant of the distance (cycles compared, only cycle found or not, cycles ignored), and
+judged them (the user's words, shortened):
+
+| pair | runs | judgement |
+|---|---|---|
+| 1, 2 | corpus1-5s:80380, 80381, 80384 | similar; the tags can be united |
+| 3, 5, 6 | example-rules:1455/1485, 1521/1551, 1587/1617 | same behaviour; different start (transient, symmetry) from different initial states; `fractal` and `islands` misleading; all six alike, across three rules |
+| 4 | example-rules:201/231 | same final still state, different transients |
+| 7 | corpus1-5s:236476/236479 | same behaviour, different start; tags can be united |
+| 8 | example-rules:3039/3069 | **different**: 3039 shows nontrivial dynamics (a worm) before it dies, 3069 is a plain fill; the rule is very interesting and such runs should not be missed |
+| 9 | stages-5s:323837/323841 | similar; tags can be united |
+
+Pairs 1, 2, 7 and 9 were apart only by their global cycles (e.g. 6 against none, 6 against 42):
+a few oscillators of different periods. Pair 8 was at 0.077: its series differ in 3 of 16 time
+bins only, and the mean over bins dilutes them; the series `shift_match` (movement), not in the
+signature then, differs by about 0.2 (0.9 against 0 while the worm moves).
+
+Islands-5s at δ = 0.1, cycles ignored, joined 11 runs of spaceship islands to runs of other
+ships or of non-spaceship islands (a small ship on 64 × 64 changes the metrics little). The
+user: spaceships are privileged for now; rotated or mirrored copies of one ship may collapse.
+
+**New definition** (`ca_gold_pan/doc/metrics.md`, "Similar runs", in graph_computation):
+global cycles not compared; the `shift_match` series added as a seventh series group; runs of
+spaceship islands similar only to runs of spaceship islands of the same period and speed (shift
+up to rotation and mirroring); δ = 0.1. Estimated by reducing again the runs the A3 scans
+stored (kept runs and up to 20 similar runs per representative; the true counts are somewhat
+higher):
+
+| variant | islands-5s representatives | spaceship representatives | ships joined to another kind | islands-examples representatives | pair 8 joined |
+|---|---|---|---|---|---|
+| A3 (δ 0.04, cycles apart) | 5749 | 186 | 2 | 658 | no |
+| δ 0.1, cycles ignored | 1683 | 173 | 11 | 219 | yes |
+| + `shift_match` | 1948 | 183 | 2 | 277 | no |
+| + spaceship kinds (chosen) | 1950 | 184 | 0 | 278 | no |
+| the same at δ 0.15 | 1560 | 182 | 0 | 197 | no |
+
+At δ 0.15 one more conflicting pair joins (example-rules:795/825, broken maze against fractal
+carpet), so δ stays 0.1. Left open: short transients without movement are still diluted by the
+mean over time bins.
