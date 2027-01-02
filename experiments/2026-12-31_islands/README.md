@@ -49,6 +49,7 @@ Both descriptions are in graph_computation, `ca_gold_pan/scans/examples/`.
 |---|---|---|---|---|---|
 | first (A2) | `d3f48ea` | 0.75 | period 64, 64 cells | no | examples 35 s, 5s 14 min 15 s |
 | rerun (A3) | `add115f` | 0.3 | period 63, 64 cells | δ 0.04 | examples 32 s, 5s 9 min 15 s |
+| revised (A3) | `146b013` | 0.3 | period 63, 64 cells | δ 0.1, revised | examples 32 s, 5s 9 min 13 s |
 
 (stages-5s: 3 min 45 s for its 9 random and seeded runs per rule and its stage 2.) The
 `vanished` period 63 keeps lone spaceships moving one cell per step on the 64 × 64 torus
@@ -58,7 +59,7 @@ Both descriptions are in graph_computation, `ca_gold_pan/scans/examples/`.
 
 - `results.sql`: the queries, each after a `.print` title line; they use the class view of
   `2026-12-28_stages-5s/classes.sql`.
-- `check.py` → `results.txt`: runs them on the catalog (the rerun).
+- `check.py` → `results.txt`: runs them on the catalog (the revised version).
 - `results-a2.txt`: the same queries (without those on similar runs) on the first version.
 
 ```bash
@@ -67,7 +68,46 @@ PYTHONPATH=ca_gold_pan/python:build/release/ca_gold_pan/python/module \
     > ../ca_gold_pan_data/experiments/2026-12-31_islands/results.txt
 ```
 
-## Results of the rerun (A3)
+## Results of the revised reduction (A3 revision)
+
+After viewing the rerun below, the definition of similar runs was revised (graph_computation,
+`ca_gold_pan/doc/metrics.md`, "Similar runs"; experiment `2026-12-31_similar-runs`, "Revision"):
+global cycles are not compared, the `shift_match` series (movement) is a feature group, runs of
+spaceship islands are similar only to spaceships of the same period and speed, and δ = 0.1.
+The runs made are the same as in the rerun (same islands, drop tests and dull stops).
+
+| scan | runs made | kept (representatives) | similar | rules with kept runs |
+|---|---|---|---|---|
+| islands-examples | 6733 | 280 (659) | 6453 | 45 |
+| islands-5s | 101 872 | 1956 (5749) | 42 589 | 807 |
+
+(in parentheses: the rerun with δ 0.04; the estimate before the scans was 278 and 1950.)
+
+- By pre-run outcome (islands-5s, representatives for similar runs): fillers 818 for 30 540,
+  active growth 490 for 9097, line growth 331 for 1687, spaceships 184 for 4, bounded 133 for
+  1261. 716 representatives have no similar run; 117 have 100 or more (at most 532).
+- **Spaceships**: every spaceship island with a different period or speed keeps its own
+  representative: 184 in islands-5s (the 4 similar ones are of period 2 and the same speed as
+  their representative, rotated or mirrored copies), and the same 11 as before in
+  islands-examples, one per rule (Life, morelife, amoeba, frog, garden3, hv_gliders, life3,
+  plesen2, war3, all_way_transfer, fat_worms).
+- **Not protected: ships seen only in the full run.** The rule reads the pre-run's outcome.
+  The period-21 fat_worms ship (islands-examples:39915, pre-run `grows_line` because of its
+  debris) is now similar to islands-examples:39579 (`B3:2x1:22`, a fill in the pre-run): the
+  ship is destroyed after one orbit, and both runs end in the same moving texture
+  (`shift_match` 0.93, activity 0.019); the ship shows in the first 3 of 16 time bins only.
+  The fat worm with debris (39823) stays a representative. Detecting ships with debris in the
+  pre-run (an open point below) would protect such runs.
+- Per example rule (islands kept → representatives): fractal_filler-1 429 → 1, fractal_filler-2
+  530 → 18, weaver-1 732 → 6, serpinsky-1 429 → 4, serpinsky-2 143 → 12, labirnt2 246 → 1,
+  garden3 160 → 13, fat_worms 113 → 24, all_way_transfer 138 → 21, life 7 → 6.
+- Class-1 rules of stages-5s: the same 8 of 20 keep island runs, now with 37 representatives
+  (102 in the rerun).
+
+## Results of the rerun (A3, δ 0.04)
+
+Numbers of this version were in `results.txt` before the revision; the table of the revised
+version above gives them in parentheses.
 
 ### Runs and representatives
 
@@ -100,7 +140,7 @@ tests.)
 - **Spaceships**: all 188 spaceship islands of islands-5s now have kept runs (186
   representatives, 2 similar to another ship of their rule), in 165 rules: the 116
   light-speed ships that `vanished` with period 64 dropped are kept with period 63.
-  `results.txt` lists one per rule for viewing.
+  (The revised `results.txt` lists one per rule for viewing.)
 
 ### Viewing notes on islands-examples (the user's, with Claude's checks)
 
@@ -215,17 +255,16 @@ kept island has a run (7142 runs, 48 of the 57 rules).
 - They are not a replacement for random fills: they miss most rules with kept stage-1 runs
   (1118 of the 1592 rules with kept stage-1 runs keep no island run in the rerun), and over half of the class-1 rules. Both should stay, as stages.
 - `max_speed` 0.3 and similar runs make the island stage cheaper (9 min against 14) and far
-  easier to view: 5749 representatives instead of 67 179 kept runs, with fractal fillers
-  reduced most. The price: 164 rules with kept runs fewer, among them one class-1 rule
+  easier to view: 1956 representatives with the revised reduction (5749 with δ 0.04) instead
+  of 67 179 kept runs, with fractal fillers reduced most, and every distinct spaceship kept. The price: 164 rules with kept runs fewer, among them one class-1 rule
   (23910, whose only kept island grew at 0.713) and three example rules (fractal_filler-4, dynamic_partition, crystallization-3).
 - Open points from viewing:
-  - **Spaceships with debris** are classified as line growth. Splitting the pre-run's last
-    frame into parts apart from each other, and testing each part as a spaceship, would
-    detect them (and the debris for what it is).
-  - **Different cycles never similar** keeps apart runs that differ by a blinker; allowing
-    similar runs across cycle periods when the cycle involves few cells (for example the
-    activity at the end below a share) would join them.
-  - **Speed of spreading** keeps apart fillers that end alike; comparing growing runs on
-    their final frames only, or on series normalised to the fill time, would join them.
+  - **Spaceships with debris** are classified as line growth, so the spaceship rule of
+    similar runs doesn't protect them (islands-examples:39915 became similar to a fill).
+    Splitting the pre-run's last frame into parts apart from each other, and testing each
+    part as a spaceship, would detect them (and the debris for what it is).
+  - (Resolved by the revision) **Different cycles never similar** kept apart runs that
+    differ by a blinker: cycles are no longer compared.
+  - (Mostly resolved by δ 0.1) **Speed of spreading** kept apart fillers that end alike.
   - **Long islands** take a large share of every budget; an order by the longer side first,
     or a box limit by shape, would spend the budget on squarer islands.
