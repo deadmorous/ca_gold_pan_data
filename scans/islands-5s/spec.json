@@ -934,7 +934,9 @@
    "keep_spaceships": false,
    "early_step": 24,
    "early_speed": null,
-   "early_share": 0.25
+   "early_share": 0.25,
+   "debris_steps": 256,
+   "part_steps": 256
   },
   "counts": [
    [

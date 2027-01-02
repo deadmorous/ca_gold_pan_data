@@ -1,28 +1,30 @@
 == Both scans: rules, runs made (kept islands), runs kept (representatives), dropped as similar and by the drop tests
   scan              rules  rules_with_runs  runs    rules_with_kept  kept  similar  vanished  chaotic  stopped
   ----------------  -----  ---------------  ------  ---------------  ----  -------  --------  -------  -------
-  islands-5s        30000  1718             101872  807              1956  42589    9442      47885    19955
-  islands-examples  57     45               6733    45               280   6453     NULL      NULL     0
+  islands-5s        30000  1718             101872  807              1962  42583    9442      47885    19955
+  islands-examples  57     45               6733    45               285   6448     NULL      NULL     0
 
 == Both scans: representatives by pre-run outcome, and the runs similar to them
   scan              island_outcome         representatives  similar_runs  rules  most_similar
   ----------------  ---------------------  ---------------  ------------  -----  ------------
-  islands-5s        grows_still_interior   818              30540         323    532
-  islands-5s        grows_active_interior  490              9097          234    246
-  islands-5s        grows_line             331              1687          213    184
-  islands-5s        spaceship              184              4             165    1
-  islands-5s        bounded_aperiodic      133              1261          78     213
-  islands-examples  grows_still_interior   190              5957          34     428
-  islands-examples  grows_line             44               107           18     32
-  islands-examples  grows_active_interior  26               367           9      89
-  islands-examples  spaceship              11               1             11     1
+  islands-5s        grows_still_interior   819              30541         324    532
+  islands-5s        grows_active_interior  491              9099          235    246
+  islands-5s        grows_line             323              1680          208    184
+  islands-5s        spaceship              188              0             165    0
+  islands-5s        bounded_aperiodic      132              1261          77     213
+  islands-5s        spaceship_debris       9                2             8      1
+  islands-examples  grows_still_interior   190              5955          34     428
+  islands-examples  grows_line             35               107           16     32
+  islands-examples  grows_active_interior  26               362           9      89
+  islands-examples  spaceship_debris       13               3             8      2
+  islands-examples  spaceship              12               0             11     0
   islands-examples  bounded_aperiodic      9                21            5      12
 
 == islands-5s: representatives by the number of runs similar to them
   similar_runs  representatives
   ------------  ---------------
-  0             716
-  1-4           476
+  0             726
+  1-4           472
   5-19          343
   20-99         304
   100+          117
@@ -30,36 +32,39 @@
 == islands-5s: islands per pre-run outcome (30 000 rules x 845 islands)
   vanished  periodic  spaceship  bounded  line  still  active    merged   kept
   --------  --------  ---------  -------  ----  -----  --------  -------  ------
-  360860    252282    188        5186     4628  37985  21103495  3585376  101872
+  360860    252282    188        5183     4530  37985  21103495  3585376  101872
 
 == islands-5s: runs by pre-run outcome and drop test (NULL: kept; similar: only those stored, at most 20 per representative)
   island_outcome         dull_reason  runs   rules  median_speed
   ---------------------  -----------  -----  -----  ------------
   bounded_aperiodic      chaotic      1462   152    0.056
   bounded_aperiodic      similar      795    91     0.046
-  bounded_aperiodic      vanished     1913   203    0.028
-  bounded_aperiodic      NULL         133    78     0.037
+  bounded_aperiodic      vanished     1911   203    0.028
+  bounded_aperiodic      NULL         132    77     0.037
   grows_active_interior  chaotic      44188  738    0.231
-  grows_active_interior  similar      3750   204    0.194
+  grows_active_interior  similar      3749   203    0.194
   grows_active_interior  vanished     560    122    0.111
-  grows_active_interior  NULL         490    234    0.185
-  grows_line             chaotic      1732   348    0.111
-  grows_line             similar      963    156    0.111
-  grows_line             vanished     903    248    0.13
-  grows_line             NULL         331    213    0.5
+  grows_active_interior  NULL         491    235    0.185
+  grows_line             chaotic      1719   340    0.111
+  grows_line             similar      961    155    0.111
+  grows_line             vanished     828    230    0.111
+  grows_line             NULL         323    208    0.5
   grows_still_interior   chaotic      503    127    1.0
-  grows_still_interior   similar      7393   272    1.0
+  grows_still_interior   similar      7392   271    1.0
   grows_still_interior   vanished     6066   223    1.0
-  grows_still_interior   NULL         818    323    1.0
-  spaceship              similar      4      4      NULL
-  spaceship              NULL         184    165    NULL
+  grows_still_interior   NULL         819    324    1.0
+  spaceship              NULL         188    165    NULL
+  spaceship_debris       chaotic      13     10     NULL
+  spaceship_debris       similar      2      2      NULL
+  spaceship_debris       vanished     77     28     NULL
+  spaceship_debris       NULL         9      8      NULL
 
 == islands-5s: runs of active growth (kept by movers below max_speed 0.3) by speed (kept: representatives)
   speed_from  runs   kept  kept_pct
   ----------  -----  ----  --------
   0.0         1759   50    2.8
   0.1         15087  213   1.4
-  0.2         32142  227   0.7
+  0.2         32142  228   0.7
 
 == stages-5s stage 1 against islands-5s: rules by whether they have kept runs
   stage1_kept  island_runs  island_kept  rules
@@ -92,7 +97,7 @@
 
 == The 20 class-1 rules of stages-5s: island runs made, kept, kept per pre-run outcome
   rule_index  rule                                      runs  kept  kept_by_outcome
-  ----------  ----------------------------------------  ----  ----  --------------------------------------------------------------------
+  ----------  ----------------------------------------  ----  ----  ---------------------------------------------------------------------
   2249        5s:033-3-1041-1313121211-3333433-433413-  0     0     NULL
   2295        5s:3202300221124342-42223214-022-240-32-  60    5     bounded_aperiodic 2, grows_active_interior 2, grows_line 1
   3559        5s:0043----10020--110-3044-1220214343124  0     0     NULL
@@ -102,14 +107,14 @@
   7157        5s:02--24-424334021-2424400144443-334---  0     0     NULL
   7529        5s:4--34042232-1-11-23212434-0321123001-  0     0     NULL
   9400        5s:3-02042201242-31--2-24-21-0120113102-  8     0     NULL
-  12149       5s:04-202-2042444000----30-14232414-20-0  41    3     bounded_aperiodic 1, grows_line 1, grows_active_interior 1
+  12149       5s:04-202-2042444000----30-14232414-20-0  41    3     grows_line 1, bounded_aperiodic 1, grows_active_interior 1
   13645       5s:4-21140-1143-31432343423-3-4--3-11-2-  0     0     NULL
   13810       5s:1-0-21414430-42024-22-32-434212403-01  0     0     NULL
   18418       5s:203323--0----1---41321-00033-232-1-1-  0     0     NULL
   18677       5s:0-0-02020-3--41-13020-43--3-334020043  102   7     grows_active_interior 4, grows_still_interior 2, bounded_aperiodic 1
   21179       5s:1331--30-1--41-2232024---222223----3-  5     2     grows_active_interior 2
   23910       5s:3230433312-02-3-04---232-3-1400432401  0     0     NULL
-  23953       5s:123413111--011141-2-0130441231-124220  28    8     spaceship 4, grows_still_interior 2, grows_line 2
+  23953       5s:123413111--011141-2-0130441231-124220  28    8     spaceship 4, grows_still_interior 2, grows_line 1, spaceship_debris 1
   24804       5s:012-01400420032422200-0231122312-1012  69    8     grows_line 6, grows_active_interior 2
   26820       5s:3-220224-12-412132400133433-3-1433--1  17    1     bounded_aperiodic 1
   28079       5s:230213-4-2212-22-20330001200-2312-02-  0     0     NULL
@@ -136,17 +141,17 @@
   2-state/labirnt3.rul                                2n:---1--0--                          507   6     0     0        0     507    0
   2-state/labirnt4.rul                                2n:---10--1-                          6     1     0     0        0     0      154
   2-state/life.rul                                    2n:00-100000                          7     6     1     0        2     0      4
-  2-state/morelife.rul                                2n:00-1000-0                          76    8     1     7        30    5      39
-  3-state/amoeba.rul                                  3n:00-100200-2220000                  10    7     1     5        4     0      0
+  2-state/morelife.rul                                2n:00-1000-0                          76    9     1     7        27    5      39
+  3-state/amoeba.rul                                  3n:00-100200-2220000                  10    7     1     5        3     0      0
   3-state/cavities.rul                                3n:00000--111--22222                  0     0     0     0        0     0      0
   3-state/crystallization-1.rul                       3n:00200000---222220                  4     1     0     0        0     4      417
   3-state/crystallization-2.rul                       3n:02200000---222220                  4     1     0     0        0     4      346
   3-state/crystallization-3.rul                       3n:02220000---222200                  0     0     0     0        0     0      475
-  3-state/flies.rul                                   3n:00111112111100000                  72    2     0     0        1     71     1
-  3-state/frog.rul                                    3n:00-100-20-0000000                  48    10    1     9        19    1      18
-  3-state/garden3.rul                                 3n:0002--2-0-0101111                  160   13    1     18       46    7      93
+  3-state/flies.rul                                   3n:00111112111100000                  72    2     0     0        0     71     1
+  3-state/frog.rul                                    3n:00-100-20-0000000                  48    10    1     9        17    1      18
+  3-state/garden3.rul                                 3n:0002--2-0-0101111                  160   13    1     18       45    7      93
   3-state/hv_gliders.rul                              3n:00012121112220222                  88    8     1     0        0     87     199
-  3-state/life3.rul                                   3n:0002-2200-0000000                  29    14    1     6        10    1      13
+  3-state/life3.rul                                   3n:0002-2200-0000000                  29    15    1     6        6     1      13
   3-state/lifelife.rul                                3n:111110-111-211111                  0     0     0     0        0     0      0
   3-state/new_york-2.rul                              3n:00111221111100000                  153   7     0     0        1     152    4
   3-state/new_york.rul                                3n:0002-0-0011111111                  3     3     0     0        3     0      0
@@ -161,9 +166,9 @@
   3-state/porous-media-5.rul                          3n:00000--012--22222                  258   7     0     0        0     258    0
   3-state/shuttles.rul                                3n:00220011111112200                  252   5     0     0        0     252    50
   3-state/war2.rul                                    3n:111110-012-211111                  0     0     0     0        0     0      314
-  3-state/war3.rul                                    3n:110110-111-211211                  102   4     2     6        22    0      76
-  4-state/all_way_transfer.rul                        4n:000000001033300300320332-          138   21    1     0        1     136    84
-  4-state/fat_worms.rul                               4n:000000001033300300310----          113   24    1     0        9     103    51
+  3-state/war3.rul                                    3n:110110-111-211211                  102   5     2     6        22    0      76
+  4-state/all_way_transfer.rul                        4n:000000001033300300320332-          138   21    1     0        0     136    84
+  4-state/fat_worms.rul                               4n:000000001033300300310----          113   26    1     0        6     103    51
   4-state/noop_4.rul                                  4n:-------------------------          0     0     0     0        0     0      0
   4-state/smooth_4.rul                                4n:0000-1111111-2222222-3333          0     0     0     0        0     0      0
   4-state/t1_4.rul                                    4n:0-------1-0000332-------3          44    5     0     0        0     44     0
@@ -186,7 +191,7 @@
   3-state/hv_gliders.rul        6       0   -1  1        B2:3x2:021/101      islands-examples:24646
   3-state/life3.rul             4       1   -1  1        B0:3x2:022/102      islands-examples:25522
   3-state/plesen2.rul           4       1   -1  1        B0:3x2:002/221      islands-examples:30607
-  3-state/war3.rul              4       1   1   1        B0:3x2:001/110      islands-examples:38206
+  3-state/war3.rul              4       1   1   2        B0:3x2:001/110      islands-examples:38206
   4-state/all_way_transfer.rul  1       1   1   1        B3:2x2:01/13        islands-examples:38867
   4-state/fat_worms.rul         6       0   6   1        B3:2x2:01/23        islands-examples:39763
 
@@ -195,8 +200,7 @@
   ------  ----------------  -----------  -------  -----
   1       1                 NULL         14       12
   2       1                 NULL         27       25
-  2       2                 similar      4        4
-  2       2                 NULL         80       78
+  2       2                 NULL         84       78
   3       1                 NULL         7        7
   3       2                 NULL         1        1
   3       3                 NULL         2        2
@@ -256,7 +260,7 @@
   4986        B0:2x2:01/44  4       2   0   islands-5s:4213675   1
   5784        B4:2x2:11/12  12      12  12  islands-5s:4888104   2
   6040        B2:2x2:03/32  4       -2  -2  islands-5s:5104217   1
-  6333        B1:2x2:04/43  2       2   2   islands-5s:5351826   3
+  6333        B1:2x2:04/43  2       2   2   islands-5s:5351826   4
   6678        B2:2x2:01/13  2       2   2   islands-5s:5643292   1
   6773        B3:2x2:03/31  8       8   8   islands-5s:5723598   2
   6878        B1:2x2:03/33  2       1   1   islands-5s:5812331   2
@@ -323,11 +327,11 @@
   17894       B2:2x2:01/31  8       -1  1   islands-5s:15120902  1
   18350       B2:2x2:11/23  10      2   -2  islands-5s:15506522  1
   18721       B2:2x2:11/44  3       0   1   islands-5s:15819892  1
-  18750       B4:2x2:01/41  2       2   0   islands-5s:15844244  1
+  18750       B4:2x2:01/41  2       2   0   islands-5s:15844244  2
   18871       B3:3x1:344    9       2   0   islands-5s:15946313  1
   19096       B1:3x1:112    7       -2  0   islands-5s:16136321  1
   19121       B2:2x2:01/13  2       2   2   islands-5s:16157627  1
-  19429       B4:2x2:13/32  2       -2  -2  islands-5s:16418184  1
+  19429       B4:2x2:13/32  2       -2  -2  islands-5s:16418184  2
   19617       B3:2x2:13/33  2       -2  -2  islands-5s:16577048  1
   19623       B2:2x2:01/13  2       2   2   islands-5s:16581817  1
   19635       B3:2x2:02/32  2       2   0   islands-5s:16592093  1
@@ -369,7 +373,7 @@
   25148       B3:2x2:01/14  5       1   1   islands-5s:21250448  1
   25165       B1:2x1:34     2       -2  0   islands-5s:21264491  1
   25189       B1:2x2:02/44  2       -2  0   islands-5s:21285251  1
-  25674       B0:2x2:02/23  2       2   2   islands-5s:21694930  1
+  25674       B0:2x2:02/23  2       2   2   islands-5s:21694930  2
   25824       B2:2x2:01/13  2       2   2   islands-5s:21821662  1
   26993       B1:2x2:04/43  2       2   2   islands-5s:22809526  1
   27021       B2:2x2:04/42  2       2   2   islands-5s:22833182  1
@@ -391,9 +395,77 @@
   29627       B3:2x2:01/21  1       1   0   islands-5s:25035268  1
 
 == islands-examples: the runs viewed (pre-run outcome; similar_to of dropped runs)
-  run_index  source                 island        island_outcome  speed  cycle_period  similar_runs  similar_to
-  ---------  ---------------------  ------------  --------------  -----  ------------  ------------  ----------
-  23501      3-state/garden3.rul    B2:5x1:11111  grows_line      0.185  2             NULL          23342
-  39823      4-state/fat_worms.rul  B3:2x2:11/22  grows_line      0.343  0             0             NULL
-  39915      4-state/fat_worms.rul  B3:4x1:1022   grows_line      0.398  2             NULL          39579
+  run_index  source                 island        island_outcome    speed  cycle_period  similar_runs  similar_to
+  ---------  ---------------------  ------------  ----------------  -----  ------------  ------------  ----------
+  23501      3-state/garden3.rul    B2:5x1:11111  grows_line        0.185  2             NULL          23342
+  39763      4-state/fat_worms.rul  B3:2x2:01/23  spaceship         NULL   0             0             NULL
+  39823      4-state/fat_worms.rul  B3:2x2:11/22  spaceship_debris  NULL   0             0             NULL
+  39915      4-state/fat_worms.rul  B3:4x1:1022   spaceship_debris  NULL   2             0             NULL
+  40139      4-state/fat_worms.rul  B3:4x1:2132   spaceship_debris  NULL   0             0             NULL
+
+== Spaceships with debris (A4): runs by drop test (NULL: kept), islands, rules
+  scan              dull_reason  runs  rules  median_debris_cells
+  ----------------  -----------  ----  -----  -------------------
+  islands-5s        chaotic      13    10     0.0
+  islands-5s        similar      2     2      23.0
+  islands-5s        vanished     77    28     4.0
+  islands-5s        NULL         9     8      4.0
+  islands-examples  similar      3     2      36.0
+  islands-examples  NULL         13    8      7.0
+
+== Ships (A4): distinct ships per rule (stage1_island_ships), those found only with debris, and whether a run with them is kept
+  scan              ships  rules  only_with_debris  rules_only_with_debris  only_with_debris_kept  no_kept_run
+  ----------------  -----  -----  ----------------  ----------------------  ---------------------  -----------
+  islands-5s        217    178    29                23                      4                      25
+  islands-examples  17     12     5                 4                       5                      0
+
+== islands-examples: the spaceship_debris runs (debris cells; similar_to of dropped runs)
+  run_index  source                        island              period  dx  dy  debris  ship_box  ships  similar_runs  similar_to
+  ---------  ----------------------------  ------------------  ------  --  --  ------  --------  -----  ------------  ----------
+  16457      2-state/morelife.rul          B1:4x2:0001/1000    4       -1  -1  8       3x3       1      2             NULL
+  16895      2-state/morelife.rul          B1:5x2:00001/11000  4       -1  1   8       3x3       1      NULL          16457
+  17013      2-state/morelife.rul          B1:5x2:01010/10011  4       1   1   36      3x3       1      NULL          16457
+  17876      3-state/amoeba.rul            B1:3x2:021/121      4       1   1   55      3x3       1      0             NULL
+  21918      3-state/flies.rul             B1:3x2:202/202      2       -1  0   0       4x3       1      0             NULL
+  22681      3-state/frog.rul              B0:5x1:12112        4       1   -1  0       3x3       1      0             NULL
+  22682      3-state/frog.rul              B1:5x1:12112        6       0   -2  16      6x3       1      0             NULL
+  23859      3-state/garden3.rul           B0:3x2:011/221      4       -1  -1  7       3x3       1      0             NULL
+  25247      3-state/life3.rul             B1:5x1:11121        4       1   -1  134     3x3       1      1             NULL
+  25319      3-state/life3.rul             B1:3x2:001/210      4       -1  -1  40      3x3       1      NULL          25247
+  25426      3-state/life3.rul             B0:3x2:001/222      4       -1  -1  29      3x3       1      0             NULL
+  25519      3-state/life3.rul             B0:3x2:022/101      4       -1  1   20      3x3       1      0             NULL
+  39155      4-state/all_way_transfer.rul  B3:4x1:1331         4       0   -4  0       4x3       1      0             NULL
+  39823      4-state/fat_worms.rul         B3:2x2:11/22        6       0   -6  2       28x10     1      0             NULL
+  39915      4-state/fat_worms.rul         B3:4x1:1022         21      21  0   4       23x9      1      0             NULL
+  40139      4-state/fat_worms.rul         B3:4x1:2132         21      21  0   2       23x9      1      0             NULL
+
+== islands-5s: spaceship_debris runs by the fastest ship (period, cells per period) and drop test (NULL: kept)
+  period  cells_per_period  dull_reason  runs  rules
+  ------  ----------------  -----------  ----  -----
+  1       1                 chaotic      1     1
+  1       1                 similar      1     1
+  1       1                 vanished     6     3
+  1       1                 NULL         2     2
+  2       1                 vanished     7     5
+  2       1                 NULL         1     1
+  2       2                 chaotic      11    8
+  2       2                 vanished     20    9
+  2       2                 NULL         1     1
+  3       1                 vanished     2     1
+  3       3                 similar      1     1
+  3       3                 vanished     4     3
+  3       3                 NULL         3     2
+  4       2                 NULL         1     1
+  4       4                 vanished     3     3
+  5       1                 vanished     1     1
+  5       5                 vanished     3     1
+  6       6                 chaotic      1     1
+  6       6                 vanished     3     1
+  7       7                 vanished     1     1
+  8       4                 vanished     5     1
+  8       4                 NULL         1     1
+  8       8                 vanished     18    2
+  16      16                vanished     2     2
+  24      24                vanished     1     1
+  30      30                vanished     1     1
 

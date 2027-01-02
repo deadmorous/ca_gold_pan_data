@@ -1,10 +1,11 @@
 # Islands as initial states in scans: the example rules and the rules of stages-5s (2026-12-31)
 
-Question (vibe 000014, milestones A2 and A3, in graph_computation): with islands in place of
-random fills, which rules keep runs, and do the behaviours seen before show up? Compared with
-the example rules' tags and with the stages-5s experiment (`2026-12-28_stages-5s`). The scans
-were run twice: first as A2 left them, then, after A3, with similar runs reduced to
-representatives and a stricter `movers` profile; both versions are reported, the rerun first.
+Question (vibe 000014, milestones A2, A3 and A4, in graph_computation): with islands in place
+of random fills, which rules keep runs, and do the behaviours seen before show up? Compared
+with the example rules' tags and with the stages-5s experiment (`2026-12-28_stages-5s`). The
+scans were run four times: as A2 left them; after A3, with similar runs reduced to
+representatives and a stricter `movers` profile; with the revised reduction; and after A4,
+with spaceships that leave debris detected. All versions are reported, the latest first.
 
 ## Terms
 
@@ -17,6 +18,16 @@ representatives and a stricter `movers` profile; both versions are reported, the
   (`bounded`), growth in at most two directions (`line`), growth in all directions with a
   still interior (`still`, fractal fills) or an active one (`active`), or merged (it reached
   a frame of an earlier island). Chaotic growth is stopped at step 24 (the early stop).
+- **Spaceship with debris** (A4; outcome `spaceship_debris`; definitions in
+  `init-islands.md`, "Spaceships with debris"): an island whose last pre-run frame (at step
+  64, else at step 256) splits into parts that stay apart forever on the infinite plane, each
+  part periodic alone and at least one a spaceship; the other parts are the **debris**
+  (`island_debris`: its cells). Before A4 such islands ended as bounded or line growth.
+- **Ship code**: a ship as an island code, in the phase of its cycle with the smallest box,
+  in canonical form, so the same ship has the same code whichever island it came from
+  (rotated and mirrored copies included). Runs list their island's ships in `island_ships`;
+  the per-rule table lists the distinct ships of all of a rule's islands, kept or not, in
+  `stage1_island_ships`.
 - **Profiles** decide which islands get full runs: `movers` keeps spaceships, bounded,
   line growth and active growth slower than `max_speed` cells per side and step (1 is the
   light speed; 0.75 in the first version, 0.3 in the rerun); `fillers` keeps still-interior
@@ -28,7 +39,9 @@ representatives and a stricter `movers` profile; both versions are reported, the
   first), a run whose metrics lie within distance δ = 0.04 of an earlier kept run (its
   **representative**) is dropped as `similar`; the representative counts it in
   `similar_runs`. At most 20 similar runs per representative are stored in `dull/`, the rest
-  only counted. In the rerun, **kept** runs are the representatives.
+  only counted. In the rerun, **kept** runs are the representatives. Runs of spaceship
+  islands are similar only to runs of spaceship islands: of the same period and speed in the
+  revised A3 reduction, with the same ship codes since A4.
 - **Classes** 1–5 of a rule: from its six 256 × 256 runs in stages-5s (stage 2) or
   stages-5s-all (rules 0..2999), as defined in `2026-12-28_stages-5s/README.md` (1 active
   with ≥ 5 % aperiodic cells, 2 no global cycle but cells periodic, 3 late cycle, 4 early
@@ -50,6 +63,7 @@ Both descriptions are in graph_computation, `ca_gold_pan/scans/examples/`.
 | first (A2) | `d3f48ea` | 0.75 | period 64, 64 cells | no | examples 35 s, 5s 14 min 15 s |
 | rerun (A3) | `add115f` | 0.3 | period 63, 64 cells | δ 0.04 | examples 32 s, 5s 9 min 15 s |
 | revised (A3) | `146b013` | 0.3 | period 63, 64 cells | δ 0.1, revised | examples 32 s, 5s 9 min 13 s |
+| ships with debris (A4) | `659d0c0` | 0.3 | period 63, 64 cells | δ 0.1, ship codes | examples 33 s, 5s 8 min 56 s |
 
 (stages-5s: 3 min 45 s for its 9 random and seeded runs per rule and its stage 2.) The
 `vanished` period 63 keeps lone spaceships moving one cell per step on the 64 × 64 torus
@@ -59,14 +73,61 @@ Both descriptions are in graph_computation, `ca_gold_pan/scans/examples/`.
 
 - `results.sql`: the queries, each after a `.print` title line; they use the class view of
   `2026-12-28_stages-5s/classes.sql`.
-- `check.py` → `results.txt`: runs them on the catalog (the revised version).
-- `results-a2.txt`: the same queries (without those on similar runs) on the first version.
+- `check.py` → `results.txt`: runs them on the catalog (the A4 version).
+- `results-a3.txt`: the same queries (without those on ships with debris) on the revised A3
+  version; `results-a2.txt`: without those on similar runs, on the first version.
 
 ```bash
 PYTHONPATH=ca_gold_pan/python:build/release/ca_gold_pan/python/module \
     .venv/bin/python ../ca_gold_pan_data/experiments/2026-12-31_islands/check.py \
     > ../ca_gold_pan_data/experiments/2026-12-31_islands/results.txt
 ```
+
+## Results with spaceships with debris (A4)
+
+The pre-run now splits the last frame of islands ending as bounded or line growth into
+parts (graph_computation, `ca_gold_pan/doc/init-islands.md`, "Spaceships with debris"), and
+ships are recorded as codes. The runs made are the same islands as before (the profiles keep
+`spaceship_debris` like spaceships).
+
+| scan | runs made | kept (representatives) | similar | `spaceship_debris` runs made (kept) | distinct ships | found only with debris (with a kept run) |
+|---|---|---|---|---|---|---|
+| islands-examples | 6733 | 285 (280) | 6448 | 16 (13) | 17 in 12 rules | 5 in 4 rules (5) |
+| islands-5s | 101 872 | 1962 (1956) | 42 583 | 101 (9) | 217 in 178 rules | 29 in 23 rules (4) |
+
+(in parentheses in the kept column: the revised A3 version. Distinct ships: per rule, from
+`stage1_island_ships`; "found only with debris": no plain spaceship island of the rule has
+the ship.)
+
+- **The runs viewed**: islands-examples:39823 (the fat worm with 2 still pixels) and 39915
+  (the period-21 ship with 2 dominoes) are `spaceship_debris` representatives. 39823 is not
+  similar to 39763, a fat worm alone of the same period and speed: they are different worms
+  (28 × 10 and 37 × 10 in the smallest phase), so their ship codes differ. 40139 gives the
+  same ship as 39915 with other debris (2 cells against 4) and is a representative of its
+  own (their metrics differ by more than δ).
+- **Kinds by ship codes**: no plain spaceship run is similar to another any more (188
+  representatives in islands-5s, 12 in islands-examples; the revised A3 version had 184 and
+  11). Two debris runs of islands-examples are similar to runs with the same glider (17013
+  and 16895 to 16457 in morelife, 25319 to 25247 in life3). A glider of war3 and its copy
+  with states 0 and 2 swapped are two ships: the rule is symmetric under that swap, but ship
+  codes do not depend on the rule.
+- **Correction of the A3 note below**: its 4 similar spaceship runs of islands-5s were not
+  rotated or mirrored copies but different ships of period 2 and the same speed (boxes 3 × 3
+  against 4 × 4, 2 × 2 against 3 × 2, 4 × 4 against 5 × 5).
+- **Most debris runs of islands-5s are dropped**: of 101, 77 as `vanished` and 13 as
+  `chaotic`; 9 are representatives, 2 similar. Claude's check on 5 dropped runs (53229,
+  482299, 1086096, 1096844, 1280896): on the 64 × 64 torus the island settles to a uniform
+  field (at steps 35 and 167) or turns chaotic, while its ship alone orbits forever (period 64
+  or 128). So the ship crashes into its debris after wrapping around, as in 39915; the
+  `chaotic` ones have a median of 0 debris cells (two ships, which meet on the torus). On
+  128 × 128 with no drop tests (islands-examples) all debris runs are kept.
+- **So 25 of the 29 ships found only with debris in islands-5s have no kept run**; they are
+  in the per-rule lists and in the dull rows. The web UI preset `ships` lists every ship of
+  the scans, one row per rule and ship, with its box, period, speed, the runs with it and how
+  they ended; the ship's code opens it alone in the playground, where it does not crash.
+- By the fastest ship (islands-5s, all 101 debris runs): period 2 moving 2 cells (c) 32
+  runs, period 8 moving 8 cells 18, period 1 moving 1 cell 10; the largest periods 16, 24
+  and 30.
 
 ## Results of the revised reduction (A3 revision)
 
@@ -88,7 +149,8 @@ The runs made are the same as in the rerun (same islands, drop tests and dull st
   1261. 716 representatives have no similar run; 117 have 100 or more (at most 532).
 - **Spaceships**: every spaceship island with a different period or speed keeps its own
   representative: 184 in islands-5s (the 4 similar ones are of period 2 and the same speed as
-  their representative, rotated or mirrored copies), and the same 11 as before in
+  their representative; corrected in the A4 results above: different ships, not rotated or
+  mirrored copies), and the same 11 as before in
   islands-examples, one per rule (Life, morelife, amoeba, frog, garden3, hv_gliders, life3,
   plesen2, war3, all_way_transfer, fat_worms).
 - **Not protected: ships seen only in the full run.** The rule reads the pre-run's outcome.
@@ -259,10 +321,13 @@ kept island has a run (7142 runs, 48 of the 57 rules).
   of 67 179 kept runs, with fractal fillers reduced most, and every distinct spaceship kept. The price: 164 rules with kept runs fewer, among them one class-1 rule
   (23910, whose only kept island grew at 0.713) and three example rules (fractal_filler-4, dynamic_partition, crystallization-3).
 - Open points from viewing:
-  - **Spaceships with debris** are classified as line growth, so the spaceship rule of
-    similar runs doesn't protect them (islands-examples:39915 became similar to a fill).
-    Splitting the pre-run's last frame into parts apart from each other, and testing each
-    part as a spaceship, would detect them (and the debris for what it is).
+  - (Resolved by A4) **Spaceships with debris** were classified as line growth, so the
+    spaceship rule of similar runs didn't protect them (islands-examples:39915 became similar
+    to a fill). They are now `spaceship_debris`, and their ships are recorded as codes.
+  - **Ships that crash on the torus** (A4): most debris runs of islands-5s are dropped
+    because the ship hits its debris (or another ship) after wrapping around; 25 ships have
+    no kept run. The `ships` preset shows them; runs of the clean ships, or an objects table
+    (vibe 000014, A5), would make them first-class.
   - (Resolved by the revision) **Different cycles never similar** kept apart runs that
     differ by a blinker: cycles are no longer compared.
   - (Mostly resolved by δ 0.1) **Speed of spreading** kept apart fillers that end alike.

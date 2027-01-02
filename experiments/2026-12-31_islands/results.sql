@@ -78,5 +78,34 @@ ORDER BY rule_index
 .print '== islands-examples: the runs viewed (pre-run outcome; similar_to of dropped runs)'
 SELECT run_index, regexp_replace(rule_origin, '.*/rules/', '') AS source, island, island_outcome,
   round(island_speed, 3) AS speed, cycle_period, similar_runs, similar_to
-FROM runs_all WHERE scan = 'islands-examples' AND run_index IN (23501, 39823, 39915)
+FROM runs_all WHERE scan = 'islands-examples' AND run_index IN (23501, 39763, 39823, 39915, 40139)
 ORDER BY run_index
+.print '== Spaceships with debris (A4): runs by drop test (NULL: kept), islands, rules'
+SELECT scan, dull_reason, count(*) AS runs, count(DISTINCT rule) AS rules,
+  round(median(island_debris), 1) AS median_debris_cells
+FROM runs_all WHERE scan IN ('islands-examples', 'islands-5s') AND island_outcome = 'spaceship_debris'
+GROUP BY ALL ORDER BY scan, dull_reason
+.print '== Ships (A4): distinct ships per rule (stage1_island_ships), those found only with debris, and whether a run with them is kept'
+WITH cat AS (SELECT scan, rule, unnest(stage1_island_ships) AS code FROM rules
+             WHERE scan IN ('islands-examples', 'islands-5s')),
+plain AS (SELECT DISTINCT scan, rule, unnest(island_ships) AS code FROM runs_all
+          WHERE scan IN ('islands-examples', 'islands-5s') AND island_outcome = 'spaceship'),
+kept AS (SELECT DISTINCT scan, rule, unnest(island_ships) AS code FROM runs
+         WHERE scan IN ('islands-examples', 'islands-5s'))
+SELECT c.scan, count(*) AS ships, count(DISTINCT c.rule) AS rules,
+  count(*) FILTER (WHERE p.code IS NULL) AS only_with_debris,
+  count(DISTINCT c.rule) FILTER (WHERE p.code IS NULL) AS rules_only_with_debris,
+  count(*) FILTER (WHERE p.code IS NULL AND k.code IS NOT NULL) AS only_with_debris_kept,
+  count(*) FILTER (WHERE k.code IS NULL) AS no_kept_run
+FROM cat c LEFT JOIN plain p USING (scan, rule, code) LEFT JOIN kept k USING (scan, rule, code)
+GROUP BY c.scan ORDER BY c.scan
+.print '== islands-examples: the spaceship_debris runs (debris cells; similar_to of dropped runs)'
+SELECT run_index, regexp_replace(rule_origin, '.*/rules/', '') AS source, island, island_period AS period,
+  island_dx AS dx, island_dy AS dy, island_debris AS debris, split_part(island_ships[1], ':', 2) AS ship_box,
+  len(island_ships) AS ships, similar_runs, similar_to
+FROM runs_all WHERE scan = 'islands-examples' AND island_outcome = 'spaceship_debris' ORDER BY run_index
+.print '== islands-5s: spaceship_debris runs by the fastest ship (period, cells per period) and drop test (NULL: kept)'
+SELECT island_period AS period, greatest(abs(island_dx), abs(island_dy)) AS cells_per_period,
+  dull_reason, count(*) AS runs, count(DISTINCT rule) AS rules
+FROM runs_all WHERE scan = 'islands-5s' AND island_outcome = 'spaceship_debris'
+GROUP BY ALL ORDER BY period, cells_per_period, dull_reason

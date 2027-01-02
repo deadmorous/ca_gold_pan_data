@@ -1,3 +1,3 @@
-{"time": "2027-01-02T00:53:42+00:00", "event": "start", "code_version": "146b013b265c", "tree": "146b013b265c", "clean": true, "host": "gold-fish-rtx", "spec_hash": "563d703d73bf0a72c434fc1e41fb380607fa87d0869a2c933504df0288c68a86", "units_missing": 1, "expected_runs": 46197, "expected_exact": false}
-{"time": "2027-01-02T00:54:14+00:00", "event": "unit", "unit": 0, "runs": 6733, "dull": 6453, "dull_tests": {"similar": 6453}, "dropped_tagged": [[40139, "similar"]], "islands_kept": {"1": 6733}, "seconds": 32.079}
-{"time": "2027-01-02T00:54:14+00:00", "event": "finished"}
+{"time": "2027-01-02T13:52:38+00:00", "event": "start", "code_version": "659d0c028337", "tree": "659d0c028337", "clean": true, "host": "gold-fish-rtx", "spec_hash": "eaa6c7b260eebf0de956800f15e7770bcc80e13bfbdc11d42890c1e97907c15e", "units_missing": 1, "expected_runs": 46197, "expected_exact": false}
+{"time": "2027-01-02T13:53:11+00:00", "event": "unit", "unit": 0, "runs": 6733, "dull": 6448, "dull_tests": {"similar": 6448}, "islands_kept": {"1": 6733}, "seconds": 32.816}
+{"time": "2027-01-02T13:53:11+00:00", "event": "finished"}
